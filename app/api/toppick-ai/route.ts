@@ -18,7 +18,7 @@ export async function POST(request:Request){
  const symbol=typeof body==='object'&&body!==null&&'symbol'in body&&typeof body.symbol==='string'?body.symbol.trim().toUpperCase():'';
  if(!validSymbol(symbol))return json({error:'Invalid stock symbol.'},400);
  if(!process.env.GEMINI_API_KEY)return json({error:'ToppickAI is waiting for a Gemini API key.'},503);
- const now=Date.now();const wait=Math.ceil(((last.get(auth.user.id)||0)-now)/1000);if(wait>0)return json({error:`Please wait ${wait} seconds before trying again.`,retryAfter:wait},429);last.set(auth.user.id,now+30000);
+ const now=Date.now();const wait=Math.ceil(((last.get(auth.user.id)||0)-now)/1000);if(wait>0)return json({error:`Please wait ${wait} seconds before trying again.`,retryAfter:wait},429);last.set(auth.user.id,now+3000);
  try{
   const yahoo=new YahooFinance({suppressNotices:['yahooSurvey','ripHistorical']});
   const [quote,summary]=await Promise.all([yahoo.quote(symbol),yahoo.quoteSummary(symbol,{modules:['financialData','defaultKeyStatistics','assetProfile','summaryDetail']},{validateResult:false})]);
