@@ -500,286 +500,54 @@
   },
   "todayGainers": [
     {
-      "symbol": "PBK",
-      "name": "PowerBank Corporation",
+      "symbol": "SLGL",
+      "name": "Sol-Gel Technologies Ltd.",
       "currency": "USD",
-      "price": 1.926,
-      "previousClose": 0.0823,
-      "timestamp": 1795802400000,
-      "percent": 2240.2187120291615,
-      "marketCap": 6180120
-    },
-    {
-      "symbol": "CHAI",
-      "name": "Core AI Holdings",
-      "currency": "USD",
-      "price": 1.84,
-      "previousClose": 0.098,
-      "timestamp": 1795802384000,
-      "percent": 1777.5510204081634,
-      "marketCap": 2379749
-    },
-    {
-      "symbol": "BFRG",
-      "name": "Bullfrog AI Holdings, Inc.",
-      "currency": "USD",
-      "price": 2.19,
-      "previousClose": 0.3435,
-      "timestamp": 1795802401000,
-      "percent": 537.5545851528384,
-      "marketCap": 4093828
-    },
-    {
-      "symbol": "MTEN",
-      "name": "Mingteng International Corporation Inc.",
-      "currency": "USD",
-      "price": 1.1075,
-      "previousClose": 0.2716,
-      "timestamp": 1795802401000,
-      "percent": 307.7687776141384,
-      "marketCap": 1703708
-    },
-    {
-      "symbol": "VBIO",
-      "name": "Valion Bio, Inc.",
-      "currency": "USD",
-      "price": 1.8908,
-      "previousClose": 0.4672,
-      "timestamp": 1795802400000,
-      "percent": 304.70890410958907,
-      "marketCap": 1084561
-    },
-    {
-      "symbol": "WHLR",
-      "name": "Wheeler Real Estate Investment Trust, Inc.",
-      "currency": "USD",
-      "price": 1.6112,
-      "previousClose": 0.4081,
-      "timestamp": 1795802400000,
-      "percent": 294.8051948051948,
-      "marketCap": 3578323
-    },
-    {
-      "symbol": "DCX",
-      "name": "Digital Currency X Technology Inc.",
-      "currency": "USD",
-      "price": 1.17,
-      "previousClose": 0.4827,
-      "timestamp": 1795802401000,
-      "percent": 142.3865755127408,
-      "marketCap": 4018292
-    },
-    {
-      "symbol": "CAPNR",
-      "name": "Cayson Acquisition Corp",
-      "currency": "USD",
-      "price": 0.0788,
-      "previousClose": 0.04,
-      "timestamp": 1795802401000,
-      "percent": 96.99999999999997,
-      "marketCap": null
-    },
-    {
-      "symbol": "POM",
-      "name": "Pomdoctor Limited",
-      "currency": "USD",
-      "price": 3.12,
-      "previousClose": 1.61,
-      "timestamp": 1795802400000,
-      "percent": 93.78881987577638,
-      "marketCap": 112214344
-    },
-    {
-      "symbol": "MNDR",
-      "name": "Mobile-health Network Solutions",
-      "currency": "USD",
-      "price": 0.9216,
-      "previousClose": 0.5048,
-      "timestamp": 1795802401000,
-      "percent": 82.56735340729,
-      "marketCap": 1276891
-    }
-  ],
-  "todayCandidates": [
-    {
-      "symbol": "PBK",
-      "name": "PowerBank Corporation",
-      "currency": "USD",
-      "price": 1.926,
-      "previousClose": 0.0823,
-      "timestamp": 1795802400000,
-      "percent": 2240.2187120291615,
-      "marketCap": 6180120
-    },
-    {
-      "symbol": "CHAI",
-      "name": "Core AI Holdings",
-      "currency": "USD",
-      "price": 1.84,
-      "previousClose": 0.098,
-      "timestamp": 1795802384000,
-      "percent": 1777.5510204081634,
-      "marketCap": 2379749
-    },
-    {
-      "symbol": "BFRG",
-      "name": "Bullfrog AI Holdings, Inc.",
-      "currency": "USD",
-      "price": 2.19,
-      "previousClose": 0.3435,
-      "timestamp": 1795802401000,
-      "percent": 537.5545851528384,
-      "marketCap": 4093828
-    },
-    {
-      "symbol": "MTEN",
-      "name": "Mingteng International Corporation Inc.",
-      "currency": "USD",
-      "price": 1.1075,
-      "previousClose": 0.2716,
-      "timestamp": 1795802401000,
-      "percent": 307.7687776141384,
-      "marketCap": 1703708
-    },
-    {
-      "symbol": "VBIO",
-      "name": "Valion Bio, Inc.",
-      "currency": "USD",
-      "price": 1.8908,
-      "previousClose": 0.4672,
-      "timestamp": 1795802400000,
-      "percent": 304.70890410958907,
-      "marketCap": 1084561
-    },
-    {
-      "symbol": "WHLR",
-      "name": "Wheeler Real Estate Investment Trust, Inc.",
-      "currency": "USD",
-      "price": 1.6112,
-      "previousClose": 0.4081,
-      "timestamp": 1795802400000,
-      "percent": 294.8051948051948,
-      "marketCap": 3578323
-    },
-    {
-      "symbol": "DCX",
-      "name": "Digital Currency X Technology Inc.",
-      "currency": "USD",
-      "price": 1.17,
-      "previousClose": 0.4827,
-      "timestamp": 1795802401000,
-      "percent": 142.3865755127408,
-      "marketCap": 4018292
-    },
-    {
-      "symbol": "CAPNR",
-      "name": "Cayson Acquisition Corp",
-      "currency": "USD",
-      "price": 0.0788,
-      "previousClose": 0.04,
-      "timestamp": 1795802401000,
-      "percent": 96.99999999999997,
-      "marketCap": null
-    },
-    {
-      "symbol": "POM",
-      "name": "Pomdoctor Limited",
-      "currency": "USD",
-      "price": 3.12,
-      "previousClose": 1.61,
-      "timestamp": 1795802400000,
-      "percent": 93.78881987577638,
-      "marketCap": 112214344
-    },
-    {
-      "symbol": "MNDR",
-      "name": "Mobile-health Network Solutions",
-      "currency": "USD",
-      "price": 0.9216,
-      "previousClose": 0.5048,
-      "timestamp": 1795802401000,
-      "percent": 82.56735340729,
-      "marketCap": 1276891
+      "price": 174.895,
+      "previousClose": 54.78,
+      "timestamp": 1796049364000,
+      "percent": 219.26798101496897,
+      "marketCap": 572606080
     },
     {
       "symbol": "AEHL",
       "name": "Antelope Enterprise Holdings Limited",
       "currency": "USD",
-      "price": 12.9,
-      "previousClose": 7.14,
-      "timestamp": 1795802401000,
-      "percent": 80.67226890756302,
-      "marketCap": 245291632
+      "price": 23.77,
+      "previousClose": 12.9,
+      "timestamp": 1796049240000,
+      "percent": 84.26356589147287,
+      "marketCap": 451983136
     },
     {
-      "symbol": "KIDZ",
-      "name": "KIDZ AI Inc.",
+      "symbol": "SMMT",
+      "name": "Summit Therapeutics Inc.",
       "currency": "USD",
-      "price": 1.03,
-      "previousClose": 0.6487,
-      "timestamp": 1795802401000,
-      "percent": 58.77909665484815,
-      "marketCap": 1056018
+      "price": 17.78,
+      "previousClose": 10.63,
+      "timestamp": 1796049286000,
+      "percent": 67.26246472248354,
+      "marketCap": 14219802624
     },
     {
-      "symbol": "AMOD",
-      "name": "Alpha Modus Holdings, Inc.",
+      "symbol": "DDC",
+      "name": "DDC Enterprise Limited",
       "currency": "USD",
-      "price": 1.02,
-      "previousClose": 0.6611,
-      "timestamp": 1795802401000,
-      "percent": 54.28830736651036,
-      "marketCap": 65194040
+      "price": 1.15,
+      "previousClose": 0.688738,
+      "timestamp": 1796049351000,
+      "percent": 66.9720561374572,
+      "marketCap": 9811570
     },
     {
-      "symbol": "DOGZ",
-      "name": "Dogness (International) Corporation",
+      "symbol": "HCAI",
+      "name": "Huachen AI Parking Management Technology Holding Co., Ltd",
       "currency": "USD",
-      "price": 0.352,
-      "previousClose": 0.2282,
-      "timestamp": 1795802401000,
-      "percent": 54.25065731814198,
-      "marketCap": 6202471
-    },
-    {
-      "symbol": "XCUR",
-      "name": "Exicure, Inc.",
-      "currency": "USD",
-      "price": 1.4,
-      "previousClose": 0.96,
-      "timestamp": 1795802400000,
-      "percent": 45.83333333333333,
-      "marketCap": 9164393
-    },
-    {
-      "symbol": "RETO",
-      "name": "ReTo Eco-Solutions, Inc.",
-      "currency": "USD",
-      "price": 5.48,
-      "previousClose": 3.82,
-      "timestamp": 1795802400000,
-      "percent": 43.455497382198956,
-      "marketCap": 1623389
-    },
-    {
-      "symbol": "MPU",
-      "name": "Mega Matrix Inc.",
-      "currency": "USD",
-      "price": 7.18,
-      "previousClose": 5.03,
-      "timestamp": 1795802400000,
-      "percent": 42.743538767395606,
-      "marketCap": 24564876
-    },
-    {
-      "symbol": "AIIO",
-      "name": "Robo.ai Inc.",
-      "currency": "USD",
-      "price": 7.33,
-      "previousClose": 5.17,
-      "timestamp": 1795802401000,
-      "percent": 41.77949709864603,
-      "marketCap": 69249296
+      "price": 3.97,
+      "previousClose": 2.4,
+      "timestamp": 1796049355000,
+      "percent": 65.41666666666669,
+      "marketCap": 2249580
     },
     {
       "symbol": "RIBBU",
@@ -792,94 +560,166 @@
       "marketCap": null
     },
     {
-      "symbol": "SCLX",
-      "name": "Scilex Holding Company",
+      "symbol": "CBIO",
+      "name": "Crescent Biopharma, Inc.",
       "currency": "USD",
-      "price": 0.909,
-      "previousClose": 0.6449,
-      "timestamp": 1795802400000,
-      "percent": 40.95208559466583,
-      "marketCap": 6394576
+      "price": 18.03,
+      "previousClose": 13.055,
+      "timestamp": 1796049349000,
+      "percent": 38.10800459594026,
+      "marketCap": 753391488
     },
     {
-      "symbol": "UFG",
-      "name": "Uni-Fuels Holdings Limited",
+      "symbol": "LICN",
+      "name": "Lichen International Limited",
       "currency": "USD",
-      "price": 2.41,
-      "previousClose": 1.72,
-      "timestamp": 1795802400000,
-      "percent": 40.116279069767444,
-      "marketCap": 7824065
+      "price": 1.38,
+      "previousClose": 1.01,
+      "timestamp": 1796049357000,
+      "percent": 36.63366336633662,
+      "marketCap": 466809
     },
     {
-      "symbol": "SPRC",
-      "name": "SciSparc Ltd.",
+      "symbol": "VESI",
+      "name": "Vesicor Therapeutics Holdings, Inc.",
       "currency": "USD",
-      "price": 1.4,
-      "previousClose": 1.004,
-      "timestamp": 1795802400000,
-      "percent": 39.4422310756972,
-      "marketCap": 1673964
+      "price": 1.04,
+      "previousClose": 0.7634,
+      "timestamp": 1796049367000,
+      "percent": 36.23264343725441,
+      "marketCap": 11791567
     },
     {
-      "symbol": "FOFO",
-      "name": "Hang Feng Technology Innovation Co., Ltd.",
+      "symbol": "CIRC",
+      "name": "Circle8 Group, Inc.",
       "currency": "USD",
-      "price": 2.56,
-      "previousClose": 1.85,
-      "timestamp": 1795802401000,
-      "percent": 38.378378378378365,
-      "marketCap": 20149760
+      "price": 0.185874,
+      "previousClose": 0.1368,
+      "timestamp": 1796049350000,
+      "percent": 35.87280701754387,
+      "marketCap": 21860390
+    }
+  ],
+  "todayCandidates": [
+    {
+      "symbol": "SLGL",
+      "name": "Sol-Gel Technologies Ltd.",
+      "currency": "USD",
+      "price": 174.895,
+      "previousClose": 54.78,
+      "timestamp": 1796049364000,
+      "percent": 219.26798101496897,
+      "marketCap": 572606080
     },
     {
-      "symbol": "ECX",
-      "name": "ECARX Holdings Inc.",
+      "symbol": "AEHL",
+      "name": "Antelope Enterprise Holdings Limited",
       "currency": "USD",
-      "price": 0.8069,
-      "previousClose": 0.5849,
-      "timestamp": 1795802400000,
-      "percent": 37.955206018122745,
-      "marketCap": 317104352
+      "price": 23.77,
+      "previousClose": 12.9,
+      "timestamp": 1796049240000,
+      "percent": 84.26356589147287,
+      "marketCap": 451983136
     },
     {
-      "symbol": "BBCI",
-      "name": "Bradbury Capital Inc.",
+      "symbol": "SMMT",
+      "name": "Summit Therapeutics Inc.",
       "currency": "USD",
-      "price": 3.04,
-      "previousClose": 2.21,
-      "timestamp": 1795802401000,
-      "percent": 37.55656108597285,
-      "marketCap": 122385216
+      "price": 17.78,
+      "previousClose": 10.63,
+      "timestamp": 1796049286000,
+      "percent": 67.26246472248354,
+      "marketCap": 14219802624
     },
     {
-      "symbol": "FISN",
-      "name": "Deep Fission, Inc.",
+      "symbol": "DDC",
+      "name": "DDC Enterprise Limited",
       "currency": "USD",
-      "price": 3.8,
-      "previousClose": 2.83,
-      "timestamp": 1795802401000,
-      "percent": 34.275618374558306,
-      "marketCap": 223856432
+      "price": 1.15,
+      "previousClose": 0.688738,
+      "timestamp": 1796049351000,
+      "percent": 66.9720561374572,
+      "marketCap": 9811570
     },
     {
-      "symbol": "RAYA",
-      "name": "Erayak Power Solution Group Inc.",
+      "symbol": "HCAI",
+      "name": "Huachen AI Parking Management Technology Holding Co., Ltd",
       "currency": "USD",
-      "price": 0.8747,
-      "previousClose": 0.655,
-      "timestamp": 1795802400000,
-      "percent": 33.54198473282444,
-      "marketCap": 940470
+      "price": 3.97,
+      "previousClose": 2.4,
+      "timestamp": 1796049355000,
+      "percent": 65.41666666666669,
+      "marketCap": 2249580
     },
     {
-      "symbol": "NXAT",
-      "name": "Nexus Advanced Technologies Inc.",
+      "symbol": "RIBBU",
+      "name": "Ribbon Acquisition Corp.",
       "currency": "USD",
-      "price": 0.8604,
-      "previousClose": 0.6448,
-      "timestamp": 1795802400000,
-      "percent": 33.43672456575681,
-      "marketCap": 2784742
+      "price": 133.7,
+      "previousClose": 94.55,
+      "timestamp": 1795800273000,
+      "percent": 41.406663141195125,
+      "marketCap": null
+    },
+    {
+      "symbol": "CBIO",
+      "name": "Crescent Biopharma, Inc.",
+      "currency": "USD",
+      "price": 18.03,
+      "previousClose": 13.055,
+      "timestamp": 1796049349000,
+      "percent": 38.10800459594026,
+      "marketCap": 753391488
+    },
+    {
+      "symbol": "LICN",
+      "name": "Lichen International Limited",
+      "currency": "USD",
+      "price": 1.38,
+      "previousClose": 1.01,
+      "timestamp": 1796049357000,
+      "percent": 36.63366336633662,
+      "marketCap": 466809
+    },
+    {
+      "symbol": "VESI",
+      "name": "Vesicor Therapeutics Holdings, Inc.",
+      "currency": "USD",
+      "price": 1.04,
+      "previousClose": 0.7634,
+      "timestamp": 1796049367000,
+      "percent": 36.23264343725441,
+      "marketCap": 11791567
+    },
+    {
+      "symbol": "CIRC",
+      "name": "Circle8 Group, Inc.",
+      "currency": "USD",
+      "price": 0.185874,
+      "previousClose": 0.1368,
+      "timestamp": 1796049350000,
+      "percent": 35.87280701754387,
+      "marketCap": 21860390
+    },
+    {
+      "symbol": "MNDR",
+      "name": "Mobile-health Network Solutions",
+      "currency": "USD",
+      "price": 1.2494,
+      "previousClose": 0.9216,
+      "timestamp": 1796049358000,
+      "percent": 35.56857638888891,
+      "marketCap": 1731063
+    },
+    {
+      "symbol": "LAES",
+      "name": "SEALSQ Corp",
+      "currency": "USD",
+      "price": 1.84,
+      "previousClose": 1.37,
+      "timestamp": 1796049357000,
+      "percent": 34.30656934306568,
+      "marketCap": 413872224
     },
     {
       "symbol": "SZZLR",
@@ -892,921 +732,1081 @@
       "marketCap": null
     },
     {
-      "symbol": "WXM",
-      "name": "WF International Limited",
+      "symbol": "SEER",
+      "name": "Seer, Inc.",
       "currency": "USD",
-      "price": 1.43,
-      "previousClose": 1.08,
-      "timestamp": 1795802400000,
-      "percent": 32.4074074074074,
-      "marketCap": 4458149
+      "price": 1.88,
+      "previousClose": 1.43,
+      "timestamp": 1796049364000,
+      "percent": 31.46853146853146,
+      "marketCap": 104931760
+    },
+    {
+      "symbol": "GRNQ",
+      "name": "Greenpro Capital Corp.",
+      "currency": "USD",
+      "price": 9.355,
+      "previousClose": 7.35,
+      "timestamp": 1796049283000,
+      "percent": 27.27891156462585,
+      "marketCap": 16990420
+    },
+    {
+      "symbol": "LIND",
+      "name": "Lindblad Expeditions Holdings, Inc.",
+      "currency": "USD",
+      "price": 40.39,
+      "previousClose": 32.49,
+      "timestamp": 1796049357000,
+      "percent": 24.315173899661424,
+      "marketCap": 2650482688
+    },
+    {
+      "symbol": "BTQ",
+      "name": "BTQ Technologies Corp.",
+      "currency": "USD",
+      "price": 1.6791,
+      "previousClose": 1.36,
+      "timestamp": 1796049346000,
+      "percent": 23.463235294117645,
+      "marketCap": 251858672
+    },
+    {
+      "symbol": "QTRX",
+      "name": "Quanterix Corporation",
+      "currency": "USD",
+      "price": 2.2936,
+      "previousClose": 1.875,
+      "timestamp": 1796049362000,
+      "percent": 22.32533333333333,
+      "marketCap": 108896520
+    },
+    {
+      "symbol": "DOGZ",
+      "name": "Dogness (International) Corporation",
+      "currency": "USD",
+      "price": 0.4294,
+      "previousClose": 0.352,
+      "timestamp": 1796049347000,
+      "percent": 21.98863636363637,
+      "marketCap": 7566310
+    },
+    {
+      "symbol": "APUS",
+      "name": "Apimeds Pharmaceuticals US, Inc.",
+      "currency": "USD",
+      "price": 2.87,
+      "previousClose": 2.36,
+      "timestamp": 1796049347000,
+      "percent": 21.610169491525433,
+      "marketCap": 5302686
+    },
+    {
+      "symbol": "QUCY",
+      "name": "Quantum Cyber N.V.",
+      "currency": "USD",
+      "price": 0.8141,
+      "previousClose": 0.6699,
+      "timestamp": 1796049358000,
+      "percent": 21.525600835945657,
+      "marketCap": 71023496
+    },
+    {
+      "symbol": "EPSM",
+      "name": "Epsium Enterprise Limited",
+      "currency": "USD",
+      "price": 0.928,
+      "previousClose": 0.7651,
+      "timestamp": 1796049297000,
+      "percent": 21.291334466082866,
+      "marketCap": 12456575
+    },
+    {
+      "symbol": "SHAZ",
+      "name": "SharonAI Holdings Inc.",
+      "currency": "USD",
+      "price": 20.885,
+      "previousClose": 17.28,
+      "timestamp": 1796049364000,
+      "percent": 20.862268518518512,
+      "marketCap": 803619904
+    },
+    {
+      "symbol": "ARQQ",
+      "name": "Arqit Quantum Inc.",
+      "currency": "USD",
+      "price": 16.35,
+      "previousClose": 13.765,
+      "timestamp": 1796049342000,
+      "percent": 18.779513258263727,
+      "marketCap": 284529440
+    },
+    {
+      "symbol": "WFF",
+      "name": "WF Holding Limited",
+      "currency": "USD",
+      "price": 1.2699,
+      "previousClose": 1.07,
+      "timestamp": 1796049367000,
+      "percent": 18.682242990654196,
+      "marketCap": 3193540
+    },
+    {
+      "symbol": "QNC",
+      "name": "Quantum eMotion Corp.",
+      "currency": "USD",
+      "price": 1.0287,
+      "previousClose": 0.8674,
+      "timestamp": 1796049358000,
+      "percent": 18.595803550841605,
+      "marketCap": 234585504
+    },
+    {
+      "symbol": "AXNX",
+      "name": "Axonex AI Group Limited",
+      "currency": "USD",
+      "price": 1.03,
+      "previousClose": 0.87,
+      "timestamp": 1795802369000,
+      "percent": 18.39080459770115,
+      "marketCap": 6547802
+    },
+    {
+      "symbol": "BRAI",
+      "name": "Braiin Limited",
+      "currency": "USD",
+      "price": 1.87,
+      "previousClose": 1.59,
+      "timestamp": 1796049339000,
+      "percent": 17.610062893081757,
+      "marketCap": 385384992
+    },
+    {
+      "symbol": "COPR",
+      "name": "Idaho Copper Corporation",
+      "currency": "USD",
+      "price": 0.991,
+      "previousClose": 0.8429,
+      "timestamp": 1796049158000,
+      "percent": 17.570293035947326,
+      "marketCap": 17549888
+    },
+    {
+      "symbol": "WQEY",
+      "name": "WISeQey Corp.",
+      "currency": "USD",
+      "price": 6.6595,
+      "previousClose": 5.7,
+      "timestamp": 1796049314000,
+      "percent": 16.833333333333343,
+      "marketCap": 38102624
     }
   ],
   "todayByMarketCap": {
     "small": [
       {
-        "symbol": "PBK",
-        "name": "PowerBank Corporation",
+        "symbol": "SLGL",
+        "name": "Sol-Gel Technologies Ltd.",
         "currency": "USD",
-        "price": 1.926,
-        "previousClose": 0.0823,
-        "timestamp": 1795802400000,
-        "percent": 2240.2187120291615,
-        "marketCap": 6180120
-      },
-      {
-        "symbol": "CHAI",
-        "name": "Core AI Holdings",
-        "currency": "USD",
-        "price": 1.84,
-        "previousClose": 0.098,
-        "timestamp": 1795802384000,
-        "percent": 1777.5510204081634,
-        "marketCap": 2379749
-      },
-      {
-        "symbol": "BFRG",
-        "name": "Bullfrog AI Holdings, Inc.",
-        "currency": "USD",
-        "price": 2.19,
-        "previousClose": 0.3435,
-        "timestamp": 1795802401000,
-        "percent": 537.5545851528384,
-        "marketCap": 4093828
-      },
-      {
-        "symbol": "MTEN",
-        "name": "Mingteng International Corporation Inc.",
-        "currency": "USD",
-        "price": 1.1075,
-        "previousClose": 0.2716,
-        "timestamp": 1795802401000,
-        "percent": 307.7687776141384,
-        "marketCap": 1703708
-      },
-      {
-        "symbol": "VBIO",
-        "name": "Valion Bio, Inc.",
-        "currency": "USD",
-        "price": 1.8908,
-        "previousClose": 0.4672,
-        "timestamp": 1795802400000,
-        "percent": 304.70890410958907,
-        "marketCap": 1084561
-      },
-      {
-        "symbol": "WHLR",
-        "name": "Wheeler Real Estate Investment Trust, Inc.",
-        "currency": "USD",
-        "price": 1.6112,
-        "previousClose": 0.4081,
-        "timestamp": 1795802400000,
-        "percent": 294.8051948051948,
-        "marketCap": 3578323
-      },
-      {
-        "symbol": "DCX",
-        "name": "Digital Currency X Technology Inc.",
-        "currency": "USD",
-        "price": 1.17,
-        "previousClose": 0.4827,
-        "timestamp": 1795802401000,
-        "percent": 142.3865755127408,
-        "marketCap": 4018292
-      },
-      {
-        "symbol": "POM",
-        "name": "Pomdoctor Limited",
-        "currency": "USD",
-        "price": 3.12,
-        "previousClose": 1.61,
-        "timestamp": 1795802400000,
-        "percent": 93.78881987577638,
-        "marketCap": 112214344
-      },
-      {
-        "symbol": "MNDR",
-        "name": "Mobile-health Network Solutions",
-        "currency": "USD",
-        "price": 0.9216,
-        "previousClose": 0.5048,
-        "timestamp": 1795802401000,
-        "percent": 82.56735340729,
-        "marketCap": 1276891
+        "price": 174.895,
+        "previousClose": 54.78,
+        "timestamp": 1796049364000,
+        "percent": 219.26798101496897,
+        "marketCap": 572606080
       },
       {
         "symbol": "AEHL",
         "name": "Antelope Enterprise Holdings Limited",
         "currency": "USD",
-        "price": 12.9,
-        "previousClose": 7.14,
-        "timestamp": 1795802401000,
-        "percent": 80.67226890756302,
-        "marketCap": 245291632
+        "price": 23.77,
+        "previousClose": 12.9,
+        "timestamp": 1796049240000,
+        "percent": 84.26356589147287,
+        "marketCap": 451983136
       },
       {
-        "symbol": "KIDZ",
-        "name": "KIDZ AI Inc.",
+        "symbol": "DDC",
+        "name": "DDC Enterprise Limited",
         "currency": "USD",
-        "price": 1.03,
-        "previousClose": 0.6487,
-        "timestamp": 1795802401000,
-        "percent": 58.77909665484815,
-        "marketCap": 1056018
+        "price": 1.15,
+        "previousClose": 0.688738,
+        "timestamp": 1796049351000,
+        "percent": 66.9720561374572,
+        "marketCap": 9811570
       },
       {
-        "symbol": "AMOD",
-        "name": "Alpha Modus Holdings, Inc.",
+        "symbol": "HCAI",
+        "name": "Huachen AI Parking Management Technology Holding Co., Ltd",
         "currency": "USD",
-        "price": 1.02,
-        "previousClose": 0.6611,
-        "timestamp": 1795802401000,
-        "percent": 54.28830736651036,
-        "marketCap": 65194040
+        "price": 3.97,
+        "previousClose": 2.4,
+        "timestamp": 1796049355000,
+        "percent": 65.41666666666669,
+        "marketCap": 2249580
+      },
+      {
+        "symbol": "CBIO",
+        "name": "Crescent Biopharma, Inc.",
+        "currency": "USD",
+        "price": 18.03,
+        "previousClose": 13.055,
+        "timestamp": 1796049349000,
+        "percent": 38.10800459594026,
+        "marketCap": 753391488
+      },
+      {
+        "symbol": "LICN",
+        "name": "Lichen International Limited",
+        "currency": "USD",
+        "price": 1.38,
+        "previousClose": 1.01,
+        "timestamp": 1796049357000,
+        "percent": 36.63366336633662,
+        "marketCap": 466809
+      },
+      {
+        "symbol": "VESI",
+        "name": "Vesicor Therapeutics Holdings, Inc.",
+        "currency": "USD",
+        "price": 1.04,
+        "previousClose": 0.7634,
+        "timestamp": 1796049367000,
+        "percent": 36.23264343725441,
+        "marketCap": 11791567
+      },
+      {
+        "symbol": "CIRC",
+        "name": "Circle8 Group, Inc.",
+        "currency": "USD",
+        "price": 0.185874,
+        "previousClose": 0.1368,
+        "timestamp": 1796049350000,
+        "percent": 35.87280701754387,
+        "marketCap": 21860390
+      },
+      {
+        "symbol": "MNDR",
+        "name": "Mobile-health Network Solutions",
+        "currency": "USD",
+        "price": 1.2494,
+        "previousClose": 0.9216,
+        "timestamp": 1796049358000,
+        "percent": 35.56857638888891,
+        "marketCap": 1731063
+      },
+      {
+        "symbol": "LAES",
+        "name": "SEALSQ Corp",
+        "currency": "USD",
+        "price": 1.84,
+        "previousClose": 1.37,
+        "timestamp": 1796049357000,
+        "percent": 34.30656934306568,
+        "marketCap": 413872224
+      },
+      {
+        "symbol": "SEER",
+        "name": "Seer, Inc.",
+        "currency": "USD",
+        "price": 1.88,
+        "previousClose": 1.43,
+        "timestamp": 1796049364000,
+        "percent": 31.46853146853146,
+        "marketCap": 104931760
+      },
+      {
+        "symbol": "GRNQ",
+        "name": "Greenpro Capital Corp.",
+        "currency": "USD",
+        "price": 9.355,
+        "previousClose": 7.35,
+        "timestamp": 1796049283000,
+        "percent": 27.27891156462585,
+        "marketCap": 16990420
+      },
+      {
+        "symbol": "BTQ",
+        "name": "BTQ Technologies Corp.",
+        "currency": "USD",
+        "price": 1.6791,
+        "previousClose": 1.36,
+        "timestamp": 1796049346000,
+        "percent": 23.463235294117645,
+        "marketCap": 251858672
+      },
+      {
+        "symbol": "QTRX",
+        "name": "Quanterix Corporation",
+        "currency": "USD",
+        "price": 2.2936,
+        "previousClose": 1.875,
+        "timestamp": 1796049362000,
+        "percent": 22.32533333333333,
+        "marketCap": 108896520
       },
       {
         "symbol": "DOGZ",
         "name": "Dogness (International) Corporation",
         "currency": "USD",
-        "price": 0.352,
-        "previousClose": 0.2282,
-        "timestamp": 1795802401000,
-        "percent": 54.25065731814198,
-        "marketCap": 6202471
+        "price": 0.4294,
+        "previousClose": 0.352,
+        "timestamp": 1796049347000,
+        "percent": 21.98863636363637,
+        "marketCap": 7566310
       },
       {
-        "symbol": "XCUR",
-        "name": "Exicure, Inc.",
+        "symbol": "APUS",
+        "name": "Apimeds Pharmaceuticals US, Inc.",
         "currency": "USD",
-        "price": 1.4,
-        "previousClose": 0.96,
-        "timestamp": 1795802400000,
-        "percent": 45.83333333333333,
-        "marketCap": 9164393
+        "price": 2.87,
+        "previousClose": 2.36,
+        "timestamp": 1796049347000,
+        "percent": 21.610169491525433,
+        "marketCap": 5302686
       },
       {
-        "symbol": "RETO",
-        "name": "ReTo Eco-Solutions, Inc.",
+        "symbol": "QUCY",
+        "name": "Quantum Cyber N.V.",
         "currency": "USD",
-        "price": 5.48,
-        "previousClose": 3.82,
-        "timestamp": 1795802400000,
-        "percent": 43.455497382198956,
-        "marketCap": 1623389
+        "price": 0.8141,
+        "previousClose": 0.6699,
+        "timestamp": 1796049358000,
+        "percent": 21.525600835945657,
+        "marketCap": 71023496
       },
       {
-        "symbol": "MPU",
-        "name": "Mega Matrix Inc.",
+        "symbol": "EPSM",
+        "name": "Epsium Enterprise Limited",
         "currency": "USD",
-        "price": 7.18,
-        "previousClose": 5.03,
-        "timestamp": 1795802400000,
-        "percent": 42.743538767395606,
-        "marketCap": 24564876
+        "price": 0.928,
+        "previousClose": 0.7651,
+        "timestamp": 1796049297000,
+        "percent": 21.291334466082866,
+        "marketCap": 12456575
       },
       {
-        "symbol": "AIIO",
-        "name": "Robo.ai Inc.",
+        "symbol": "SHAZ",
+        "name": "SharonAI Holdings Inc.",
         "currency": "USD",
-        "price": 7.33,
-        "previousClose": 5.17,
-        "timestamp": 1795802401000,
-        "percent": 41.77949709864603,
-        "marketCap": 69249296
+        "price": 20.885,
+        "previousClose": 17.28,
+        "timestamp": 1796049364000,
+        "percent": 20.862268518518512,
+        "marketCap": 803619904
       },
       {
-        "symbol": "SCLX",
-        "name": "Scilex Holding Company",
+        "symbol": "ARQQ",
+        "name": "Arqit Quantum Inc.",
         "currency": "USD",
-        "price": 0.909,
-        "previousClose": 0.6449,
-        "timestamp": 1795802400000,
-        "percent": 40.95208559466583,
-        "marketCap": 6394576
+        "price": 16.35,
+        "previousClose": 13.765,
+        "timestamp": 1796049342000,
+        "percent": 18.779513258263727,
+        "marketCap": 284529440
       },
       {
-        "symbol": "UFG",
-        "name": "Uni-Fuels Holdings Limited",
+        "symbol": "WFF",
+        "name": "WF Holding Limited",
         "currency": "USD",
-        "price": 2.41,
-        "previousClose": 1.72,
-        "timestamp": 1795802400000,
-        "percent": 40.116279069767444,
-        "marketCap": 7824065
+        "price": 1.2699,
+        "previousClose": 1.07,
+        "timestamp": 1796049367000,
+        "percent": 18.682242990654196,
+        "marketCap": 3193540
       },
       {
-        "symbol": "SPRC",
-        "name": "SciSparc Ltd.",
+        "symbol": "QNC",
+        "name": "Quantum eMotion Corp.",
         "currency": "USD",
-        "price": 1.4,
-        "previousClose": 1.004,
-        "timestamp": 1795802400000,
-        "percent": 39.4422310756972,
-        "marketCap": 1673964
+        "price": 1.0287,
+        "previousClose": 0.8674,
+        "timestamp": 1796049358000,
+        "percent": 18.595803550841605,
+        "marketCap": 234585504
       },
       {
-        "symbol": "FOFO",
-        "name": "Hang Feng Technology Innovation Co., Ltd.",
+        "symbol": "AXNX",
+        "name": "Axonex AI Group Limited",
         "currency": "USD",
-        "price": 2.56,
-        "previousClose": 1.85,
-        "timestamp": 1795802401000,
-        "percent": 38.378378378378365,
-        "marketCap": 20149760
+        "price": 1.03,
+        "previousClose": 0.87,
+        "timestamp": 1795802369000,
+        "percent": 18.39080459770115,
+        "marketCap": 6547802
       },
       {
-        "symbol": "ECX",
-        "name": "ECARX Holdings Inc.",
+        "symbol": "BRAI",
+        "name": "Braiin Limited",
         "currency": "USD",
-        "price": 0.8069,
-        "previousClose": 0.5849,
-        "timestamp": 1795802400000,
-        "percent": 37.955206018122745,
-        "marketCap": 317104352
+        "price": 1.87,
+        "previousClose": 1.59,
+        "timestamp": 1796049339000,
+        "percent": 17.610062893081757,
+        "marketCap": 385384992
       },
       {
-        "symbol": "BBCI",
-        "name": "Bradbury Capital Inc.",
+        "symbol": "COPR",
+        "name": "Idaho Copper Corporation",
         "currency": "USD",
-        "price": 3.04,
-        "previousClose": 2.21,
-        "timestamp": 1795802401000,
-        "percent": 37.55656108597285,
-        "marketCap": 122385216
+        "price": 0.991,
+        "previousClose": 0.8429,
+        "timestamp": 1796049158000,
+        "percent": 17.570293035947326,
+        "marketCap": 17549888
       },
       {
-        "symbol": "FISN",
-        "name": "Deep Fission, Inc.",
+        "symbol": "WQEY",
+        "name": "WISeQey Corp.",
         "currency": "USD",
-        "price": 3.8,
-        "previousClose": 2.83,
-        "timestamp": 1795802401000,
-        "percent": 34.275618374558306,
-        "marketCap": 223856432
+        "price": 6.6595,
+        "previousClose": 5.7,
+        "timestamp": 1796049314000,
+        "percent": 16.833333333333343,
+        "marketCap": 38102624
       },
       {
-        "symbol": "RAYA",
-        "name": "Erayak Power Solution Group Inc.",
+        "symbol": "INTZ",
+        "name": "Intrusion Inc.",
         "currency": "USD",
-        "price": 0.8747,
-        "previousClose": 0.655,
-        "timestamp": 1795802400000,
-        "percent": 33.54198473282444,
-        "marketCap": 940470
+        "price": 0.285101,
+        "previousClose": 0.245,
+        "timestamp": 1796049351000,
+        "percent": 16.367755102040825,
+        "marketCap": 7868623
       },
       {
-        "symbol": "NXAT",
-        "name": "Nexus Advanced Technologies Inc.",
+        "symbol": "AUXX",
+        "name": "Gold X2 Mining Inc.",
         "currency": "USD",
-        "price": 0.8604,
-        "previousClose": 0.6448,
-        "timestamp": 1795802400000,
-        "percent": 33.43672456575681,
-        "marketCap": 2784742
+        "price": 2.78,
+        "previousClose": 2.39,
+        "timestamp": 1795802390000,
+        "percent": 16.317991631799146,
+        "marketCap": 283979744
       },
       {
-        "symbol": "WXM",
-        "name": "WF International Limited",
+        "symbol": "BRBI",
+        "name": "BRBI BR Partners S.A.",
         "currency": "USD",
-        "price": 1.43,
-        "previousClose": 1.08,
-        "timestamp": 1795802400000,
-        "percent": 32.4074074074074,
-        "marketCap": 4458149
+        "price": 8.31,
+        "previousClose": 7.16,
+        "timestamp": 1795802280000,
+        "percent": 16.06145251396649,
+        "marketCap": 218128592
       },
       {
-        "symbol": "SIDU",
-        "name": "Sidus Space, Inc.",
+        "symbol": "XELB",
+        "name": "Xcel Brands, Inc.",
         "currency": "USD",
-        "price": 1.07,
-        "previousClose": 0.822,
-        "timestamp": 1795802400000,
-        "percent": 30.17031630170317,
-        "marketCap": 108311104
-      },
-      {
-        "symbol": "GOVX",
-        "name": "GeoVax Labs, Inc.",
-        "currency": "USD",
-        "price": 2.29,
-        "previousClose": 1.76,
-        "timestamp": 1795802401000,
-        "percent": 30.113636363636374,
-        "marketCap": 1246797
-      },
-      {
-        "symbol": "NA",
-        "name": "Nano Labs Ltd",
-        "currency": "USD",
-        "price": 1.28,
-        "previousClose": 0.985,
-        "timestamp": 1795802385000,
-        "percent": 29.949238578680216,
-        "marketCap": 29714034
+        "price": 0.405854,
+        "previousClose": 0.3498,
+        "timestamp": 1796049232000,
+        "percent": 16.024585477415656,
+        "marketCap": 3090260
       }
     ],
     "mid": [
       {
-        "symbol": "XP",
-        "name": "XP Inc.",
+        "symbol": "LIND",
+        "name": "Lindblad Expeditions Holdings, Inc.",
         "currency": "USD",
-        "price": 16.99,
-        "previousClose": 14.39,
-        "timestamp": 1795802400000,
-        "percent": 18.06810284920082,
-        "marketCap": 8423278592
-      },
-      {
-        "symbol": "INTR",
-        "name": "Inter & Co, Inc.",
-        "currency": "USD",
-        "price": 4.66,
-        "previousClose": 4.01,
-        "timestamp": 1795802401000,
-        "percent": 16.209476309226932,
-        "marketCap": 2057591424
-      },
-      {
-        "symbol": "VERA",
-        "name": "Vera Therapeutics, Inc.",
-        "currency": "USD",
-        "price": 34.26,
-        "previousClose": 29.5,
-        "timestamp": 1795802400000,
-        "percent": 16.135593220338972,
-        "marketCap": 2476955648
-      },
-      {
-        "symbol": "AYA",
-        "name": "Aya Gold & Silver Inc.",
-        "currency": "USD",
-        "price": 22.84,
-        "previousClose": 19.86,
-        "timestamp": 1795802401000,
-        "percent": 15.005035246727093,
-        "marketCap": 3293422080
-      },
-      {
-        "symbol": "MGRT",
-        "name": "Mega Fortune Company Limited",
-        "currency": "USD",
-        "price": 154.87,
-        "previousClose": 136.05,
-        "timestamp": 1795798369000,
-        "percent": 13.833149577361258,
-        "marketCap": 2129462400
+        "price": 40.39,
+        "previousClose": 32.49,
+        "timestamp": 1796049357000,
+        "percent": 24.315173899661424,
+        "marketCap": 2650482688
       },
       {
         "symbol": "AXTI",
         "name": "AXT, Inc.",
         "currency": "USD",
-        "price": 36.37,
-        "previousClose": 31.98,
-        "timestamp": 1795802401000,
-        "percent": 13.727329580988101,
-        "marketCap": 2390321920
-      },
-      {
-        "symbol": "SA",
-        "name": "Seabridge Gold Inc.",
-        "currency": "USD",
-        "price": 21.52,
-        "previousClose": 18.99,
-        "timestamp": 1795802402000,
-        "percent": 13.322801474460256,
-        "marketCap": 2325878528
-      },
-      {
-        "symbol": "SKE",
-        "name": "Skeena Resources Limited",
-        "currency": "USD",
-        "price": 29.14,
-        "previousClose": 25.93,
-        "timestamp": 1795802402000,
-        "percent": 12.379483224064792,
-        "marketCap": 3661267456
-      },
-      {
-        "symbol": "EXK",
-        "name": "Endeavour Silver Corp.",
-        "currency": "USD",
-        "price": 6.87,
-        "previousClose": 6.14,
-        "timestamp": 1795802402000,
-        "percent": 11.889250814332254,
-        "marketCap": 2035081216
+        "price": 40.1883,
+        "previousClose": 36.37,
+        "timestamp": 1796049348000,
+        "percent": 10.498487764641196,
+        "marketCap": 2641269760
       },
       {
         "symbol": "AAOI",
         "name": "Applied Optoelectronics, Inc.",
         "currency": "USD",
-        "price": 40.9,
-        "previousClose": 37.02,
-        "timestamp": 1795802401000,
-        "percent": 10.480821177741738,
-        "marketCap": 3712554752
+        "price": 44.73,
+        "previousClose": 40.9,
+        "timestamp": 1796049346000,
+        "percent": 9.364303178484112,
+        "marketCap": 4060209408
       },
       {
-        "symbol": "MAAS",
-        "name": "Maase Inc.",
+        "symbol": "IREN",
+        "name": "IREN Limited",
         "currency": "USD",
-        "price": 11.13,
-        "previousClose": 10.08,
-        "timestamp": 1795802401000,
-        "percent": 10.416666666666675,
-        "marketCap": 4921912832
+        "price": 14.8699,
+        "previousClose": 13.61,
+        "timestamp": 1796049357000,
+        "percent": 9.257163850110217,
+        "marketCap": 6310151680
       },
       {
-        "symbol": "EQPT",
-        "name": "EquipmentShare.com Inc.",
+        "symbol": "CIFR",
+        "name": "Cipher Digital Inc.",
         "currency": "USD",
-        "price": 16.29,
-        "previousClose": 14.8,
-        "timestamp": 1795802400000,
-        "percent": 10.067567567567547,
-        "marketCap": 4133428736
+        "price": 6.12,
+        "previousClose": 5.68,
+        "timestamp": 1796049350000,
+        "percent": 7.7464788732394485,
+        "marketCap": 2792954368
       },
       {
-        "symbol": "EGO",
-        "name": "Eldorado Gold Corporation",
+        "symbol": "VSAT",
+        "name": "Viasat, Inc.",
         "currency": "USD",
-        "price": 30.44,
-        "previousClose": 27.66,
-        "timestamp": 1795802402000,
-        "percent": 10.050614605929153,
-        "marketCap": 7946700800
+        "price": 69.58,
+        "previousClose": 64.6,
+        "timestamp": 1796049355000,
+        "percent": 7.708978328173388,
+        "marketCap": 9684811776
       },
       {
-        "symbol": "PPTA",
-        "name": "Perpetua Resources Corp.",
+        "symbol": "IESC",
+        "name": "IES Holdings, Inc.",
         "currency": "USD",
-        "price": 16.73,
-        "previousClose": 15.21,
-        "timestamp": 1795802400000,
-        "percent": 9.993425378040754,
-        "marketCap": 2092886144
-      },
-      {
-        "symbol": "LFTO",
-        "name": "Liftoff Mobile, Inc.",
-        "currency": "USD",
-        "price": 26.14,
-        "previousClose": 23.79,
-        "timestamp": 1795802401000,
-        "percent": 9.878100042034465,
-        "marketCap": 4429273088
-      },
-      {
-        "symbol": "ACCV",
-        "name": "Accelevation Holdings Corp.",
-        "currency": "USD",
-        "price": 10.46,
-        "previousClose": 9.52,
-        "timestamp": 1795802401000,
-        "percent": 9.873949579831942,
-        "marketCap": 2327789824
-      },
-      {
-        "symbol": "AG",
-        "name": "First Majestic Silver Corp.",
-        "currency": "USD",
-        "price": 12.33,
-        "previousClose": 11.23,
-        "timestamp": 1795802402000,
-        "percent": 9.795191451469275,
-        "marketCap": 6079331328
+        "price": 191.03,
+        "previousClose": 178.64,
+        "timestamp": 1796049352000,
+        "percent": 6.935736677116,
+        "marketCap": 7624376320
       },
       {
         "symbol": "OUST",
         "name": "Ouster, Inc.",
         "currency": "USD",
-        "price": 28.2226,
-        "previousClose": 25.77,
-        "timestamp": 1795802400000,
-        "percent": 9.517268141249513,
-        "marketCap": 2060169984
+        "price": 30.1,
+        "previousClose": 28.2226,
+        "timestamp": 1796049360000,
+        "percent": 6.652115680341297,
+        "marketCap": 2197214720
       },
       {
-        "symbol": "RGC",
-        "name": "Regencell Bioscience Holdings Limited",
+        "symbol": "ACMR",
+        "name": "ACM Research, Inc.",
         "currency": "USD",
-        "price": 4.98,
-        "previousClose": 4.55,
-        "timestamp": 1795802400000,
-        "percent": 9.450549450549461,
-        "marketCap": 2469504256
+        "price": 46.3,
+        "previousClose": 43.42,
+        "timestamp": 1796049337000,
+        "percent": 6.632888070013809,
+        "marketCap": 3241516544
       },
       {
-        "symbol": "TXR",
-        "name": "Torex Resources Inc.",
+        "symbol": "MXL",
+        "name": "MaxLinear, Inc.",
         "currency": "USD",
-        "price": 49.47,
-        "previousClose": 45.33,
-        "timestamp": 1795802402000,
-        "percent": 9.133024487094632,
-        "marketCap": 4464686592
+        "price": 47.69,
+        "previousClose": 44.83,
+        "timestamp": 1796049353000,
+        "percent": 6.379656480035689,
+        "marketCap": 4339790336
       },
       {
-        "symbol": "SBSW",
-        "name": "Sibanye Stillwater Limited",
+        "symbol": "WULF",
+        "name": "TeraWulf Inc.",
         "currency": "USD",
-        "price": 8.48,
-        "previousClose": 7.79,
-        "timestamp": 1795802402000,
-        "percent": 8.857509627727866,
-        "marketCap": 6134179840
+        "price": 11.4,
+        "previousClose": 10.77,
+        "timestamp": 1796049366000,
+        "percent": 5.84958217270195,
+        "marketCap": 5717346304
       },
       {
-        "symbol": "CIG-C",
-        "name": "Companhia Energética de Minas Gerais - CEMIG",
+        "symbol": "SMTC",
+        "name": "Semtech Corporation",
         "currency": "USD",
-        "price": 3.1303,
-        "previousClose": 2.88,
-        "timestamp": 1795802271000,
-        "percent": 8.690972222222237,
-        "marketCap": 8954792960
+        "price": 102.815,
+        "previousClose": 97.36,
+        "timestamp": 1796049360000,
+        "percent": 5.6029170090386105,
+        "marketCap": 9641039872
       },
       {
-        "symbol": "RGTI",
-        "name": "Rigetti Computing, Inc.",
+        "symbol": "VICR",
+        "name": "Vicor Corporation",
         "currency": "USD",
-        "price": 8.53,
-        "previousClose": 7.85,
-        "timestamp": 1795802400000,
-        "percent": 8.662420382165603,
-        "marketCap": 2923939072
+        "price": 138.5,
+        "previousClose": 131.17,
+        "timestamp": 1796049358000,
+        "percent": 5.588168026225526,
+        "marketCap": 6391581184
+      },
+      {
+        "symbol": "PENG",
+        "name": "Penguin Solutions, Inc.",
+        "currency": "USD",
+        "price": 41.5171,
+        "previousClose": 39.35,
+        "timestamp": 1796049356000,
+        "percent": 5.507242693773828,
+        "marketCap": 2516627200
       },
       {
         "symbol": "TTMI",
         "name": "TTM Technologies, Inc.",
         "currency": "USD",
-        "price": 63.16,
-        "previousClose": 58.17,
-        "timestamp": 1795802400000,
-        "percent": 8.578304968196647,
-        "marketCap": 6655517696
+        "price": 66.58,
+        "previousClose": 63.16,
+        "timestamp": 1796049364000,
+        "percent": 5.414819506016477,
+        "marketCap": 7015902208
       },
       {
-        "symbol": "IAG",
-        "name": "IAMGOLD Corporation",
+        "symbol": "HUT",
+        "name": "Hut 8 Corp.",
         "currency": "USD",
-        "price": 17.34,
-        "previousClose": 16,
-        "timestamp": 1795802402000,
-        "percent": 8.375,
-        "marketCap": 9826578432
+        "price": 55.27,
+        "previousClose": 52.46,
+        "timestamp": 1796049354000,
+        "percent": 5.356462066336265,
+        "marketCap": 6634475520
       },
       {
-        "symbol": "QBTS",
-        "name": "D-Wave Quantum Inc.",
+        "symbol": "TSAT",
+        "name": "Telesat Corporation",
         "currency": "USD",
-        "price": 7.58,
-        "previousClose": 7,
-        "timestamp": 1795802400000,
-        "percent": 8.285714285714295,
-        "marketCap": 2880877568
+        "price": 46.03,
+        "previousClose": 43.72,
+        "timestamp": 1796049340000,
+        "percent": 5.283623055809694,
+        "marketCap": 2369315840
       },
       {
-        "symbol": "ALM",
-        "name": "Almonty Industries Inc.",
+        "symbol": "FPS",
+        "name": "Forgent Power Solutions, Inc.",
         "currency": "USD",
-        "price": 7.34,
-        "previousClose": 6.78,
-        "timestamp": 1795802400000,
-        "percent": 8.25958702064895,
-        "marketCap": 2096820096
+        "price": 20.66,
+        "previousClose": 19.63,
+        "timestamp": 1796049347000,
+        "percent": 5.247070809984722,
+        "marketCap": 6289501184
       },
       {
-        "symbol": "BTG",
-        "name": "B2Gold Corp.",
+        "symbol": "VSH",
+        "name": "Vishay Intertechnology, Inc.",
         "currency": "USD",
-        "price": 4.85,
-        "previousClose": 4.48,
-        "timestamp": 1795802400000,
-        "percent": 8.258928571428559,
-        "marketCap": 6388519936
+        "price": 25.26,
+        "previousClose": 24.02,
+        "timestamp": 1796049359000,
+        "percent": 5.1623646960865965,
+        "marketCap": 3874491904
       },
       {
-        "symbol": "FIGS",
-        "name": "FIGS, Inc.",
+        "symbol": "LBTYB",
+        "name": "Liberty Global Ltd.",
         "currency": "USD",
-        "price": 22.59,
-        "previousClose": 20.88,
-        "timestamp": 1795802402000,
-        "percent": 8.18965517241379,
-        "marketCap": 3744780800
+        "price": 12.98,
+        "previousClose": 12.37,
+        "timestamp": 1796049001000,
+        "percent": 4.931285367825389,
+        "marketCap": 4314444288
       },
       {
-        "symbol": "AUGO",
-        "name": "Aura Minerals Inc.",
+        "symbol": "MARA",
+        "name": "MARA Holdings, Inc.",
         "currency": "USD",
-        "price": 68.09,
-        "previousClose": 62.94,
-        "timestamp": 1795802401000,
-        "percent": 8.182395932634257,
-        "marketCap": 5709675520
+        "price": 5.865,
+        "previousClose": 5.59,
+        "timestamp": 1796049358000,
+        "percent": 4.919499105545633,
+        "marketCap": 2272138496
+      },
+      {
+        "symbol": "NVTS",
+        "name": "Navitas Semiconductor Corporation",
+        "currency": "USD",
+        "price": 7.61,
+        "previousClose": 7.26,
+        "timestamp": 1796049359000,
+        "percent": 4.820936639118467,
+        "marketCap": 2050952320
+      },
+      {
+        "symbol": "CORZ",
+        "name": "Core Scientific, Inc.",
+        "currency": "USD",
+        "price": 11.9,
+        "previousClose": 11.36,
+        "timestamp": 1796049349000,
+        "percent": 4.753521126760574,
+        "marketCap": 3834610688
+      },
+      {
+        "symbol": "SIG",
+        "name": "Signet Jewelers Limited",
+        "currency": "USD",
+        "price": 110.95,
+        "previousClose": 105.93,
+        "timestamp": 1796049321000,
+        "percent": 4.738978570754271,
+        "marketCap": 4251298048
+      },
+      {
+        "symbol": "APLD",
+        "name": "Applied Digital Corporation",
+        "currency": "USD",
+        "price": 13.6,
+        "previousClose": 12.99,
+        "timestamp": 1796049347000,
+        "percent": 4.695919938414161,
+        "marketCap": 4112465152
+      },
+      {
+        "symbol": "TWST",
+        "name": "Twist Bioscience Corporation",
+        "currency": "USD",
+        "price": 114.9063,
+        "previousClose": 109.88,
+        "timestamp": 1796049360000,
+        "percent": 4.574353840553336,
+        "marketCap": 7834161152
+      },
+      {
+        "symbol": "BETA",
+        "name": "BETA Technologies, Inc.",
+        "currency": "USD",
+        "price": 17.94,
+        "previousClose": 17.16,
+        "timestamp": 1796049322000,
+        "percent": 4.545454545454541,
+        "marketCap": 4215237888
+      },
+      {
+        "symbol": "CECO",
+        "name": "CECO Environmental Corp.",
+        "currency": "USD",
+        "price": 49.8699,
+        "previousClose": 47.73,
+        "timestamp": 1796049288000,
+        "percent": 4.483343808925211,
+        "marketCap": 2923733760
+      },
+      {
+        "symbol": "VIAV",
+        "name": "Viavi Solutions Inc.",
+        "currency": "USD",
+        "price": 29.35,
+        "previousClose": 28.15,
+        "timestamp": 1796049365000,
+        "percent": 4.262877442273538,
+        "marketCap": 7217814528
+      },
+      {
+        "symbol": "GEO",
+        "name": "The GEO Group, Inc.",
+        "currency": "USD",
+        "price": 32.14,
+        "previousClose": 30.83,
+        "timestamp": 1796049341000,
+        "percent": 4.24910801167695,
+        "marketCap": 4230253312
       }
     ],
     "large": [
       {
+        "symbol": "SMMT",
+        "name": "Summit Therapeutics Inc.",
+        "currency": "USD",
+        "price": 17.78,
+        "previousClose": 10.63,
+        "timestamp": 1796049286000,
+        "percent": 67.26246472248354,
+        "marketCap": 14219802624
+      },
+      {
         "symbol": "SNDK",
         "name": "Sandisk Corporation",
         "currency": "USD",
-        "price": 85.36,
-        "previousClose": 73.61,
-        "timestamp": 1795802400000,
-        "percent": 15.962505094416525,
-        "marketCap": 97166557184
+        "price": 94.243,
+        "previousClose": 85.36,
+        "timestamp": 1796049365000,
+        "percent": 10.406513589503286,
+        "marketCap": 107278204928
       },
       {
         "symbol": "COHR",
         "name": "Coherent Corp.",
         "currency": "USD",
-        "price": 223.79,
-        "previousClose": 196.19,
-        "timestamp": 1795802402000,
-        "percent": 14.067995310668223,
-        "marketCap": 44077379584
+        "price": 243.7,
+        "previousClose": 224,
+        "timestamp": 1796049350000,
+        "percent": 8.794642857142843,
+        "marketCap": 47998828544
       },
       {
         "symbol": "ANT",
-        "name": "Anthropic, PBC",
+        "name": "Anthropic, PBC Class A Common Stock",
         "currency": "USD",
-        "price": 91.88,
-        "previousClose": 82.79,
-        "timestamp": 1795802401000,
-        "percent": 10.979586906631212,
-        "marketCap": 1228127076352
-      },
-      {
-        "symbol": "KNTK",
-        "name": "Kinetik Holdings Inc.",
-        "currency": "USD",
-        "price": 59.76,
-        "previousClose": 54.7,
-        "timestamp": 1795802402000,
-        "percent": 9.250457038391225,
-        "marketCap": 10232260608
-      },
-      {
-        "symbol": "ALAB",
-        "name": "Astera Labs, Inc.",
-        "currency": "USD",
-        "price": 206.84,
-        "previousClose": 190.34,
-        "timestamp": 1795802401000,
-        "percent": 8.668698119155206,
-        "marketCap": 36151926784
-      },
-      {
-        "symbol": "CDE",
-        "name": "Coeur Mining, Inc.",
-        "currency": "USD",
-        "price": 12.76,
-        "previousClose": 11.75,
-        "timestamp": 1795802402000,
-        "percent": 8.59574468085107,
-        "marketCap": 13039489024
-      },
-      {
-        "symbol": "EQX",
-        "name": "Equinox Gold Corp.",
-        "currency": "USD",
-        "price": 9.84,
-        "previousClose": 9.07,
-        "timestamp": 1795802400000,
-        "percent": 8.489525909592066,
-        "marketCap": 11764616192
-      },
-      {
-        "symbol": "CRDO",
-        "name": "Credo Technology Group Holding Ltd",
-        "currency": "USD",
-        "price": 115.57,
-        "previousClose": 106.795,
-        "timestamp": 1795802401000,
-        "percent": 8.216676810712098,
-        "marketCap": 21721604096
-      },
-      {
-        "symbol": "RKLB",
-        "name": "Rocket Lab Corporation",
-        "currency": "USD",
-        "price": 50.88,
-        "previousClose": 47.02,
-        "timestamp": 1795802400000,
-        "percent": 8.209272649936207,
-        "marketCap": 34240823296
-      },
-      {
-        "symbol": "LITE",
-        "name": "Lumentum Holdings Inc.",
-        "currency": "USD",
-        "price": 514.63,
-        "previousClose": 476.58,
-        "timestamp": 1795802401000,
-        "percent": 7.9839691132653545,
-        "marketCap": 46669176832
+        "price": 99.72,
+        "previousClose": 91.88,
+        "timestamp": 1796049347000,
+        "percent": 8.532868959512419,
+        "marketCap": 1332921630720
       },
       {
         "symbol": "STX",
         "name": "Seagate Technology Holdings plc",
         "currency": "USD",
-        "price": 509.66,
-        "previousClose": 472.33,
-        "timestamp": 1795802400000,
-        "percent": 7.903372642008777,
-        "marketCap": 116998111232
-      },
-      {
-        "symbol": "NTSK",
-        "name": "Netskope, Inc.",
-        "currency": "USD",
-        "price": 28.5,
-        "previousClose": 26.44,
-        "timestamp": 1795802400000,
-        "percent": 7.791225416036296,
-        "marketCap": 11644750848
-      },
-      {
-        "symbol": "MU",
-        "name": "Micron Technology, Inc.",
-        "currency": "USD",
-        "price": 646.95,
-        "previousClose": 601.25,
-        "timestamp": 1795802401000,
-        "percent": 7.6008316008316035,
-        "marketCap": 734245748736
-      },
-      {
-        "symbol": "NXT",
-        "name": "Nextpower Inc.",
-        "currency": "USD",
-        "price": 74.18,
-        "previousClose": 68.99,
-        "timestamp": 1795802400000,
-        "percent": 7.52282939556459,
-        "marketCap": 11311290368
-      },
-      {
-        "symbol": "AEM",
-        "name": "Agnico Eagle Mines Limited",
-        "currency": "USD",
-        "price": 173.3,
-        "previousClose": 161.2,
-        "timestamp": 1795802402000,
-        "percent": 7.506203473945416,
-        "marketCap": 87611211776
-      },
-      {
-        "symbol": "GNRC",
-        "name": "Generac Holdings Inc.",
-        "currency": "USD",
-        "price": 219.17,
-        "previousClose": 203.99,
-        "timestamp": 1795802402000,
-        "percent": 7.441541252022144,
-        "marketCap": 12928615424
-      },
-      {
-        "symbol": "PAAS",
-        "name": "Pan American Silver Corp.",
-        "currency": "USD",
-        "price": 34.98,
-        "previousClose": 32.56,
-        "timestamp": 1795802402000,
-        "percent": 7.432432432432412,
-        "marketCap": 14423022592
-      },
-      {
-        "symbol": "MRVL",
-        "name": "Marvell Technology, Inc.",
-        "currency": "USD",
-        "price": 140.54,
-        "previousClose": 130.93,
-        "timestamp": 1795802401000,
-        "percent": 7.339799893072629,
-        "marketCap": 126453088256
+        "price": 552.32,
+        "previousClose": 509.66,
+        "timestamp": 1796049362000,
+        "percent": 8.370286073068334,
+        "marketCap": 126791188480
       },
       {
         "symbol": "WDC",
         "name": "Western Digital Corporation",
         "currency": "USD",
-        "price": 292.11,
-        "previousClose": 272.45,
-        "timestamp": 1795802400000,
-        "percent": 7.216002936318611,
-        "marketCap": 109343563776
+        "price": 316.36,
+        "previousClose": 292.11,
+        "timestamp": 1796049367000,
+        "percent": 8.301667180171846,
+        "marketCap": 118420905984
       },
       {
-        "symbol": "P",
-        "name": "Everpure, Inc.",
+        "symbol": "CIEN",
+        "name": "Ciena Corporation",
         "currency": "USD",
-        "price": 101.46,
-        "previousClose": 94.69,
-        "timestamp": 1795802500000,
-        "percent": 7.149646213961347,
-        "marketCap": 33809238016
-      },
-      {
-        "symbol": "SITM",
-        "name": "SiTime Corporation",
-        "currency": "USD",
-        "price": 413.31,
-        "previousClose": 386.13,
-        "timestamp": 1795802400000,
-        "percent": 7.039080102556139,
-        "marketCap": 12485984256
-      },
-      {
-        "symbol": "KGC",
-        "name": "Kinross Gold Corporation",
-        "currency": "USD",
-        "price": 19.69,
-        "previousClose": 18.42,
-        "timestamp": 1795802402000,
-        "percent": 6.894679695982631,
-        "marketCap": 23195572224
-      },
-      {
-        "symbol": "IP",
-        "name": "International Paper Company",
-        "currency": "USD",
-        "price": 34.29,
-        "previousClose": 32.08,
-        "timestamp": 1795802402000,
-        "percent": 6.889027431421457,
-        "marketCap": 18160070656
-      },
-      {
-        "symbol": "WPM",
-        "name": "Wheaton Precious Metals Corp.",
-        "currency": "USD",
-        "price": 131.02,
-        "previousClose": 122.6,
-        "timestamp": 1795802402000,
-        "percent": 6.867862969004901,
-        "marketCap": 59507838976
-      },
-      {
-        "symbol": "DELL",
-        "name": "Dell Technologies Inc.",
-        "currency": "USD",
-        "price": 316.96,
-        "previousClose": 297.06,
-        "timestamp": 1795802573000,
-        "percent": 6.6989833703628765,
-        "marketCap": 201527197696
-      },
-      {
-        "symbol": "TSEM",
-        "name": "Tower Semiconductor Ltd.",
-        "currency": "USD",
-        "price": 129.89,
-        "previousClose": 121.74,
-        "timestamp": 1795802400000,
-        "percent": 6.694595038606854,
-        "marketCap": 14744809472
+        "price": 277.955,
+        "previousClose": 257.1,
+        "timestamp": 1796049350000,
+        "percent": 8.111629716063762,
+        "marketCap": 39416385536
       },
       {
         "symbol": "BE",
         "name": "Bloom Energy Corporation",
         "currency": "USD",
-        "price": 163.02,
-        "previousClose": 152.89,
-        "timestamp": 1795802402000,
-        "percent": 6.625678592452111,
-        "marketCap": 48197955584
+        "price": 175.96,
+        "previousClose": 163.03,
+        "timestamp": 1796049348000,
+        "percent": 7.931055633932416,
+        "marketCap": 52023754752
       },
       {
-        "symbol": "ANET",
-        "name": "Arista Networks, Inc.",
+        "symbol": "LITE",
+        "name": "Lumentum Holdings Inc.",
         "currency": "USD",
-        "price": 174.73,
-        "previousClose": 163.99,
-        "timestamp": 1795802402000,
-        "percent": 6.549179828038287,
-        "marketCap": 220754296832
+        "price": 555.23,
+        "previousClose": 514.63,
+        "timestamp": 1796049357000,
+        "percent": 7.889163088043838,
+        "marketCap": 50350981120
       },
       {
-        "symbol": "FROG",
-        "name": "JFrog Ltd.",
+        "symbol": "NBIS",
+        "name": "Nebius Group N.V.",
         "currency": "USD",
-        "price": 111.52,
-        "previousClose": 104.85,
-        "timestamp": 1795802400000,
-        "percent": 6.361468764902245,
-        "marketCap": 13897902080
+        "price": 96.255,
+        "previousClose": 89.46,
+        "timestamp": 1796049360000,
+        "percent": 7.595573440643855,
+        "marketCap": 28193318912
       },
       {
-        "symbol": "QCOM",
-        "name": "QUALCOMM Incorporated",
+        "symbol": "CRDO",
+        "name": "Credo Technology Group Holding Ltd",
         "currency": "USD",
-        "price": 179.27,
-        "previousClose": 168.66,
-        "timestamp": 1795802400000,
-        "percent": 6.290762480730483,
-        "marketCap": 191818907648
+        "price": 123.32,
+        "previousClose": 115.57,
+        "timestamp": 1796049350000,
+        "percent": 6.705892532664182,
+        "marketCap": 23178229760
+      },
+      {
+        "symbol": "MU",
+        "name": "Micron Technology, Inc.",
+        "currency": "USD",
+        "price": 690.32,
+        "previousClose": 646.95,
+        "timestamp": 1796049359000,
+        "percent": 6.703763814823405,
+        "marketCap": 783467806720
+      },
+      {
+        "symbol": "ASTS",
+        "name": "AST SpaceMobile, Inc.",
+        "currency": "USD",
+        "price": 28.6,
+        "previousClose": 26.85,
+        "timestamp": 1796049348000,
+        "percent": 6.517690875232773,
+        "marketCap": 11460820992
+      },
+      {
+        "symbol": "PANW",
+        "name": "Palo Alto Networks, Inc.",
+        "currency": "USD",
+        "price": 389.74,
+        "previousClose": 366.76,
+        "timestamp": 1796049361000,
+        "percent": 6.265677827462102,
+        "marketCap": 319976538112
+      },
+      {
+        "symbol": "CLS",
+        "name": "Celestica Inc.",
+        "currency": "USD",
+        "price": 215.78,
+        "previousClose": 203.15,
+        "timestamp": 1796049349000,
+        "percent": 6.2170809746492806,
+        "marketCap": 27212406784
+      },
+      {
+        "symbol": "FLEX",
+        "name": "Flex Ltd.",
+        "currency": "USD",
+        "price": 73.815,
+        "previousClose": 69.77,
+        "timestamp": 1796049346000,
+        "percent": 5.797620753905686,
+        "marketCap": 27271749632
+      },
+      {
+        "symbol": "ALAB",
+        "name": "Astera Labs, Inc.",
+        "currency": "USD",
+        "price": 218.725,
+        "previousClose": 206.84,
+        "timestamp": 1796049347000,
+        "percent": 5.7459872365113185,
+        "marketCap": 38229213184
+      },
+      {
+        "symbol": "CRWV",
+        "name": "CoreWeave, Inc.",
+        "currency": "USD",
+        "price": 46.6,
+        "previousClose": 44.15,
+        "timestamp": 1796049351000,
+        "percent": 5.549263873159682,
+        "marketCap": 25915457536
+      },
+      {
+        "symbol": "IONQ",
+        "name": "IonQ, Inc.",
+        "currency": "USD",
+        "price": 26.365,
+        "previousClose": 24.9827,
+        "timestamp": 1796049355000,
+        "percent": 5.533028855968314,
+        "marketCap": 12203880448
+      },
+      {
+        "symbol": "P",
+        "name": "Everpure, Inc.",
+        "currency": "USD",
+        "price": 106.9,
+        "previousClose": 101.5,
+        "timestamp": 1796049361000,
+        "percent": 5.320197044334973,
+        "marketCap": 35621994496
+      },
+      {
+        "symbol": "LSCC",
+        "name": "Lattice Semiconductor Corporation",
+        "currency": "USD",
+        "price": 109.08,
+        "previousClose": 103.62,
+        "timestamp": 1796049353000,
+        "percent": 5.26925303995367,
+        "marketCap": 15513978880
+      },
+      {
+        "symbol": "MRVL",
+        "name": "Marvell Technology, Inc.",
+        "currency": "USD",
+        "price": 147.9,
+        "previousClose": 140.54,
+        "timestamp": 1796049358000,
+        "percent": 5.23694321901238,
+        "marketCap": 133075369984
+      },
+      {
+        "symbol": "TSEM",
+        "name": "Tower Semiconductor Ltd.",
+        "currency": "USD",
+        "price": 136.65,
+        "previousClose": 129.89,
+        "timestamp": 1796049366000,
+        "percent": 5.2044037262299,
+        "marketCap": 15512187904
+      },
+      {
+        "symbol": "RKLB",
+        "name": "Rocket Lab Corporation",
+        "currency": "USD",
+        "price": 53.495,
+        "previousClose": 50.88,
+        "timestamp": 1796049362000,
+        "percent": 5.139544025157217,
+        "marketCap": 36000645120
+      },
+      {
+        "symbol": "ENTG",
+        "name": "Entegris, Inc.",
+        "currency": "USD",
+        "price": 142.97,
+        "previousClose": 135.99,
+        "timestamp": 1796049346000,
+        "percent": 5.132730347819692,
+        "marketCap": 21774331904
+      },
+      {
+        "symbol": "DELL",
+        "name": "Dell Technologies Inc.",
+        "currency": "USD",
+        "price": 333.2132,
+        "previousClose": 316.96,
+        "timestamp": 1796049352000,
+        "percent": 5.127839475012608,
+        "marketCap": 211861192704
+      },
+      {
+        "symbol": "SITM",
+        "name": "SiTime Corporation",
+        "currency": "USD",
+        "price": 434.4125,
+        "previousClose": 413.31,
+        "timestamp": 1796049357000,
+        "percent": 5.105731775180855,
+        "marketCap": 13123485696
+      },
+      {
+        "symbol": "MTSI",
+        "name": "MACOM Technology Solutions Holdings, Inc.",
+        "currency": "USD",
+        "price": 220.16,
+        "previousClose": 209.55,
+        "timestamp": 1796049343000,
+        "percent": 5.063230732522062,
+        "marketCap": 16905549824
+      },
+      {
+        "symbol": "MRNA",
+        "name": "Moderna, Inc.",
+        "currency": "USD",
+        "price": 239.66,
+        "previousClose": 228.64,
+        "timestamp": 1796049359000,
+        "percent": 4.819804058782373,
+        "marketCap": 96971464704
+      },
+      {
+        "symbol": "VRT",
+        "name": "Vertiv Holdings Co",
+        "currency": "USD",
+        "price": 187.495,
+        "previousClose": 178.93,
+        "timestamp": 1796049367000,
+        "percent": 4.7867881294360926,
+        "marketCap": 72196898816
       }
     ]
   },
@@ -1818,9 +1818,11 @@
     "failed": 0,
     "status": "complete",
     "source": "Yahoo Finance · full US exchange-listed universe",
-    "updatedAt": 1796010620303
+    "priceBasis": "regular-session price vs previous regular-session close",
+    "scheduledSlot": "2026-11-30T09:35[America/New_York]",
+    "updatedAt": 1796049369736
   },
-  "todayGainersUpdatedAt": 1796010620303,
+  "todayGainersUpdatedAt": 1796049369736,
   "items": [
     {
       "symbol": "SNDK",
@@ -2820,5 +2822,6 @@
       "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt"
     ],
     "status": "complete"
-  }
+  },
+  "todayGainersSource": "Yahoo Finance · full US exchange-listed universe"
 }
