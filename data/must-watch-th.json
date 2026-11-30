@@ -132,21 +132,21 @@
   },
   "todayGainers": [
     {
-      "symbol": "PF.BK",
-      "name": "Property Perfect Public Company Limited",
-      "currency": "THB",
-      "price": 0.02,
-      "previousClose": 0.01,
-      "timestamp": 1796012682000,
-      "percent": 100
-    },
-    {
       "symbol": "TSI.BK",
       "name": "The Thai Setakij Insurance Public Company Limited",
       "currency": "THB",
       "price": 0.04,
       "previousClose": 0.03,
       "timestamp": 1796010323000,
+      "percent": 33.33333333333335
+    },
+    {
+      "symbol": "TVDH.BK",
+      "name": "TVD Holdings Public Company Limited",
+      "currency": "THB",
+      "price": 0.04,
+      "previousClose": 0.03,
+      "timestamp": 1796012934000,
       "percent": 33.33333333333335
     },
     {
@@ -198,19 +198,10 @@
       "symbol": "RWI.BK",
       "name": "Rayong Wire Industries Public Company Limited",
       "currency": "THB",
-      "price": 0.64,
+      "price": 0.65,
       "previousClose": 0.57,
-      "timestamp": 1796012740000,
-      "percent": 12.28070175438598
-    },
-    {
-      "symbol": "PLANET.BK",
-      "name": "Planet Communications Asia Public Company Limited",
-      "currency": "THB",
-      "price": 0.38,
-      "previousClose": 0.34,
-      "timestamp": 1796012730000,
-      "percent": 11.764705882352944
+      "timestamp": 1796013335000,
+      "percent": 14.035087719298268
     },
     {
       "symbol": "TIGER.BK",
@@ -218,27 +209,36 @@
       "currency": "THB",
       "price": 0.39,
       "previousClose": 0.35,
-      "timestamp": 1796012673000,
+      "timestamp": 1796013226000,
       "percent": 11.428571428571432
+    },
+    {
+      "symbol": "SCI.BK",
+      "name": "SCI Electric Public Company Limited",
+      "currency": "THB",
+      "price": 0.74,
+      "previousClose": 0.67,
+      "timestamp": 1796010123000,
+      "percent": 10.447761194029837
     }
   ],
   "todayCandidates": [
     {
-      "symbol": "PF.BK",
-      "name": "Property Perfect Public Company Limited",
-      "currency": "THB",
-      "price": 0.02,
-      "previousClose": 0.01,
-      "timestamp": 1796012682000,
-      "percent": 100
-    },
-    {
       "symbol": "TSI.BK",
       "name": "The Thai Setakij Insurance Public Company Limited",
       "currency": "THB",
       "price": 0.04,
       "previousClose": 0.03,
       "timestamp": 1796010323000,
+      "percent": 33.33333333333335
+    },
+    {
+      "symbol": "TVDH.BK",
+      "name": "TVD Holdings Public Company Limited",
+      "currency": "THB",
+      "price": 0.04,
+      "previousClose": 0.03,
+      "timestamp": 1796012934000,
       "percent": 33.33333333333335
     },
     {
@@ -290,19 +290,10 @@
       "symbol": "RWI.BK",
       "name": "Rayong Wire Industries Public Company Limited",
       "currency": "THB",
-      "price": 0.64,
+      "price": 0.65,
       "previousClose": 0.57,
-      "timestamp": 1796012740000,
-      "percent": 12.28070175438598
-    },
-    {
-      "symbol": "PLANET.BK",
-      "name": "Planet Communications Asia Public Company Limited",
-      "currency": "THB",
-      "price": 0.38,
-      "previousClose": 0.34,
-      "timestamp": 1796012730000,
-      "percent": 11.764705882352944
+      "timestamp": 1796013335000,
+      "percent": 14.035087719298268
     },
     {
       "symbol": "TIGER.BK",
@@ -310,7 +301,7 @@
       "currency": "THB",
       "price": 0.39,
       "previousClose": 0.35,
-      "timestamp": 1796012673000,
+      "timestamp": 1796013226000,
       "percent": 11.428571428571432
     },
     {
@@ -328,17 +319,17 @@
       "currency": "THB",
       "price": 0.34,
       "previousClose": 0.31,
-      "timestamp": 1796012555000,
+      "timestamp": 1796013093000,
       "percent": 9.677419354838722
     },
     {
       "symbol": "SMT.BK",
       "name": "Stars Microelectronics (Thailand) Public Company Limited",
       "currency": "THB",
-      "price": 5.76,
+      "price": 5.74,
       "previousClose": 5.26,
-      "timestamp": 1796012720000,
-      "percent": 9.505703422053235
+      "timestamp": 1796013329000,
+      "percent": 9.125475285171113
     },
     {
       "symbol": "CHEWA.BK",
@@ -359,12 +350,21 @@
       "percent": 9.090909090909083
     },
     {
+      "symbol": "PLANET.BK",
+      "name": "Planet Communications Asia Public Company Limited",
+      "currency": "THB",
+      "price": 0.37,
+      "previousClose": 0.34,
+      "timestamp": 1796013313000,
+      "percent": 8.823529411764696
+    },
+    {
       "symbol": "MONO.BK",
       "name": "Mono Next Public Company Limited",
       "currency": "THB",
       "price": 0.38,
       "previousClose": 0.35,
-      "timestamp": 1796012662000,
+      "timestamp": 1796013273000,
       "percent": 8.571428571428585
     },
     {
@@ -386,15 +386,6 @@
       "percent": 8.333333333333348
     },
     {
-      "symbol": "MGC.BK",
-      "name": "Millennium Group Corporation (Asia) Public Company Limited",
-      "currency": "THB",
-      "price": 6,
-      "previousClose": 5.54,
-      "timestamp": 1796012664000,
-      "percent": 8.303249097472932
-    },
-    {
       "symbol": "TERA.BK",
       "name": "Terabyte Plus Public Company Limited",
       "currency": "THB",
@@ -404,22 +395,13 @@
       "percent": 8.18181818181818
     },
     {
-      "symbol": "J.BK",
-      "name": "JAS Asset Public Company Limited",
+      "symbol": "MGC.BK",
+      "name": "Millennium Group Corporation (Asia) Public Company Limited",
       "currency": "THB",
-      "price": 0.55,
-      "previousClose": 0.51,
-      "timestamp": 1796011376000,
-      "percent": 7.843137254901977
-    },
-    {
-      "symbol": "STECON.BK",
-      "name": "Stecon Group Public Company Limited",
-      "currency": "THB",
-      "price": 15.4,
-      "previousClose": 14.3,
-      "timestamp": 1796012726000,
-      "percent": 7.692307692307687
+      "price": 5.96,
+      "previousClose": 5.54,
+      "timestamp": 1796013207000,
+      "percent": 7.581227436823101
     },
     {
       "symbol": "TKN.BK",
@@ -427,8 +409,17 @@
       "currency": "THB",
       "price": 5.76,
       "previousClose": 5.36,
-      "timestamp": 1796012707000,
+      "timestamp": 1796013210000,
       "percent": 7.462686567164178
+    },
+    {
+      "symbol": "STECON.BK",
+      "name": "Stecon Group Public Company Limited",
+      "currency": "THB",
+      "price": 15.35,
+      "previousClose": 14.3,
+      "timestamp": 1796013334000,
+      "percent": 7.342657342657333
     },
     {
       "symbol": "TRV.BK",
@@ -463,7 +454,7 @@
       "currency": "THB",
       "price": 0.16,
       "previousClose": 0.15,
-      "timestamp": 1796011518000,
+      "timestamp": 1796013245000,
       "percent": 6.666666666666665
     },
     {
@@ -481,33 +472,42 @@
       "currency": "THB",
       "price": 10.8,
       "previousClose": 10.15,
-      "timestamp": 1796012711000,
+      "timestamp": 1796013286000,
       "percent": 6.403940886699511
+    },
+    {
+      "symbol": "STPI.BK",
+      "name": "STP&I Public Company Limited",
+      "currency": "THB",
+      "price": 4.44,
+      "previousClose": 4.18,
+      "timestamp": 1796013321000,
+      "percent": 6.220095693779926
     },
     {
       "symbol": "TFG.BK",
       "name": "Thaifoods Group Public Company Limited",
       "currency": "THB",
-      "price": 9.64,
+      "price": 9.62,
       "previousClose": 9.06,
-      "timestamp": 1796012732000,
-      "percent": 6.4017660044150215
+      "timestamp": 1796013334000,
+      "percent": 6.1810154525386185
     }
   ],
   "todayScan": {
     "total": 862,
     "processed": 862,
-    "eligible": 768,
-    "missing": 94,
+    "eligible": 770,
+    "missing": 92,
     "failed": 0,
     "status": "complete",
     "source": "Yahoo Finance · full SET/mai universe",
     "priceBasis": "regular-session price vs previous regular-session close",
     "sessionDate": "2026-11-30",
-    "scheduledSlot": "2026-11-30T11:55[Asia/Bangkok]",
-    "updatedAt": 1796014544099
+    "scheduledSlot": "2026-11-30T12:05[Asia/Bangkok]",
+    "updatedAt": 1796015141344
   },
-  "todayGainersUpdatedAt": 1796014544099,
+  "todayGainersUpdatedAt": 1796015141344,
   "items": [
     {
       "symbol": "INSET.BK",
