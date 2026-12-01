@@ -130,22 +130,384 @@
     "failed": 0,
     "status": "complete"
   },
-  "todayGainers": [],
-  "todayCandidates": [],
+  "todayGainers": [
+    {
+      "symbol": "TVDH.BK",
+      "name": "TVD Holdings Public Company Limited",
+      "currency": "THB",
+      "price": 0.04,
+      "previousClose": 0.03,
+      "timestamp": 1796093887000,
+      "percent": 33.33333333333335
+    },
+    {
+      "symbol": "NCL.BK",
+      "name": "NCL International Logistics Public Company Limited",
+      "currency": "THB",
+      "price": 0.06,
+      "previousClose": 0.05,
+      "timestamp": 1796094012000,
+      "percent": 19.999999999999996
+    },
+    {
+      "symbol": "DEXON.BK",
+      "name": "Dexon Technology Public Company Limited",
+      "currency": "THB",
+      "price": 1.1,
+      "previousClose": 0.98,
+      "timestamp": 1796094121000,
+      "percent": 12.244897959183687
+    },
+    {
+      "symbol": "ASN.BK",
+      "name": "ASN Broker Public Company Limited",
+      "currency": "THB",
+      "price": 0.86,
+      "previousClose": 0.8,
+      "timestamp": 1796094154000,
+      "percent": 7.499999999999996
+    },
+    {
+      "symbol": "J.BK",
+      "name": "JAS Asset Public Company Limited",
+      "currency": "THB",
+      "price": 0.58,
+      "previousClose": 0.54,
+      "timestamp": 1796094329000,
+      "percent": 7.407407407407396
+    },
+    {
+      "symbol": "RICHY.BK",
+      "name": "Richy Place 2002 Public Company Limited",
+      "currency": "THB",
+      "price": 0.15,
+      "previousClose": 0.14,
+      "timestamp": 1796094262000,
+      "percent": 7.14285714285714
+    },
+    {
+      "symbol": "TRV.BK",
+      "name": "T.R.V. Rubber Products Public Company Limited",
+      "currency": "THB",
+      "price": 1.5,
+      "previousClose": 1.4,
+      "timestamp": 1796093887000,
+      "percent": 7.14285714285714
+    },
+    {
+      "symbol": "YGG.BK",
+      "name": "Yggdrazil Group Public Company Limited",
+      "currency": "THB",
+      "price": 0.15,
+      "previousClose": 0.14,
+      "timestamp": 1796093887000,
+      "percent": 7.14285714285714
+    },
+    {
+      "symbol": "SCI.BK",
+      "name": "SCI Electric Public Company Limited",
+      "currency": "THB",
+      "price": 0.73,
+      "previousClose": 0.69,
+      "timestamp": 1796094062000,
+      "percent": 5.797101449275366
+    },
+    {
+      "symbol": "KCE.BK",
+      "name": "KCE Electronics Public Company Limited",
+      "currency": "THB",
+      "price": 59.75,
+      "previousClose": 56.5,
+      "timestamp": 1796094330000,
+      "percent": 5.752212389380529
+    }
+  ],
+  "todayCandidates": [
+    {
+      "symbol": "TVDH.BK",
+      "name": "TVD Holdings Public Company Limited",
+      "currency": "THB",
+      "price": 0.04,
+      "previousClose": 0.03,
+      "timestamp": 1796093887000,
+      "percent": 33.33333333333335
+    },
+    {
+      "symbol": "NCL.BK",
+      "name": "NCL International Logistics Public Company Limited",
+      "currency": "THB",
+      "price": 0.06,
+      "previousClose": 0.05,
+      "timestamp": 1796094012000,
+      "percent": 19.999999999999996
+    },
+    {
+      "symbol": "DEXON.BK",
+      "name": "Dexon Technology Public Company Limited",
+      "currency": "THB",
+      "price": 1.1,
+      "previousClose": 0.98,
+      "timestamp": 1796094121000,
+      "percent": 12.244897959183687
+    },
+    {
+      "symbol": "ASN.BK",
+      "name": "ASN Broker Public Company Limited",
+      "currency": "THB",
+      "price": 0.86,
+      "previousClose": 0.8,
+      "timestamp": 1796094154000,
+      "percent": 7.499999999999996
+    },
+    {
+      "symbol": "J.BK",
+      "name": "JAS Asset Public Company Limited",
+      "currency": "THB",
+      "price": 0.58,
+      "previousClose": 0.54,
+      "timestamp": 1796094329000,
+      "percent": 7.407407407407396
+    },
+    {
+      "symbol": "RICHY.BK",
+      "name": "Richy Place 2002 Public Company Limited",
+      "currency": "THB",
+      "price": 0.15,
+      "previousClose": 0.14,
+      "timestamp": 1796094262000,
+      "percent": 7.14285714285714
+    },
+    {
+      "symbol": "TRV.BK",
+      "name": "T.R.V. Rubber Products Public Company Limited",
+      "currency": "THB",
+      "price": 1.5,
+      "previousClose": 1.4,
+      "timestamp": 1796093887000,
+      "percent": 7.14285714285714
+    },
+    {
+      "symbol": "YGG.BK",
+      "name": "Yggdrazil Group Public Company Limited",
+      "currency": "THB",
+      "price": 0.15,
+      "previousClose": 0.14,
+      "timestamp": 1796093887000,
+      "percent": 7.14285714285714
+    },
+    {
+      "symbol": "SCI.BK",
+      "name": "SCI Electric Public Company Limited",
+      "currency": "THB",
+      "price": 0.73,
+      "previousClose": 0.69,
+      "timestamp": 1796094062000,
+      "percent": 5.797101449275366
+    },
+    {
+      "symbol": "KCE.BK",
+      "name": "KCE Electronics Public Company Limited",
+      "currency": "THB",
+      "price": 59.75,
+      "previousClose": 56.5,
+      "timestamp": 1796094330000,
+      "percent": 5.752212389380529
+    },
+    {
+      "symbol": "BTC.BK",
+      "name": "The Brooker Group Public Company Limited",
+      "currency": "THB",
+      "price": 0.19,
+      "previousClose": 0.18,
+      "timestamp": 1796094255000,
+      "percent": 5.555555555555558
+    },
+    {
+      "symbol": "READY.BK",
+      "name": "Readyplanet Public Company Limited",
+      "currency": "THB",
+      "price": 2.7,
+      "previousClose": 2.56,
+      "timestamp": 1796094156000,
+      "percent": 5.46875
+    },
+    {
+      "symbol": "SPG.BK",
+      "name": "Siam Pan Group Public Company Limited",
+      "currency": "THB",
+      "price": 12.2,
+      "previousClose": 11.6,
+      "timestamp": 1796094309000,
+      "percent": 5.1724137931034475
+    },
+    {
+      "symbol": "ESTAR.BK",
+      "name": "Eastern Star Real Estate Public Company Limited",
+      "currency": "THB",
+      "price": 0.23,
+      "previousClose": 0.22,
+      "timestamp": 1796094130000,
+      "percent": 4.545454545454541
+    },
+    {
+      "symbol": "UMS.BK",
+      "name": "Unique Mining Services Public Company Limited",
+      "currency": "THB",
+      "price": 0.69,
+      "previousClose": 0.66,
+      "timestamp": 1796094332000,
+      "percent": 4.545454545454541
+    },
+    {
+      "symbol": "MOTHER.BK",
+      "name": "Mother Marketing Public Company Limited",
+      "currency": "THB",
+      "price": 0.94,
+      "previousClose": 0.9,
+      "timestamp": 1796094243000,
+      "percent": 4.444444444444429
+    },
+    {
+      "symbol": "SMT.BK",
+      "name": "Stars Microelectronics (Thailand) Public Company Limited",
+      "currency": "THB",
+      "price": 5.74,
+      "previousClose": 5.5,
+      "timestamp": 1796094332000,
+      "percent": 4.3636363636363695
+    },
+    {
+      "symbol": "GCAP.BK",
+      "name": "G Capital Public Company Limited",
+      "currency": "THB",
+      "price": 0.25,
+      "previousClose": 0.24,
+      "timestamp": 1796093994000,
+      "percent": 4.166666666666674
+    },
+    {
+      "symbol": "SRS.BK",
+      "name": "Sirisoft Public Company Limited",
+      "currency": "THB",
+      "price": 2.1,
+      "previousClose": 2.02,
+      "timestamp": 1796093930000,
+      "percent": 3.960396039603964
+    },
+    {
+      "symbol": "SEI.BK",
+      "name": "SEI Medical Public Company Limited",
+      "currency": "THB",
+      "price": 1.59,
+      "previousClose": 1.53,
+      "timestamp": 1796093887000,
+      "percent": 3.9215686274509887
+    },
+    {
+      "symbol": "RT.BK",
+      "name": "Right Tunnelling Public Company Limited",
+      "currency": "THB",
+      "price": 0.27,
+      "previousClose": 0.26,
+      "timestamp": 1796093887000,
+      "percent": 3.8461538461538547
+    },
+    {
+      "symbol": "GUNKUL.BK",
+      "name": "Gunkul Engineering Public Company Limited",
+      "currency": "THB",
+      "price": 4.5,
+      "previousClose": 4.34,
+      "timestamp": 1796094320000,
+      "percent": 3.686635944700467
+    },
+    {
+      "symbol": "VPO.BK",
+      "name": "Vichitbhan Palmoil Public Company Limited",
+      "currency": "THB",
+      "price": 0.29,
+      "previousClose": 0.28,
+      "timestamp": 1796094044000,
+      "percent": 3.5714285714285587
+    },
+    {
+      "symbol": "STECON.BK",
+      "name": "Stecon Group Public Company Limited",
+      "currency": "THB",
+      "price": 15.35,
+      "previousClose": 14.85,
+      "timestamp": 1796094329000,
+      "percent": 3.367003367003374
+    },
+    {
+      "symbol": "FORTH.BK",
+      "name": "Forth Corporation Public Company Limited",
+      "currency": "THB",
+      "price": 11,
+      "previousClose": 10.65,
+      "timestamp": 1796094325000,
+      "percent": 3.2863849765258246
+    },
+    {
+      "symbol": "MGC.BK",
+      "name": "Millennium Group Corporation (Asia) Public Company Limited",
+      "currency": "THB",
+      "price": 6.12,
+      "previousClose": 5.94,
+      "timestamp": 1796094328000,
+      "percent": 3.0303030303030276
+    },
+    {
+      "symbol": "INSET.BK",
+      "name": "Infraset Public Company Limited",
+      "currency": "THB",
+      "price": 3.42,
+      "previousClose": 3.32,
+      "timestamp": 1796094320000,
+      "percent": 3.0120481927710774
+    },
+    {
+      "symbol": "TVH.BK",
+      "name": "Thaivivat Holdings Public Company Limited",
+      "currency": "THB",
+      "price": 10.3,
+      "previousClose": 10,
+      "timestamp": 1796093887000,
+      "percent": 3.0000000000000027
+    },
+    {
+      "symbol": "AKP.BK",
+      "name": "Akkhie Prakarn Public Company Limited",
+      "currency": "THB",
+      "price": 0.72,
+      "previousClose": 0.7,
+      "timestamp": 1796094212000,
+      "percent": 2.857142857142869
+    },
+    {
+      "symbol": "MONO.BK",
+      "name": "Mono Next Public Company Limited",
+      "currency": "THB",
+      "price": 0.37,
+      "previousClose": 0.36,
+      "timestamp": 1796094328000,
+      "percent": 2.77777777777779
+    }
+  ],
   "todayScan": {
     "total": 862,
     "processed": 862,
-    "eligible": 0,
-    "missing": 862,
+    "eligible": 534,
+    "missing": 328,
     "failed": 0,
     "status": "complete",
     "source": "Yahoo Finance · full SET/mai universe",
     "priceBasis": "regular-session price vs previous regular-session close",
     "sessionDate": "2026-12-01",
-    "scheduledSlot": "2026-12-01T10:25[Asia/Bangkok]",
-    "updatedAt": 1796095536638
+    "scheduledSlot": "2026-12-01T10:35[Asia/Bangkok]",
+    "updatedAt": 1796096135204
   },
-  "todayGainersUpdatedAt": 1796095536638,
+  "todayGainersUpdatedAt": 1796096135204,
   "items": [
     {
       "symbol": "INSET.BK",
