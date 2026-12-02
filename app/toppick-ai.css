@@ -21,3 +21,30 @@
 @media(min-width:851px){.toppick-ai-hero{min-height:112px;margin-bottom:20px}.toppick-ai-empty{min-height:0;height:100%}.toppick-ai-form{overflow:hidden}}@media(max-height:800px) and (min-width:851px){.toppick-ai-hero{min-height:95px;margin-bottom:12px}.toppick-ai-form,.toppick-ai-output{padding:16px}.toppick-ai-form label{margin-bottom:10px}.toppick-ai-modes{margin-bottom:5px}.toppick-ai-mode-hint{margin-bottom:9px!important}}
 @media(min-width:851px){.toppick-ai-form label{margin-bottom:10px}.toppick-ai-modes{margin-bottom:5px}.toppick-ai-mode-hint{margin-bottom:9px!important}.toppick-ai-form>p:last-of-type{margin:8px 0 0}.toppick-ai-input{gap:8px}.toppick-ai-input input{min-width:100px;padding:12px;font-size:16px}.toppick-ai-input button{padding:12px 14px}.toppick-ai-form{overflow-y:auto;overscroll-behavior:contain}}
 .toppick-ai-hero .toppick-ai-pet{width:110px;height:110px;cursor:grab;touch-action:none;user-select:none;z-index:3}.toppick-ai-pet:active{cursor:grabbing}.toppick-ai-pet:focus-visible{outline:2px solid #505ddd;outline-offset:3px;border-radius:18px}.toppick-ai-hero .toppick-ai-pet.pet-floating{position:fixed!important;right:auto!important;z-index:50}.toppick-ai-hero .toppick-ai-pet-glow{inset:30% 2% 0}.toppick-ai-pet-fallback{font-size:54px}@media(max-width:850px){.toppick-ai-hero .toppick-ai-pet{width:110px;height:110px}}@media(max-width:450px){.toppick-ai-hero .toppick-ai-pet{width:100px;height:100px}}
+
+/* Give the stock controls and research note more room than the decorative title. */
+.toppick-ai-hero{gap:12px;min-height:76px;margin-bottom:14px;padding-right:125px}
+.toppick-ai-mark{width:44px;height:44px;border-radius:14px}
+.toppick-ai-mark svg{width:23px;height:23px}
+.toppick-ai-eyebrow{font-size:9px;letter-spacing:.14em}
+.toppick-ai-hero h1{font-size:clamp(27px,2.4vw,34px);line-height:1.1;margin:2px 0}
+.toppick-ai-hero p{font-size:13px;line-height:1.35}
+.toppick-ai-hero .toppick-ai-pet{width:82px;height:82px;top:-8px;right:20px}
+@media(max-height:800px) and (min-width:851px){.toppick-ai-hero{min-height:66px;margin-bottom:10px}.toppick-ai-hero h1{font-size:29px}}
+@media(max-width:850px){.toppick-ai-hero{grid-template-columns:44px minmax(0,1fr);min-height:76px;padding-right:90px}.toppick-ai-hero .toppick-ai-pet{position:absolute;grid-column:auto;top:-6px;right:0;width:76px;height:76px;margin:0}}
+@media(max-width:450px){.toppick-ai-hero{gap:9px;min-height:68px;padding-right:63px}.toppick-ai-mark{width:38px;height:38px;border-radius:12px}.toppick-ai-mark svg{width:20px;height:20px}.toppick-ai-hero h1{font-size:26px}.toppick-ai-hero p{font-size:11px}.toppick-ai-hero .toppick-ai-pet{width:58px;height:58px;top:0}}
+
+/* A single readable type scale inside the assistant panel. */
+.toppick-ai-view{font-size:15px;line-height:1.5}
+.toppick-ai-form label{font-size:17px;line-height:1.35}
+.toppick-ai-modes button{font-size:14px;line-height:1.3}
+.toppick-ai-mode-hint,.toppick-ai-form>p:last-of-type{font-size:12px;line-height:1.45}
+.toppick-ai-input input{font-size:16px;line-height:1.4}
+.toppick-ai-input button,.toppick-ai-result-heading button{font-size:15px;line-height:1.3;white-space:nowrap}
+.toppick-ai-empty h2{font-size:18px;line-height:1.35}
+.toppick-ai-empty p{font-size:14px;line-height:1.55}
+.toppick-ai-result-heading h2{font-size:26px;line-height:1.2}
+.toppick-ai-prose{font-size:15px;line-height:1.8}
+.toppick-ai-coverage,.toppick-ai-financials,.toppick-ai-web-sources,.toppick-ai-web-status{font-size:14px;line-height:1.5}
+.toppick-ai-translation-actions button{font-size:13px}
+@media(max-width:450px){.toppick-ai-form label{font-size:16px}.toppick-ai-input button{white-space:normal}.toppick-ai-result-heading h2{font-size:22px}.toppick-ai-prose{font-size:14px}}
