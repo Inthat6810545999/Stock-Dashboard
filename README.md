@@ -11,6 +11,8 @@ npm run dev
 
 Open the local URL printed by the server.
 
+ToppickAI needs `GEMINI_API_KEY`. Add `SERPER_API_KEY` to `.env.local` for one Serper web search per stock analysis. Add both as server-side environment variables on Vercel for production. Search snippets and source links appear with the research note; if search is unconfigured or fails, the note explicitly says recent web context was not checked. Serper's initial free queries are a one-time allowance, not a recurring monthly quota.
+
 ## Features
 
 - Desktop viewport layout: all dashboard panels visible at widths of at least 1000px and heights of at least 650px. Smaller screens use a stacked accessible layout.
