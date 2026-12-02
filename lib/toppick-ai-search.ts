@@ -1,4 +1,4 @@
-export type WebSource={title:string;url:string;content:string;publishedDate:string|null;kind:'news'|'web'};
+export type WebSource={title:string;url:string;content:string;publishedDate:string|null;kind:'news'|'web';topic?:'news'|'filings'|'industry'|'drivers'};
 export type WebSearch={status:'available'|'unavailable';sources:WebSource[]};
 
 export function parseSerperResults(value:unknown):WebSource[]{
@@ -22,21 +22,31 @@ export function parseSerperResults(value:unknown):WebSource[]{
  }).slice(0,8);
 }
 
-export async function searchStockContext(symbol:string,name:string,sector:string|null):Promise<WebSearch>{
+export async function searchStockContext(symbol:string,name:string,sector:string|null,mode:'quick'|'deep'='quick'):Promise<WebSearch>{
  const key=process.env.SERPER_API_KEY;
  if(!key)return {status:'unavailable',sources:[]};
  const chipCompany=/\b(NVIDIA|AMD|ASML|Broadcom|Intel|TSMC|Taiwan Semiconductor)\b/i.test(name);
  const riskQuery=chipCompany?`${name} ${symbol} government China chip export restrictions`:`${name} ${symbol} government regulation ${sector||''} industry risks`;
- const results=await Promise.all([`${name} ${symbol}`,riskQuery].map(async q=>{
+ const queries:{q:string;endpoint:'news'|'search';topic:NonNullable<WebSource['topic']>}[]=[
+  {q:`${name} ${symbol}`,endpoint:'news',topic:'news'},
+  {q:riskQuery,endpoint:'news',topic:'news'},
+  ...(mode==='deep'?[
+   {q:`${name} ${symbol} annual report investor relations revenue cash flow debt`,endpoint:'search' as const,topic:'filings' as const},
+   {q:`${name} ${symbol} competitors ${sector||'industry'} market growth comparison`,endpoint:'search' as const,topic:'industry' as const},
+   {q:`${name} ${symbol} customers demand supply costs regulation opportunities risks`,endpoint:'news' as const,topic:'drivers' as const}
+  ]:[])
+ ];
+ const results=await Promise.all(queries.map(async ({q,endpoint,topic})=>{
   try{
-   const response=await fetch('https://google.serper.dev/news',{method:'POST',headers:{'Content-Type':'application/json','X-API-KEY':key},body:JSON.stringify({q,num:8,tbs:'qdr:w'}),signal:AbortSignal.timeout(10000),cache:'no-store'});
-   return response.ok?parseSerperResults(await response.json()):[];
+   const response=await fetch(`https://google.serper.dev/${endpoint}`,{method:'POST',headers:{'Content-Type':'application/json','X-API-KEY':key},body:JSON.stringify({q,num:8,...(endpoint==='news'?{tbs:'qdr:w'}:{})}),signal:AbortSignal.timeout(10000),cache:'no-store'});
+   return response.ok?parseSerperResults(await response.json()).map(source=>({...source,topic})):[];
   }catch{return []}
  }));
  const seen=new Set<string>();
- const sources=[...results[1].slice(0,4),...results[0].slice(0,6)].filter(source=>{
+ const candidates=mode==='deep'?[...results[0].slice(0,3),...results[1].slice(0,2),...results[2].slice(0,3),...results[3].slice(0,3),...results[4].slice(0,3)]:[...results[1].slice(0,4),...results[0].slice(0,6)];
+ const sources=candidates.filter(source=>{
   if(seen.has(source.url))return false;
   seen.add(source.url);return true;
- }).slice(0,7);
+ }).slice(0,mode==='deep'?14:7);
  return {status:sources.length?'available':'unavailable',sources};
 }
