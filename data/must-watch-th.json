@@ -10,7 +10,7 @@
       "endTime": 1796094000000,
       "price": 5.739999771118164,
       "percent": 394.82758071419727,
-      "marketCap": 4669165056
+      "marketCap": 4571551744
     },
     {
       "symbol": "ML.BK",
@@ -22,7 +22,7 @@
       "endTime": 1796094000000,
       "price": 0.4699999988079071,
       "percent": 227.90773179719332,
-      "marketCap": 1517375104
+      "marketCap": 1485090560
     },
     {
       "symbol": "TRT.BK",
@@ -46,7 +46,7 @@
       "endTime": 1796094000000,
       "price": 1.4299999475479126,
       "percent": 180.3921518212141,
-      "marketCap": 1430000000
+      "marketCap": 1420000000
     },
     {
       "symbol": "HANA.BK",
@@ -58,7 +58,7 @@
       "endTime": 1796094000000,
       "price": 46.900001525878906,
       "percent": 177.51480819238986,
-      "marketCap": 41523695616
+      "marketCap": 41258086400
     },
     {
       "symbol": "KCE.BK",
@@ -70,7 +70,7 @@
       "endTime": 1796094000000,
       "price": 57.75,
       "percent": 163.69863473027607,
-      "marketCap": 68265615360
+      "marketCap": 66492481536
     },
     {
       "symbol": "RWI.BK",
@@ -82,7 +82,7 @@
       "endTime": 1796094000000,
       "price": 0.6000000238418579,
       "percent": 160.86957085110055,
-      "marketCap": 732124032
+      "marketCap": 719921920
     },
     {
       "symbol": "STECON.BK",
@@ -94,7 +94,7 @@
       "endTime": 1796094000000,
       "price": 15.25,
       "percent": 158.47457209321084,
-      "marketCap": 23165972480
+      "marketCap": 23241926656
     },
     {
       "symbol": "UMS.BK",
@@ -124,9 +124,9 @@
   "priceScan": {
     "total": 862,
     "processed": 862,
-    "eligible": 850,
+    "eligible": 849,
     "excluded": 1,
-    "missing": 11,
+    "missing": 12,
     "failed": 0,
     "status": "complete"
   },
@@ -138,7 +138,8 @@
       "price": 0.03,
       "previousClose": 0.02,
       "timestamp": 1796204166000,
-      "percent": 50
+      "percent": 50,
+      "marketCap": 258361456
     },
     {
       "symbol": "NATION.BK",
@@ -147,7 +148,8 @@
       "price": 0.03,
       "previousClose": 0.02,
       "timestamp": 1796204166000,
-      "percent": 50
+      "percent": 50,
+      "marketCap": 530813632
     },
     {
       "symbol": "ROH.BK",
@@ -156,7 +158,8 @@
       "price": 0.2,
       "previousClose": 0.15,
       "timestamp": 1796204166000,
-      "percent": 33.33333333333335
+      "percent": 33.33333333333335,
+      "marketCap": 243783456
     },
     {
       "symbol": "TSI.BK",
@@ -165,7 +168,8 @@
       "price": 0.04,
       "previousClose": 0.03,
       "timestamp": 1796185023000,
-      "percent": 33.33333333333335
+      "percent": 33.33333333333335,
+      "marketCap": 76116552
     },
     {
       "symbol": "TVDH.BK",
@@ -174,7 +178,8 @@
       "price": 0.04,
       "previousClose": 0.03,
       "timestamp": 1796202933000,
-      "percent": 33.33333333333335
+      "percent": 33.33333333333335,
+      "marketCap": 91122984
     },
     {
       "symbol": "BKA.BK",
@@ -183,7 +188,8 @@
       "price": 0.47,
       "previousClose": 0.36,
       "timestamp": 1796204166000,
-      "percent": 30.555555555555557
+      "percent": 30.555555555555557,
+      "marketCap": null
     },
     {
       "symbol": "KCM.BK",
@@ -192,7 +198,8 @@
       "price": 0.32,
       "previousClose": 0.25,
       "timestamp": 1796204166000,
-      "percent": 28.000000000000004
+      "percent": 28.000000000000004,
+      "marketCap": 217600000
     },
     {
       "symbol": "TRC.BK",
@@ -201,7 +208,8 @@
       "price": 0.35,
       "previousClose": 0.29,
       "timestamp": 1796204166000,
-      "percent": 20.68965517241379
+      "percent": 20.68965517241379,
+      "marketCap": 552203072
     },
     {
       "symbol": "PRI.BK",
@@ -210,7 +218,8 @@
       "price": 3.04,
       "previousClose": 2.52,
       "timestamp": 1796204166000,
-      "percent": 20.63492063492063
+      "percent": 20.63492063492063,
+      "marketCap": 972800000
     },
     {
       "symbol": "MTW.BK",
@@ -219,7 +228,8 @@
       "price": 0.96,
       "previousClose": 0.8,
       "timestamp": 1796204166000,
-      "percent": 19.999999999999996
+      "percent": 19.999999999999996,
+      "marketCap": 844089216
     }
   ],
   "todayCandidates": [
@@ -230,7 +240,8 @@
       "price": 0.03,
       "previousClose": 0.02,
       "timestamp": 1796204166000,
-      "percent": 50
+      "percent": 50,
+      "marketCap": 258361456
     },
     {
       "symbol": "NATION.BK",
@@ -239,7 +250,8 @@
       "price": 0.03,
       "previousClose": 0.02,
       "timestamp": 1796204166000,
-      "percent": 50
+      "percent": 50,
+      "marketCap": 530813632
     },
     {
       "symbol": "ROH.BK",
@@ -248,7 +260,8 @@
       "price": 0.2,
       "previousClose": 0.15,
       "timestamp": 1796204166000,
-      "percent": 33.33333333333335
+      "percent": 33.33333333333335,
+      "marketCap": 243783456
     },
     {
       "symbol": "TSI.BK",
@@ -257,7 +270,8 @@
       "price": 0.04,
       "previousClose": 0.03,
       "timestamp": 1796185023000,
-      "percent": 33.33333333333335
+      "percent": 33.33333333333335,
+      "marketCap": 76116552
     },
     {
       "symbol": "TVDH.BK",
@@ -266,7 +280,8 @@
       "price": 0.04,
       "previousClose": 0.03,
       "timestamp": 1796202933000,
-      "percent": 33.33333333333335
+      "percent": 33.33333333333335,
+      "marketCap": 91122984
     },
     {
       "symbol": "BKA.BK",
@@ -275,7 +290,8 @@
       "price": 0.47,
       "previousClose": 0.36,
       "timestamp": 1796204166000,
-      "percent": 30.555555555555557
+      "percent": 30.555555555555557,
+      "marketCap": null
     },
     {
       "symbol": "KCM.BK",
@@ -284,7 +300,8 @@
       "price": 0.32,
       "previousClose": 0.25,
       "timestamp": 1796204166000,
-      "percent": 28.000000000000004
+      "percent": 28.000000000000004,
+      "marketCap": 217600000
     },
     {
       "symbol": "TRC.BK",
@@ -293,7 +310,8 @@
       "price": 0.35,
       "previousClose": 0.29,
       "timestamp": 1796204166000,
-      "percent": 20.68965517241379
+      "percent": 20.68965517241379,
+      "marketCap": 552203072
     },
     {
       "symbol": "PRI.BK",
@@ -302,7 +320,8 @@
       "price": 3.04,
       "previousClose": 2.52,
       "timestamp": 1796204166000,
-      "percent": 20.63492063492063
+      "percent": 20.63492063492063,
+      "marketCap": 972800000
     },
     {
       "symbol": "MTW.BK",
@@ -311,7 +330,8 @@
       "price": 0.96,
       "previousClose": 0.8,
       "timestamp": 1796204166000,
-      "percent": 19.999999999999996
+      "percent": 19.999999999999996,
+      "marketCap": 844089216
     },
     {
       "symbol": "AIRA.BK",
@@ -320,7 +340,8 @@
       "price": 0.95,
       "previousClose": 0.81,
       "timestamp": 1796183778000,
-      "percent": 17.28395061728394
+      "percent": 17.28395061728394,
+      "marketCap": 5999134720
     },
     {
       "symbol": "CGD.BK",
@@ -329,7 +350,8 @@
       "price": 0.1,
       "previousClose": 0.09,
       "timestamp": 1796204166000,
-      "percent": 11.111111111111116
+      "percent": 11.111111111111116,
+      "marketCap": 826612928
     },
     {
       "symbol": "EFORL.BK",
@@ -338,7 +360,8 @@
       "price": 0.12,
       "previousClose": 0.11,
       "timestamp": 1796204166000,
-      "percent": 9.090909090909083
+      "percent": 9.090909090909083,
+      "marketCap": 479817280
     },
     {
       "symbol": "SUPER.BK",
@@ -347,7 +370,8 @@
       "price": 0.12,
       "previousClose": 0.11,
       "timestamp": 1796204166000,
-      "percent": 9.090909090909083
+      "percent": 9.090909090909083,
+      "marketCap": 3281936640
     },
     {
       "symbol": "SGF.BK",
@@ -356,7 +380,8 @@
       "price": 0.14,
       "previousClose": 0.13,
       "timestamp": 1796203409000,
-      "percent": 7.692307692307709
+      "percent": 7.692307692307709,
+      "marketCap": 183400000
     },
     {
       "symbol": "QTCG.BK",
@@ -365,7 +390,8 @@
       "price": 0.15,
       "previousClose": 0.14,
       "timestamp": 1796204166000,
-      "percent": 7.14285714285714
+      "percent": 7.14285714285714,
+      "marketCap": 427753280
     },
     {
       "symbol": "YGG.BK",
@@ -374,7 +400,8 @@
       "price": 0.15,
       "previousClose": 0.14,
       "timestamp": 1796186068000,
-      "percent": 7.14285714285714
+      "percent": 7.14285714285714,
+      "marketCap": 90299584
     },
     {
       "symbol": "SQ.BK",
@@ -383,7 +410,8 @@
       "price": 0.16,
       "previousClose": 0.15,
       "timestamp": 1796202236000,
-      "percent": 6.666666666666665
+      "percent": 6.666666666666665,
+      "marketCap": 183865584
     },
     {
       "symbol": "NV.BK",
@@ -392,7 +420,8 @@
       "price": 0.54,
       "previousClose": 0.51,
       "timestamp": 1796204166000,
-      "percent": 5.882352941176472
+      "percent": 5.882352941176472,
+      "marketCap": 311031456
     },
     {
       "symbol": "WACOAL.BK",
@@ -401,7 +430,8 @@
       "price": 16.4,
       "previousClose": 15.5,
       "timestamp": 1796183734000,
-      "percent": 5.806451612903207
+      "percent": 5.806451612903207,
+      "marketCap": 1968000000
     },
     {
       "symbol": "SCI.BK",
@@ -410,7 +440,8 @@
       "price": 0.73,
       "previousClose": 0.69,
       "timestamp": 1796198816000,
-      "percent": 5.797101449275366
+      "percent": 5.797101449275366,
+      "marketCap": 547500032
     },
     {
       "symbol": "HUMAN.BK",
@@ -419,7 +450,8 @@
       "price": 4.78,
       "previousClose": 4.52,
       "timestamp": 1796204166000,
-      "percent": 5.752212389380551
+      "percent": 5.752212389380551,
+      "marketCap": 3997005568
     },
     {
       "symbol": "PROEN.BK",
@@ -428,7 +460,8 @@
       "price": 0.57,
       "previousClose": 0.54,
       "timestamp": 1796204166000,
-      "percent": 5.555555555555536
+      "percent": 5.555555555555536,
+      "marketCap": 245155504
     },
     {
       "symbol": "FNS.BK",
@@ -437,7 +470,8 @@
       "price": 0.4,
       "previousClose": 0.38,
       "timestamp": 1796204166000,
-      "percent": 5.263157894736836
+      "percent": 5.263157894736836,
+      "marketCap": 200260432
     },
     {
       "symbol": "PERM.BK",
@@ -446,7 +480,8 @@
       "price": 0.21,
       "previousClose": 0.2,
       "timestamp": 1796204166000,
-      "percent": 4.999999999999982
+      "percent": 4.999999999999982,
+      "marketCap": 160998320
     },
     {
       "symbol": "HPT.BK",
@@ -455,7 +490,8 @@
       "price": 0.22,
       "previousClose": 0.21,
       "timestamp": 1796204166000,
-      "percent": 4.761904761904767
+      "percent": 4.761904761904767,
+      "marketCap": 145657456
     },
     {
       "symbol": "J.BK",
@@ -464,7 +500,8 @@
       "price": 0.68,
       "previousClose": 0.65,
       "timestamp": 1796204166000,
-      "percent": 4.615384615384621
+      "percent": 4.615384615384621,
+      "marketCap": 993297280
     },
     {
       "symbol": "COMAN.BK",
@@ -473,7 +510,8 @@
       "price": 0.46,
       "previousClose": 0.44,
       "timestamp": 1796200266000,
-      "percent": 4.545454545454541
+      "percent": 4.545454545454541,
+      "marketCap": 77007528
     },
     {
       "symbol": "PLAT.BK",
@@ -482,7 +520,8 @@
       "price": 1.61,
       "previousClose": 1.54,
       "timestamp": 1796204166000,
-      "percent": 4.545454545454541
+      "percent": 4.545454545454541,
+      "marketCap": 4508000256
     },
     {
       "symbol": "JAK.BK",
@@ -491,144 +530,141 @@
       "price": 0.95,
       "previousClose": 0.91,
       "timestamp": 1796201606000,
-      "percent": 4.39560439560438
+      "percent": 4.39560439560438,
+      "marketCap": 304000000
     }
   ],
   "todayScan": {
     "total": 862,
     "processed": 862,
-    "eligible": 808,
-    "missing": 54,
+    "eligible": 858,
+    "missing": 4,
     "failed": 0,
     "status": "complete",
-    "source": "Yahoo Finance · full SET/mai universe · regular-session close rechecked after market close",
-    "priceBasis": "regular-session price vs previous regular-session close",
-    "closingConfirmation": true,
-    "sessionDate": "2026-12-02",
-    "scheduledSlot": "2026-12-02T17:15[Asia/Bangkok]",
-    "updatedAt": 1796206540261
+    "source": "Yahoo Finance · full US exchange-listed universe",
+    "updatedAt": 1796234327207
   },
-  "todayGainersUpdatedAt": 1796206540261,
+  "todayGainersUpdatedAt": 1796234327207,
   "items": [
     {
       "symbol": "INSET.BK",
       "name": "Infraset Public Company Limited",
       "currency": "THB",
-      "price": 3.34,
-      "pe": 13.36,
-      "forwardPe": 10.121211,
+      "price": 3.26,
+      "pe": 12.538462,
+      "forwardPe": 9.878787,
       "salesGrowth": 6.159,
-      "marketCap": 2680450304,
-      "timestamp": 1796117902000,
-      "score": 60.85240195071518
+      "marketCap": 2620812032,
+      "timestamp": 1796204166000,
+      "score": 62.34571106756324
     },
     {
       "symbol": "DUSIT.BK",
       "name": "Dusit Thani Public Company Limited",
       "currency": "THB",
-      "price": 10.1,
-      "pe": 9.017858,
-      "forwardPe": 6.894198,
+      "price": 10.05,
+      "pe": 8.8938055,
+      "forwardPe": 6.0360365,
       "salesGrowth": 2.585,
-      "marketCap": 8537378816,
-      "timestamp": 1796117902000,
-      "score": 37.495296769834574
+      "marketCap": 8495114240,
+      "timestamp": 1796204166000,
+      "score": 42.8261161111269
     },
     {
       "symbol": "SENA.BK",
       "name": "Sena Development Public Company Limited",
       "currency": "THB",
-      "price": 1.27,
-      "pe": 12.7,
-      "forwardPe": 2.015873,
+      "price": 1.26,
+      "pe": 12.599999,
+      "forwardPe": 2,
       "salesGrowth": 0.317,
-      "marketCap": 1796943104,
-      "timestamp": 1796117902000,
-      "score": 15.725196974214148
+      "marketCap": 1782793984,
+      "timestamp": 1796204166000,
+      "score": 15.85
     },
     {
       "symbol": "RATCH.BK",
       "name": "Ratch Group Public Company Limited",
       "currency": "THB",
-      "price": 36,
-      "pe": 14.007783,
-      "forwardPe": 11.108608,
+      "price": 35.9,
+      "pe": 13.968873,
+      "forwardPe": 11.077751,
       "salesGrowth": 1.48,
-      "marketCap": 78300004352,
-      "timestamp": 1796117902000,
-      "score": 13.323001405756688
+      "marketCap": 78082506752,
+      "timestamp": 1796204166000,
+      "score": 13.360112535477644
     },
     {
       "symbol": "BCP.BK",
       "name": "Bangchak Corporation Public Company Limited",
       "currency": "THB",
-      "price": 40,
-      "pe": 1.9221529,
-      "forwardPe": 3.7024798,
+      "price": 39.5,
+      "pe": 1.8605747,
+      "forwardPe": 3.656199,
       "salesGrowth": 0.478,
-      "marketCap": 58518892544,
-      "timestamp": 1796117902000,
-      "score": 12.910266249123087
+      "marketCap": 57787404288,
+      "timestamp": 1796204166000,
+      "score": 13.07368663467169
     },
     {
       "symbol": "TOP.BK",
       "name": "Thai Oil Public Company Limited",
       "currency": "THB",
-      "price": 57.75,
-      "pe": 2.6748495,
-      "forwardPe": 6.236555,
+      "price": 58,
+      "pe": 2.7102804,
+      "forwardPe": 6.263553,
       "salesGrowth": 0.788,
-      "marketCap": 129004003328,
-      "timestamp": 1796117902000,
-      "score": 12.63518080093898
+      "marketCap": 129562460160,
+      "timestamp": 1796204166000,
+      "score": 12.580718962544102
     },
     {
       "symbol": "BBGI.BK",
       "name": "BBGI Public Company Limited",
       "currency": "THB",
-      "price": 5.18,
-      "pe": 5.6304345,
-      "forwardPe": 5.6923075,
+      "price": 5.24,
+      "pe": 5.695652,
+      "forwardPe": 5.758241,
       "salesGrowth": 0.678,
-      "marketCap": 7490279936,
-      "timestamp": 1796117902000,
-      "score": 11.910811213203083
+      "marketCap": 7577039872,
+      "timestamp": 1796204166000,
+      "score": 11.774429031365656
     },
     {
       "symbol": "MCS.BK",
       "name": "M.C.S. Steel Public Company Limited",
       "currency": "THB",
-      "price": 7.76,
-      "pe": 4.9743595,
-      "forwardPe": 4.911392,
+      "price": 7.78,
+      "pe": 4.49711,
+      "forwardPe": 4.924051,
       "salesGrowth": 0.562,
-      "marketCap": 3701520128,
-      "timestamp": 1796117902000,
-      "score": 11.442784448889439
+      "marketCap": 3711060224,
+      "timestamp": 1796204166000,
+      "score": 11.41336675838654
     },
     {
       "symbol": "BIG.BK",
       "name": "Big Camera Corporation Public Company Limited",
       "currency": "THB",
-      "price": 0.3,
-      "pe": 10.000001,
-      "forwardPe": 1.8750001,
+      "price": 0.29,
+      "pe": 9.666667,
+      "forwardPe": 1.8125,
       "salesGrowth": 0.202,
-      "marketCap": 1058663680,
-      "timestamp": 1796117902000,
-      "score": 10.773332758755588
+      "marketCap": 1023374848,
+      "timestamp": 1796204166000,
+      "score": 11.144827586206898
     },
     {
       "symbol": "SNC.BK",
       "name": "SNC Former Public Company Limited",
       "currency": "THB",
-      "price": 7.82,
-      "pe": 6.5166664,
-      "forwardPe": 4.25,
+      "price": 7.78,
+      "pe": 6.483333,
+      "forwardPe": 4.228261,
       "salesGrowth": 0.434,
-      "marketCap": 2831045888,
-      "timestamp": 1796116731000,
-      "score": 10.211764705882352
+      "marketCap": 2816564992,
+      "timestamp": 1796204166000,
+      "score": 10.264267035549603
     }
   ],
   "allSizes": [
@@ -636,141 +672,140 @@
       "symbol": "INSET.BK",
       "name": "Infraset Public Company Limited",
       "currency": "THB",
-      "price": 3.34,
-      "pe": 13.36,
-      "forwardPe": 10.121211,
+      "price": 3.26,
+      "pe": 12.538462,
+      "forwardPe": 9.878787,
       "salesGrowth": 6.159,
-      "marketCap": 2680450304,
-      "timestamp": 1796117902000,
-      "score": 60.85240195071518
+      "marketCap": 2620812032,
+      "timestamp": 1796204166000,
+      "score": 62.34571106756324
     },
     {
       "symbol": "DUSIT.BK",
       "name": "Dusit Thani Public Company Limited",
       "currency": "THB",
-      "price": 10.1,
-      "pe": 9.017858,
-      "forwardPe": 6.894198,
+      "price": 10.05,
+      "pe": 8.8938055,
+      "forwardPe": 6.0360365,
       "salesGrowth": 2.585,
-      "marketCap": 8537378816,
-      "timestamp": 1796117902000,
-      "score": 37.495296769834574
+      "marketCap": 8495114240,
+      "timestamp": 1796204166000,
+      "score": 42.8261161111269
     },
     {
       "symbol": "SENA.BK",
       "name": "Sena Development Public Company Limited",
       "currency": "THB",
-      "price": 1.27,
-      "pe": 12.7,
-      "forwardPe": 2.015873,
+      "price": 1.26,
+      "pe": 12.599999,
+      "forwardPe": 2,
       "salesGrowth": 0.317,
-      "marketCap": 1796943104,
-      "timestamp": 1796117902000,
-      "score": 15.725196974214148
+      "marketCap": 1782793984,
+      "timestamp": 1796204166000,
+      "score": 15.85
     },
     {
       "symbol": "RATCH.BK",
       "name": "Ratch Group Public Company Limited",
       "currency": "THB",
-      "price": 36,
-      "pe": 14.007783,
-      "forwardPe": 11.108608,
+      "price": 35.9,
+      "pe": 13.968873,
+      "forwardPe": 11.077751,
       "salesGrowth": 1.48,
-      "marketCap": 78300004352,
-      "timestamp": 1796117902000,
-      "score": 13.323001405756688
+      "marketCap": 78082506752,
+      "timestamp": 1796204166000,
+      "score": 13.360112535477644
     },
     {
       "symbol": "BCP.BK",
       "name": "Bangchak Corporation Public Company Limited",
       "currency": "THB",
-      "price": 40,
-      "pe": 1.9221529,
-      "forwardPe": 3.7024798,
+      "price": 39.5,
+      "pe": 1.8605747,
+      "forwardPe": 3.656199,
       "salesGrowth": 0.478,
-      "marketCap": 58518892544,
-      "timestamp": 1796117902000,
-      "score": 12.910266249123087
+      "marketCap": 57787404288,
+      "timestamp": 1796204166000,
+      "score": 13.07368663467169
     },
     {
       "symbol": "TOP.BK",
       "name": "Thai Oil Public Company Limited",
       "currency": "THB",
-      "price": 57.75,
-      "pe": 2.6748495,
-      "forwardPe": 6.236555,
+      "price": 58,
+      "pe": 2.7102804,
+      "forwardPe": 6.263553,
       "salesGrowth": 0.788,
-      "marketCap": 129004003328,
-      "timestamp": 1796117902000,
-      "score": 12.63518080093898
+      "marketCap": 129562460160,
+      "timestamp": 1796204166000,
+      "score": 12.580718962544102
     },
     {
       "symbol": "BBGI.BK",
       "name": "BBGI Public Company Limited",
       "currency": "THB",
-      "price": 5.18,
-      "pe": 5.6304345,
-      "forwardPe": 5.6923075,
+      "price": 5.24,
+      "pe": 5.695652,
+      "forwardPe": 5.758241,
       "salesGrowth": 0.678,
-      "marketCap": 7490279936,
-      "timestamp": 1796117902000,
-      "score": 11.910811213203083
+      "marketCap": 7577039872,
+      "timestamp": 1796204166000,
+      "score": 11.774429031365656
     },
     {
       "symbol": "MCS.BK",
       "name": "M.C.S. Steel Public Company Limited",
       "currency": "THB",
-      "price": 7.76,
-      "pe": 4.9743595,
-      "forwardPe": 4.911392,
+      "price": 7.78,
+      "pe": 4.49711,
+      "forwardPe": 4.924051,
       "salesGrowth": 0.562,
-      "marketCap": 3701520128,
-      "timestamp": 1796117902000,
-      "score": 11.442784448889439
+      "marketCap": 3711060224,
+      "timestamp": 1796204166000,
+      "score": 11.41336675838654
     },
     {
       "symbol": "BIG.BK",
       "name": "Big Camera Corporation Public Company Limited",
       "currency": "THB",
-      "price": 0.3,
-      "pe": 10.000001,
-      "forwardPe": 1.8750001,
+      "price": 0.29,
+      "pe": 9.666667,
+      "forwardPe": 1.8125,
       "salesGrowth": 0.202,
-      "marketCap": 1058663680,
-      "timestamp": 1796117902000,
-      "score": 10.773332758755588
+      "marketCap": 1023374848,
+      "timestamp": 1796204166000,
+      "score": 11.144827586206898
     },
     {
       "symbol": "SNC.BK",
       "name": "SNC Former Public Company Limited",
       "currency": "THB",
-      "price": 7.82,
-      "pe": 6.5166664,
-      "forwardPe": 4.25,
+      "price": 7.78,
+      "pe": 6.483333,
+      "forwardPe": 4.228261,
       "salesGrowth": 0.434,
-      "marketCap": 2831045888,
-      "timestamp": 1796116731000,
-      "score": 10.211764705882352
+      "marketCap": 2816564992,
+      "timestamp": 1796204166000,
+      "score": 10.264267035549603
     }
   ],
   "checked": 862,
   "failed": 4,
-  "updatedAt": 1796124045291,
+  "updatedAt": 1796234327208,
   "market": "th",
   "universe": "SET/mai company directory from Thailand SEC; excludes entries without a SET/mai classification.",
   "scan": {
     "total": 862,
     "processed": 862,
     "eligible": 104,
-    "excluded": 229,
-    "missing": 525,
+    "excluded": 232,
+    "missing": 522,
     "failed": 4,
-    "startedAt": 1796123917529,
+    "startedAt": 1796234194440,
     "directoryAt": 1795182779934,
     "sources": [
       "https://market.sec.or.th/public/idisc/th/company/listed/"
     ],
     "status": "complete"
-  },
-  "todayGainersSource": "Yahoo Finance · full SET/mai universe · regular-session close rechecked after market close"
+  }
 }
