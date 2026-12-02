@@ -191,7 +191,7 @@
       "currency": "THB",
       "price": 0.19,
       "previousClose": 0.15,
-      "timestamp": 1796199558000,
+      "timestamp": 1796201134000,
       "percent": 26.666666666666682
     },
     {
@@ -209,7 +209,7 @@
       "currency": "THB",
       "price": 0.96,
       "previousClose": 0.8,
-      "timestamp": 1796201050000,
+      "timestamp": 1796201561000,
       "percent": 19.999999999999996
     },
     {
@@ -218,7 +218,7 @@
       "currency": "THB",
       "price": 0.06,
       "previousClose": 0.05,
-      "timestamp": 1796199562000,
+      "timestamp": 1796201622000,
       "percent": 19.999999999999996
     }
   ],
@@ -283,7 +283,7 @@
       "currency": "THB",
       "price": 0.19,
       "previousClose": 0.15,
-      "timestamp": 1796199558000,
+      "timestamp": 1796201134000,
       "percent": 26.666666666666682
     },
     {
@@ -301,7 +301,7 @@
       "currency": "THB",
       "price": 0.96,
       "previousClose": 0.8,
-      "timestamp": 1796201050000,
+      "timestamp": 1796201561000,
       "percent": 19.999999999999996
     },
     {
@@ -310,7 +310,7 @@
       "currency": "THB",
       "price": 0.06,
       "previousClose": 0.05,
-      "timestamp": 1796199562000,
+      "timestamp": 1796201622000,
       "percent": 19.999999999999996
     },
     {
@@ -328,7 +328,7 @@
       "currency": "THB",
       "price": 0.34,
       "previousClose": 0.29,
-      "timestamp": 1796201051000,
+      "timestamp": 1796201699000,
       "percent": 17.24137931034484
     },
     {
@@ -337,7 +337,7 @@
       "currency": "THB",
       "price": 2.92,
       "previousClose": 2.52,
-      "timestamp": 1796201008000,
+      "timestamp": 1796201477000,
       "percent": 15.873015873015861
     },
     {
@@ -355,7 +355,7 @@
       "currency": "THB",
       "price": 0.59,
       "previousClose": 0.54,
-      "timestamp": 1796201020000,
+      "timestamp": 1796201728000,
       "percent": 9.259259259259256
     },
     {
@@ -364,7 +364,7 @@
       "currency": "THB",
       "price": 0.12,
       "previousClose": 0.11,
-      "timestamp": 1796200987000,
+      "timestamp": 1796201574000,
       "percent": 9.090909090909083
     },
     {
@@ -386,15 +386,6 @@
       "percent": 8.333333333333348
     },
     {
-      "symbol": "NV.BK",
-      "name": "Nova Organic Public Company Limited",
-      "currency": "THB",
-      "price": 0.55,
-      "previousClose": 0.51,
-      "timestamp": 1796200981000,
-      "percent": 7.843137254901977
-    },
-    {
       "symbol": "SGF.BK",
       "name": "SGF Capital Public Company Limited",
       "currency": "THB",
@@ -402,15 +393,6 @@
       "previousClose": 0.13,
       "timestamp": 1796200724000,
       "percent": 7.692307692307709
-    },
-    {
-      "symbol": "J.BK",
-      "name": "JAS Asset Public Company Limited",
-      "currency": "THB",
-      "price": 0.7,
-      "previousClose": 0.65,
-      "timestamp": 1796200921000,
-      "percent": 7.692307692307687
     },
     {
       "symbol": "YGG.BK",
@@ -445,8 +427,17 @@
       "currency": "THB",
       "price": 0.33,
       "previousClose": 0.31,
-      "timestamp": 1796200661000,
+      "timestamp": 1796201642000,
       "percent": 6.451612903225823
+    },
+    {
+      "symbol": "NV.BK",
+      "name": "Nova Organic Public Company Limited",
+      "currency": "THB",
+      "price": 0.54,
+      "previousClose": 0.51,
+      "timestamp": 1796201664000,
+      "percent": 5.882352941176472
     },
     {
       "symbol": "META.BK",
@@ -454,7 +445,7 @@
       "currency": "THB",
       "price": 0.18,
       "previousClose": 0.17,
-      "timestamp": 1796201036000,
+      "timestamp": 1796201658000,
       "percent": 5.88235294117645
     },
     {
@@ -492,22 +483,31 @@
       "previousClose": 0.54,
       "timestamp": 1796200958000,
       "percent": 5.555555555555536
+    },
+    {
+      "symbol": "FNS.BK",
+      "name": "FNS Holdings Public Company Limited",
+      "currency": "THB",
+      "price": 0.4,
+      "previousClose": 0.38,
+      "timestamp": 1796199127000,
+      "percent": 5.263157894736836
     }
   ],
   "todayScan": {
     "total": 862,
     "processed": 862,
-    "eligible": 800,
-    "missing": 62,
+    "eligible": 801,
+    "missing": 61,
     "failed": 0,
     "status": "complete",
     "source": "Yahoo Finance · full SET/mai universe",
     "priceBasis": "regular-session price vs previous regular-session close",
     "sessionDate": "2026-12-02",
-    "scheduledSlot": "2026-12-02T16:15[Asia/Bangkok]",
-    "updatedAt": 1796202956336
+    "scheduledSlot": "2026-12-02T16:25[Asia/Bangkok]",
+    "updatedAt": 1796203540613
   },
-  "todayGainersUpdatedAt": 1796202956336,
+  "todayGainersUpdatedAt": 1796203540613,
   "items": [
     {
       "symbol": "INSET.BK",
