@@ -12,6 +12,11 @@ test('reads dated news and excludes quote landing pages',()=>{
  assert.deepEqual(sources,[{title:'Export controls face review (Example News)',url:'https://example.com/story',content:'Lawmakers reviewed chip exports.',publishedDate:'11 hours ago',kind:'news'}]);
 });
 
+test('keeps headline-only news without implying a full article was read',()=>{
+ const sources=parseSerperResults({news:[{title:'Chip exports face review',link:'https://example.com/story',date:'11 hours ago',source:'Example News'}]});
+ assert.deepEqual(sources,[{title:'Chip exports face review (Example News)',url:'https://example.com/story',content:'Headline only: Chip exports face review',publishedDate:'11 hours ago',kind:'news'}]);
+});
+
 test('treats malformed search responses as no sources',()=>{
  assert.deepEqual(parseSerperResults({answer:'unsourced answer'}),[]);
 });

@@ -12,10 +12,11 @@ export function parseSerperResults(value:unknown):WebSource[]{
   let url:URL;try{url=new URL(item.link)}catch{return []}
   if(!['https:','http:'].includes(url.protocol))return [];
   const entry=item as {title?:unknown;snippet?:unknown;date?:unknown;source?:unknown};
-  const content=typeof entry.snippet==='string'?entry.snippet.trim().slice(0,900):'';
-  if(!content)return [];
   const title=typeof entry.title==='string'?entry.title.slice(0,160):url.hostname;
   if(/stock (price|quote).*news|stock quote price/i.test(title))return [];
+  const snippet=typeof entry.snippet==='string'?entry.snippet.trim().slice(0,900):'';
+  const content=snippet||(kind==='news'?`Headline only: ${title}`:'');
+  if(!content)return [];
   const source=kind==='news'&&typeof entry.source==='string'?` (${entry.source.slice(0,80)})`:'';
   return [{title:title+source,url:url.href,content,publishedDate:typeof entry.date==='string'?entry.date.slice(0,40):null,kind}];
  }).slice(0,8);
