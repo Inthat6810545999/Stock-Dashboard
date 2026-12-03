@@ -732,6 +732,16 @@
       "marketCap": 127499
     },
     {
+      "symbol": "AFJKR",
+      "name": "Aimei Health Technology Co., Ltd",
+      "currency": "USD",
+      "price": 0.1399,
+      "previousClose": 0.1001,
+      "timestamp": 1796331600000,
+      "percent": 39.76023976023977,
+      "marketCap": null
+    },
+    {
       "symbol": "ARQQ",
       "name": "Arqit Quantum Inc.",
       "currency": "USD",
@@ -822,6 +832,16 @@
       "marketCap": 25798012
     },
     {
+      "symbol": "QNC",
+      "name": "Quantum eMotion Corp.",
+      "currency": "USD",
+      "price": 1.89,
+      "previousClose": 1.44,
+      "timestamp": 1796331600000,
+      "percent": 31.25,
+      "marketCap": 430996992
+    },
+    {
       "symbol": "NTSK",
       "name": "Netskope, Inc.",
       "currency": "USD",
@@ -830,16 +850,6 @@
       "timestamp": 1796331601000,
       "percent": 30.75564971751412,
       "marketCap": 15130003456
-    },
-    {
-      "symbol": "QNC",
-      "name": "Quantum eMotion Corp.",
-      "currency": "USD",
-      "price": 1.8801,
-      "previousClose": 1.44,
-      "timestamp": 1796331598000,
-      "percent": 30.562500000000004,
-      "marketCap": 428739392
     },
     {
       "symbol": "QNT",
@@ -872,34 +882,24 @@
       "marketCap": 60547576
     },
     {
-      "symbol": "PSIG",
-      "name": "PS International Group Ltd.",
+      "symbol": "KBSX",
+      "name": "FST Corp.",
       "currency": "USD",
-      "price": 0.338,
-      "previousClose": 0.2703,
+      "price": 1.38,
+      "previousClose": 1.1,
       "timestamp": 1796331600000,
-      "percent": 25.046244913059578,
-      "marketCap": 5198718
+      "percent": 25.45454545454544,
+      "marketCap": 62302284
     },
     {
       "symbol": "WYY",
       "name": "WidePoint Corporation",
       "currency": "USD",
-      "price": 8.365,
+      "price": 8.39,
       "previousClose": 6.7,
-      "timestamp": 1796331595000,
-      "percent": 24.85074626865671,
-      "marketCap": 83797320
-    },
-    {
-      "symbol": "EXYN",
-      "name": "Exyn Technologies, Inc.",
-      "currency": "USD",
-      "price": 0.8646,
-      "previousClose": 0.7,
-      "timestamp": 1796331601000,
-      "percent": 23.514285714285734,
-      "marketCap": 6876991
+      "timestamp": 1796331600000,
+      "percent": 25.223880597014926,
+      "marketCap": 84047768
     }
   ],
   "todayByMarketCap": {
@@ -1118,11 +1118,11 @@
         "symbol": "QNC",
         "name": "Quantum eMotion Corp.",
         "currency": "USD",
-        "price": 1.8801,
+        "price": 1.89,
         "previousClose": 1.44,
-        "timestamp": 1796331598000,
-        "percent": 30.562500000000004,
-        "marketCap": 428739392
+        "timestamp": 1796331600000,
+        "percent": 31.25,
+        "marketCap": 430996992
       },
       {
         "symbol": "BKYI",
@@ -1145,6 +1145,26 @@
         "marketCap": 60547576
       },
       {
+        "symbol": "KBSX",
+        "name": "FST Corp.",
+        "currency": "USD",
+        "price": 1.38,
+        "previousClose": 1.1,
+        "timestamp": 1796331600000,
+        "percent": 25.45454545454544,
+        "marketCap": 62302284
+      },
+      {
+        "symbol": "WYY",
+        "name": "WidePoint Corporation",
+        "currency": "USD",
+        "price": 8.39,
+        "previousClose": 6.7,
+        "timestamp": 1796331600000,
+        "percent": 25.223880597014926,
+        "marketCap": 84047768
+      },
+      {
         "symbol": "PSIG",
         "name": "PS International Group Ltd.",
         "currency": "USD",
@@ -1153,16 +1173,6 @@
         "timestamp": 1796331600000,
         "percent": 25.046244913059578,
         "marketCap": 5198718
-      },
-      {
-        "symbol": "WYY",
-        "name": "WidePoint Corporation",
-        "currency": "USD",
-        "price": 8.365,
-        "previousClose": 6.7,
-        "timestamp": 1796331595000,
-        "percent": 24.85074626865671,
-        "marketCap": 83797320
       },
       {
         "symbol": "EXYN",
@@ -1193,16 +1203,6 @@
         "timestamp": 1796331601000,
         "percent": 23.18673727837901,
         "marketCap": 79100824
-      },
-      {
-        "symbol": "BTLN",
-        "name": "Brightline Interactive, Inc.",
-        "currency": "USD",
-        "price": 3.61,
-        "previousClose": 2.94,
-        "timestamp": 1796331601000,
-        "percent": 22.789115646258495,
-        "marketCap": 10597667
       }
     ],
     "mid": [
@@ -1212,7 +1212,7 @@
         "currency": "USD",
         "price": 12.91,
         "previousClose": 10.95,
-        "timestamp": 1796331599000,
+        "timestamp": 1796331603000,
         "percent": 17.899543378995443,
         "marketCap": 3144263424
       },
@@ -1300,11 +1300,11 @@
         "symbol": "INFQ",
         "name": "Infleqtion, Inc.",
         "currency": "USD",
-        "price": 10.11,
+        "price": 10.1,
         "previousClose": 9.18,
-        "timestamp": 1796331599000,
-        "percent": 10.130718954248351,
-        "marketCap": 2287356416
+        "timestamp": 1796331602000,
+        "percent": 10.02178649237473,
+        "marketCap": 2285094144
       },
       {
         "symbol": "SGHC",
@@ -1312,7 +1312,7 @@
         "currency": "USD",
         "price": 11.5,
         "previousClose": 10.53,
-        "timestamp": 1796331599000,
+        "timestamp": 1796331602000,
         "percent": 9.211775878442552,
         "marketCap": 5842883072
       },
@@ -1362,7 +1362,7 @@
         "currency": "USD",
         "price": 14.89,
         "previousClose": 13.75,
-        "timestamp": 1796331597000,
+        "timestamp": 1796331602000,
         "percent": 8.290909090909103,
         "marketCap": 4709707264
       },
@@ -1370,11 +1370,11 @@
         "symbol": "EROC",
         "name": "ERock, Inc.",
         "currency": "USD",
-        "price": 7.935,
+        "price": 7.92,
         "previousClose": 7.36,
-        "timestamp": 1796331599000,
-        "percent": 7.8125,
-        "marketCap": 2193752576
+        "timestamp": 1796331602000,
+        "percent": 7.608695652173902,
+        "marketCap": 2189605632
       },
       {
         "symbol": "CVLT",
@@ -1432,7 +1432,7 @@
         "currency": "USD",
         "price": 49.31,
         "previousClose": 46.18,
-        "timestamp": 1796331599000,
+        "timestamp": 1796331602000,
         "percent": 6.77782589865743,
         "marketCap": 2722055168
       },
@@ -1470,11 +1470,11 @@
         "symbol": "PVH",
         "name": "PVH Corp.",
         "currency": "USD",
-        "price": 100.15,
+        "price": 100.11,
         "previousClose": 94.39,
-        "timestamp": 1796331595000,
-        "percent": 6.102341349719254,
-        "marketCap": 4620703744
+        "timestamp": 1796331602000,
+        "percent": 6.0599639792350946,
+        "marketCap": 4618858496
       },
       {
         "symbol": "LASR",
@@ -1487,6 +1487,16 @@
         "marketCap": 2499990016
       },
       {
+        "symbol": "KRMN",
+        "name": "Karman Holdings Inc.",
+        "currency": "USD",
+        "price": 33.52,
+        "previousClose": 31.64,
+        "timestamp": 1796331602000,
+        "percent": 5.941845764854614,
+        "marketCap": 4442530304
+      },
+      {
         "symbol": "NVTS",
         "name": "Navitas Semiconductor Corporation",
         "currency": "USD",
@@ -1495,16 +1505,6 @@
         "timestamp": 1796331600000,
         "percent": 5.939393939393933,
         "marketCap": 2355495680
-      },
-      {
-        "symbol": "SLS",
-        "name": "SELLAS Life Sciences Group, Inc.",
-        "currency": "USD",
-        "price": 17.66,
-        "previousClose": 16.67,
-        "timestamp": 1796331600000,
-        "percent": 5.938812237552482,
-        "marketCap": 3834487296
       }
     ],
     "large": [
@@ -1534,7 +1534,7 @@
         "currency": "USD",
         "price": 34.64,
         "previousClose": 28.79,
-        "timestamp": 1796331599000,
+        "timestamp": 1796331603000,
         "percent": 20.319555401180978,
         "marketCap": 16034228224
       },
@@ -1582,11 +1582,11 @@
         "symbol": "RBRK",
         "name": "Rubrik, Inc.",
         "currency": "USD",
-        "price": 118.84,
+        "price": 118.74,
         "previousClose": 102.01,
-        "timestamp": 1796331598000,
-        "percent": 16.49838251151847,
-        "marketCap": 24460664832
+        "timestamp": 1796331602000,
+        "percent": 16.400352906577776,
+        "marketCap": 24440082432
       },
       {
         "symbol": "ZS",
@@ -1622,11 +1622,11 @@
         "symbol": "NET",
         "name": "Cloudflare, Inc.",
         "currency": "USD",
-        "price": 373.66,
+        "price": 373.79,
         "previousClose": 329.98,
-        "timestamp": 1796331599000,
-        "percent": 13.23716588884174,
-        "marketCap": 133916852224
+        "timestamp": 1796331600000,
+        "percent": 13.276562215891863,
+        "marketCap": 133963448320
       },
       {
         "symbol": "SNDK",
@@ -1652,11 +1652,11 @@
         "symbol": "BAH",
         "name": "Booz Allen Hamilton Holding Corporation",
         "currency": "USD",
-        "price": 98.08,
+        "price": 98.06,
         "previousClose": 88.07,
-        "timestamp": 1796331599000,
-        "percent": 11.365958896332472,
-        "marketCap": 11632546816
+        "timestamp": 1796331603000,
+        "percent": 11.343249687748402,
+        "marketCap": 11630174208
       },
       {
         "symbol": "FTNT",
@@ -1702,21 +1702,11 @@
         "symbol": "IBM",
         "name": "International Business Machines Corporation",
         "currency": "USD",
-        "price": 274.86,
+        "price": 274.67,
         "previousClose": 252.66,
-        "timestamp": 1796331601000,
-        "percent": 8.786511517454286,
-        "marketCap": 259775905792
-      },
-      {
-        "symbol": "CRS",
-        "name": "Carpenter Technology Corporation",
-        "currency": "USD",
-        "price": 322.14,
-        "previousClose": 297.29,
-        "timestamp": 1796331599000,
-        "percent": 8.3588415352013,
-        "marketCap": 15959052288
+        "timestamp": 1796331602000,
+        "percent": 8.711311644106722,
+        "marketCap": 259596353536
       },
       {
         "symbol": "CHKP",
@@ -1737,6 +1727,16 @@
         "timestamp": 1796331601000,
         "percent": 8.284129540168195,
         "marketCap": 1617898504192
+      },
+      {
+        "symbol": "CRS",
+        "name": "Carpenter Technology Corporation",
+        "currency": "USD",
+        "price": 321.89,
+        "previousClose": 297.29,
+        "timestamp": 1796331602000,
+        "percent": 8.274748562010137,
+        "marketCap": 15946667008
       },
       {
         "symbol": "MCHP",
@@ -1782,11 +1782,11 @@
         "symbol": "P",
         "name": "Everpure, Inc.",
         "currency": "USD",
-        "price": 119.395,
+        "price": 119.36,
         "previousClose": 111.62,
-        "timestamp": 1796331599000,
-        "percent": 6.965597563160708,
-        "marketCap": 39785668608
+        "timestamp": 1796331600000,
+        "percent": 6.934241175416589,
+        "marketCap": 39774007296
       },
       {
         "symbol": "AKAM",
@@ -1802,11 +1802,11 @@
         "symbol": "LDOS",
         "name": "Leidos Holdings, Inc.",
         "currency": "USD",
-        "price": 140.85,
+        "price": 140.83,
         "previousClose": 131.98,
-        "timestamp": 1796331596000,
-        "percent": 6.720715259887866,
-        "marketCap": 17182953472
+        "timestamp": 1796331602000,
+        "percent": 6.705561448704378,
+        "marketCap": 17180512256
       }
     ]
   },
@@ -1817,12 +1817,13 @@
     "missing": 0,
     "failed": 0,
     "status": "complete",
-    "source": "Yahoo Finance · full US exchange-listed universe",
+    "source": "Yahoo Finance · full US exchange-listed universe · regular-session close confirmed after market close",
     "priceBasis": "regular-session price vs previous regular-session close",
-    "scheduledSlot": "2026-12-03T16:05[America/New_York]",
-    "updatedAt": 1796331958921
+    "closingConfirmation": true,
+    "scheduledSlot": "2026-12-03T16:15[America/New_York]",
+    "updatedAt": 1796332565963
   },
-  "todayGainersUpdatedAt": 1796331958921,
+  "todayGainersUpdatedAt": 1796332565963,
   "items": [
     {
       "symbol": "SNDK",
@@ -2823,5 +2824,5 @@
     ],
     "status": "complete"
   },
-  "todayGainersSource": "Yahoo Finance · full US exchange-listed universe"
+  "todayGainersSource": "Yahoo Finance · full US exchange-listed universe · regular-session close confirmed after market close"
 }
