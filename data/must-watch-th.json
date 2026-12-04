@@ -132,15 +132,6 @@
   },
   "todayGainers": [
     {
-      "symbol": "CIG.BK",
-      "name": "C.I. Group Public Company Limited",
-      "currency": "THB",
-      "price": 0.03,
-      "previousClose": 0.02,
-      "timestamp": 1796354487000,
-      "percent": 50
-    },
-    {
       "symbol": "GEL.BK",
       "name": "General Engineering Public Company Limited",
       "currency": "THB",
@@ -155,7 +146,16 @@
       "currency": "THB",
       "price": 0.03,
       "previousClose": 0.02,
-      "timestamp": 1796354403000,
+      "timestamp": 1796355300000,
+      "percent": 50
+    },
+    {
+      "symbol": "TRITN.BK",
+      "name": "Triton Holding Public Company Limited",
+      "currency": "THB",
+      "price": 0.03,
+      "previousClose": 0.02,
+      "timestamp": 1796355308000,
       "percent": 50
     },
     {
@@ -173,154 +173,145 @@
       "currency": "THB",
       "price": 0.05,
       "previousClose": 0.04,
-      "timestamp": 1796353981000,
+      "timestamp": 1796355339000,
       "percent": 25
-    },
-    {
-      "symbol": "LTS.BK",
-      "name": "Light Up Total Solution Public Company Limited",
-      "currency": "THB",
-      "price": 1.7,
-      "previousClose": 1.5,
-      "timestamp": 1796354732000,
-      "percent": 13.33333333333333
-    },
-    {
-      "symbol": "GJS.BK",
-      "name": "G J Steel Public Company Limited",
-      "currency": "THB",
-      "price": 0.09,
-      "previousClose": 0.08,
-      "timestamp": 1796353210000,
-      "percent": 12.5
-    },
-    {
-      "symbol": "BPS.BK",
-      "name": "BPS Technology Public Company Limited",
-      "currency": "THB",
-      "price": 0.67,
-      "previousClose": 0.6,
-      "timestamp": 1796354683000,
-      "percent": 11.66666666666667
-    },
-    {
-      "symbol": "CWT.BK",
-      "name": "Chai Watana Tannery Group Public Company Limited",
-      "currency": "THB",
-      "price": 0.85,
-      "previousClose": 0.78,
-      "timestamp": 1796354712000,
-      "percent": 8.974358974358964
-    },
-    {
-      "symbol": "DHOUSE.BK",
-      "name": "Dhouse Pattana Public Company Limited",
-      "currency": "THB",
-      "price": 0.25,
-      "previousClose": 0.23,
-      "timestamp": 1796354404000,
-      "percent": 8.695652173913038
-    }
-  ],
-  "todayCandidates": [
-    {
-      "symbol": "CIG.BK",
-      "name": "C.I. Group Public Company Limited",
-      "currency": "THB",
-      "price": 0.03,
-      "previousClose": 0.02,
-      "timestamp": 1796354487000,
-      "percent": 50
-    },
-    {
-      "symbol": "GEL.BK",
-      "name": "General Engineering Public Company Limited",
-      "currency": "THB",
-      "price": 0.03,
-      "previousClose": 0.02,
-      "timestamp": 1796353981000,
-      "percent": 50
-    },
-    {
-      "symbol": "SDC.BK",
-      "name": "Samart Digital Public Company Limited",
-      "currency": "THB",
-      "price": 0.03,
-      "previousClose": 0.02,
-      "timestamp": 1796354403000,
-      "percent": 50
-    },
-    {
-      "symbol": "TVDH.BK",
-      "name": "TVD Holdings Public Company Limited",
-      "currency": "THB",
-      "price": 0.04,
-      "previousClose": 0.03,
-      "timestamp": 1796353827000,
-      "percent": 33.33333333333335
-    },
-    {
-      "symbol": "PLE.BK",
-      "name": "Power Line Engineering Public Company Limited",
-      "currency": "THB",
-      "price": 0.05,
-      "previousClose": 0.04,
-      "timestamp": 1796353981000,
-      "percent": 25
-    },
-    {
-      "symbol": "LTS.BK",
-      "name": "Light Up Total Solution Public Company Limited",
-      "currency": "THB",
-      "price": 1.7,
-      "previousClose": 1.5,
-      "timestamp": 1796354732000,
-      "percent": 13.33333333333333
-    },
-    {
-      "symbol": "GJS.BK",
-      "name": "G J Steel Public Company Limited",
-      "currency": "THB",
-      "price": 0.09,
-      "previousClose": 0.08,
-      "timestamp": 1796353210000,
-      "percent": 12.5
-    },
-    {
-      "symbol": "BPS.BK",
-      "name": "BPS Technology Public Company Limited",
-      "currency": "THB",
-      "price": 0.67,
-      "previousClose": 0.6,
-      "timestamp": 1796354683000,
-      "percent": 11.66666666666667
-    },
-    {
-      "symbol": "CWT.BK",
-      "name": "Chai Watana Tannery Group Public Company Limited",
-      "currency": "THB",
-      "price": 0.85,
-      "previousClose": 0.78,
-      "timestamp": 1796354712000,
-      "percent": 8.974358974358964
-    },
-    {
-      "symbol": "DHOUSE.BK",
-      "name": "Dhouse Pattana Public Company Limited",
-      "currency": "THB",
-      "price": 0.25,
-      "previousClose": 0.23,
-      "timestamp": 1796354404000,
-      "percent": 8.695652173913038
     },
     {
       "symbol": "KCM.BK",
       "name": "K.C. Metalsheet Public Company Limited",
       "currency": "THB",
-      "price": 0.38,
+      "price": 0.4,
       "previousClose": 0.35,
-      "timestamp": 1796354656000,
-      "percent": 8.571428571428585
+      "timestamp": 1796355340000,
+      "percent": 14.285714285714302
+    },
+    {
+      "symbol": "LTS.BK",
+      "name": "Light Up Total Solution Public Company Limited",
+      "currency": "THB",
+      "price": 1.7,
+      "previousClose": 1.5,
+      "timestamp": 1796355342000,
+      "percent": 13.33333333333333
+    },
+    {
+      "symbol": "GJS.BK",
+      "name": "G J Steel Public Company Limited",
+      "currency": "THB",
+      "price": 0.09,
+      "previousClose": 0.08,
+      "timestamp": 1796353210000,
+      "percent": 12.5
+    },
+    {
+      "symbol": "CWT.BK",
+      "name": "Chai Watana Tannery Group Public Company Limited",
+      "currency": "THB",
+      "price": 0.86,
+      "previousClose": 0.78,
+      "timestamp": 1796355330000,
+      "percent": 10.256410256410241
+    },
+    {
+      "symbol": "BPS.BK",
+      "name": "BPS Technology Public Company Limited",
+      "currency": "THB",
+      "price": 0.66,
+      "previousClose": 0.6,
+      "timestamp": 1796355258000,
+      "percent": 10.000000000000009
+    }
+  ],
+  "todayCandidates": [
+    {
+      "symbol": "GEL.BK",
+      "name": "General Engineering Public Company Limited",
+      "currency": "THB",
+      "price": 0.03,
+      "previousClose": 0.02,
+      "timestamp": 1796353981000,
+      "percent": 50
+    },
+    {
+      "symbol": "SDC.BK",
+      "name": "Samart Digital Public Company Limited",
+      "currency": "THB",
+      "price": 0.03,
+      "previousClose": 0.02,
+      "timestamp": 1796355300000,
+      "percent": 50
+    },
+    {
+      "symbol": "TRITN.BK",
+      "name": "Triton Holding Public Company Limited",
+      "currency": "THB",
+      "price": 0.03,
+      "previousClose": 0.02,
+      "timestamp": 1796355308000,
+      "percent": 50
+    },
+    {
+      "symbol": "TVDH.BK",
+      "name": "TVD Holdings Public Company Limited",
+      "currency": "THB",
+      "price": 0.04,
+      "previousClose": 0.03,
+      "timestamp": 1796353827000,
+      "percent": 33.33333333333335
+    },
+    {
+      "symbol": "PLE.BK",
+      "name": "Power Line Engineering Public Company Limited",
+      "currency": "THB",
+      "price": 0.05,
+      "previousClose": 0.04,
+      "timestamp": 1796355339000,
+      "percent": 25
+    },
+    {
+      "symbol": "KCM.BK",
+      "name": "K.C. Metalsheet Public Company Limited",
+      "currency": "THB",
+      "price": 0.4,
+      "previousClose": 0.35,
+      "timestamp": 1796355340000,
+      "percent": 14.285714285714302
+    },
+    {
+      "symbol": "LTS.BK",
+      "name": "Light Up Total Solution Public Company Limited",
+      "currency": "THB",
+      "price": 1.7,
+      "previousClose": 1.5,
+      "timestamp": 1796355342000,
+      "percent": 13.33333333333333
+    },
+    {
+      "symbol": "GJS.BK",
+      "name": "G J Steel Public Company Limited",
+      "currency": "THB",
+      "price": 0.09,
+      "previousClose": 0.08,
+      "timestamp": 1796353210000,
+      "percent": 12.5
+    },
+    {
+      "symbol": "CWT.BK",
+      "name": "Chai Watana Tannery Group Public Company Limited",
+      "currency": "THB",
+      "price": 0.86,
+      "previousClose": 0.78,
+      "timestamp": 1796355330000,
+      "percent": 10.256410256410241
+    },
+    {
+      "symbol": "BPS.BK",
+      "name": "BPS Technology Public Company Limited",
+      "currency": "THB",
+      "price": 0.66,
+      "previousClose": 0.6,
+      "timestamp": 1796355258000,
+      "percent": 10.000000000000009
     },
     {
       "symbol": "TCMC.BK",
@@ -337,7 +328,7 @@
       "currency": "THB",
       "price": 0.69,
       "previousClose": 0.64,
-      "timestamp": 1796354729000,
+      "timestamp": 1796355340000,
       "percent": 7.8125
     },
     {
@@ -346,8 +337,35 @@
       "currency": "THB",
       "price": 0.29,
       "previousClose": 0.27,
-      "timestamp": 1796354703000,
+      "timestamp": 1796355264000,
       "percent": 7.407407407407396
+    },
+    {
+      "symbol": "BKGI.BK",
+      "name": "Bangkok Genomics Innovation Public Company Limited",
+      "currency": "THB",
+      "price": 2.1,
+      "previousClose": 1.96,
+      "timestamp": 1796355231000,
+      "percent": 7.14285714285714
+    },
+    {
+      "symbol": "NV.BK",
+      "name": "Nova Organic Public Company Limited",
+      "currency": "THB",
+      "price": 0.6,
+      "previousClose": 0.56,
+      "timestamp": 1796355328000,
+      "percent": 7.14285714285714
+    },
+    {
+      "symbol": "SOLAR.BK",
+      "name": "Solartron Public Company Limited",
+      "currency": "THB",
+      "price": 0.3,
+      "previousClose": 0.28,
+      "timestamp": 1796355345000,
+      "percent": 7.14285714285714
     },
     {
       "symbol": "MONO.BK",
@@ -355,8 +373,17 @@
       "currency": "THB",
       "price": 0.34,
       "previousClose": 0.32,
-      "timestamp": 1796354717000,
+      "timestamp": 1796355304000,
       "percent": 6.25
+    },
+    {
+      "symbol": "BBIK.BK",
+      "name": "Bluebik Group Public Company Limited",
+      "currency": "THB",
+      "price": 17.6,
+      "previousClose": 16.65,
+      "timestamp": 1796355340000,
+      "percent": 5.705705705705721
     },
     {
       "symbol": "STELLA.BK",
@@ -364,7 +391,7 @@
       "currency": "THB",
       "price": 0.2,
       "previousClose": 0.19,
-      "timestamp": 1796354271000,
+      "timestamp": 1796354751000,
       "percent": 5.263157894736836
     },
     {
@@ -377,15 +404,6 @@
       "percent": 5.084745762711873
     },
     {
-      "symbol": "BBIK.BK",
-      "name": "Bluebik Group Public Company Limited",
-      "currency": "THB",
-      "price": 17.45,
-      "previousClose": 16.65,
-      "timestamp": 1796354734000,
-      "percent": 4.8048048048048075
-    },
-    {
       "symbol": "SENX.BK",
       "name": "SEN X Public Company Limited",
       "currency": "THB",
@@ -395,13 +413,22 @@
       "percent": 4.761904761904767
     },
     {
-      "symbol": "ABM.BK",
-      "name": "Asia Biomass Public Company Limited",
+      "symbol": "XYZ.BK",
+      "name": "RSXYZ Public Company Limited",
       "currency": "THB",
-      "price": 0.94,
-      "previousClose": 0.9,
-      "timestamp": 1796354690000,
-      "percent": 4.444444444444429
+      "price": 0.23,
+      "previousClose": 0.22,
+      "timestamp": 1796355107000,
+      "percent": 4.545454545454541
+    },
+    {
+      "symbol": "DHOUSE.BK",
+      "name": "Dhouse Pattana Public Company Limited",
+      "currency": "THB",
+      "price": 0.24,
+      "previousClose": 0.23,
+      "timestamp": 1796355321000,
+      "percent": 4.347826086956519
     },
     {
       "symbol": "ZEN.BK",
@@ -411,6 +438,24 @@
       "previousClose": 5.56,
       "timestamp": 1796353951000,
       "percent": 4.316546762589923
+    },
+    {
+      "symbol": "KASET.BK",
+      "name": "Thai Ha Public Company Limited",
+      "currency": "THB",
+      "price": 0.53,
+      "previousClose": 0.51,
+      "timestamp": 1796355328000,
+      "percent": 3.9215686274509887
+    },
+    {
+      "symbol": "WPH.BK",
+      "name": "Wattanapat Hospital Trang Public Company Limited",
+      "currency": "THB",
+      "price": 6.38,
+      "previousClose": 6.14,
+      "timestamp": 1796355244000,
+      "percent": 3.9087947882736174
     },
     {
       "symbol": "BIOTEC.BK",
@@ -431,15 +476,6 @@
       "percent": 3.5714285714285587
     },
     {
-      "symbol": "SOLAR.BK",
-      "name": "Solartron Public Company Limited",
-      "currency": "THB",
-      "price": 0.29,
-      "previousClose": 0.28,
-      "timestamp": 1796354723000,
-      "percent": 3.5714285714285587
-    },
-    {
       "symbol": "TNDT.BK",
       "name": "Thai Nondestructive Testing Public Company Limited",
       "currency": "THB",
@@ -456,58 +492,22 @@
       "previousClose": 0.85,
       "timestamp": 1796353156000,
       "percent": 3.529411764705892
-    },
-    {
-      "symbol": "GGC.BK",
-      "name": "Global Green Chemicals Public Company Limited",
-      "currency": "THB",
-      "price": 5.94,
-      "previousClose": 5.74,
-      "timestamp": 1796354354000,
-      "percent": 3.4843205574912828
-    },
-    {
-      "symbol": "SECURE.BK",
-      "name": "nForce Secure Public Company Limited",
-      "currency": "THB",
-      "price": 12.7,
-      "previousClose": 12.3,
-      "timestamp": 1796354632000,
-      "percent": 3.2520325203251987
-    },
-    {
-      "symbol": "MTW.BK",
-      "name": "Make To Win Holding Public Company Limited",
-      "currency": "THB",
-      "price": 0.98,
-      "previousClose": 0.95,
-      "timestamp": 1796354701000,
-      "percent": 3.157894736842115
-    },
-    {
-      "symbol": "WPH.BK",
-      "name": "Wattanapat Hospital Trang Public Company Limited",
-      "currency": "THB",
-      "price": 6.32,
-      "previousClose": 6.14,
-      "timestamp": 1796354382000,
-      "percent": 2.931596091205213
     }
   ],
   "todayScan": {
     "total": 862,
     "processed": 862,
-    "eligible": 635,
-    "missing": 227,
+    "eligible": 669,
+    "missing": 193,
     "failed": 0,
     "status": "complete",
     "source": "Yahoo Finance · full SET/mai universe",
     "priceBasis": "regular-session price vs previous regular-session close",
     "sessionDate": "2026-12-04",
-    "scheduledSlot": "2026-12-04T10:55[Asia/Bangkok]",
-    "updatedAt": 1796356540063
+    "scheduledSlot": "2026-12-04T11:05[Asia/Bangkok]",
+    "updatedAt": 1796357146832
   },
-  "todayGainersUpdatedAt": 1796356540063,
+  "todayGainersUpdatedAt": 1796357146832,
   "items": [
     {
       "symbol": "INSET.BK",
