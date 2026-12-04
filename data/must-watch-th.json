@@ -182,7 +182,7 @@
       "currency": "THB",
       "price": 1.95,
       "previousClose": 1.5,
-      "timestamp": 1796370137000,
+      "timestamp": 1796370964000,
       "percent": 30.000000000000004
     },
     {
@@ -191,7 +191,7 @@
       "currency": "THB",
       "price": 0.05,
       "previousClose": 0.04,
-      "timestamp": 1796370923000,
+      "timestamp": 1796371396000,
       "percent": 25
     },
     {
@@ -216,10 +216,10 @@
       "symbol": "MONO.BK",
       "name": "Mono Next Public Company Limited",
       "currency": "THB",
-      "price": 0.38,
+      "price": 0.37,
       "previousClose": 0.32,
-      "timestamp": 1796370944000,
-      "percent": 18.75
+      "timestamp": 1796371447000,
+      "percent": 15.625
     }
   ],
   "todayCandidates": [
@@ -274,7 +274,7 @@
       "currency": "THB",
       "price": 1.95,
       "previousClose": 1.5,
-      "timestamp": 1796370137000,
+      "timestamp": 1796370964000,
       "percent": 30.000000000000004
     },
     {
@@ -283,7 +283,7 @@
       "currency": "THB",
       "price": 0.05,
       "previousClose": 0.04,
-      "timestamp": 1796370923000,
+      "timestamp": 1796371396000,
       "percent": 25
     },
     {
@@ -308,10 +308,10 @@
       "symbol": "MONO.BK",
       "name": "Mono Next Public Company Limited",
       "currency": "THB",
-      "price": 0.38,
+      "price": 0.37,
       "previousClose": 0.32,
-      "timestamp": 1796370944000,
-      "percent": 18.75
+      "timestamp": 1796371447000,
+      "percent": 15.625
     },
     {
       "symbol": "DOD.BK",
@@ -319,7 +319,7 @@
       "currency": "THB",
       "price": 0.63,
       "previousClose": 0.55,
-      "timestamp": 1796370940000,
+      "timestamp": 1796371535000,
       "percent": 14.545454545454529
     },
     {
@@ -359,21 +359,12 @@
       "percent": 10.000000000000009
     },
     {
-      "symbol": "AJA.BK",
-      "name": "AJ Advance Technology Public Company Limited",
-      "currency": "THB",
-      "price": 0.11,
-      "previousClose": 0.1,
-      "timestamp": 1796368243000,
-      "percent": 9.999999999999986
-    },
-    {
       "symbol": "CWT.BK",
       "name": "Chai Watana Tannery Group Public Company Limited",
       "currency": "THB",
       "price": 0.85,
       "previousClose": 0.78,
-      "timestamp": 1796370880000,
+      "timestamp": 1796371442000,
       "percent": 8.974358974358964
     },
     {
@@ -398,10 +389,10 @@
       "symbol": "WPH.BK",
       "name": "Wattanapat Hospital Trang Public Company Limited",
       "currency": "THB",
-      "price": 6.58,
+      "price": 6.6,
       "previousClose": 6.14,
-      "timestamp": 1796370859000,
-      "percent": 7.166123778501632
+      "timestamp": 1796371408000,
+      "percent": 7.491856677524433
     },
     {
       "symbol": "SOLAR.BK",
@@ -436,35 +427,44 @@
       "currency": "THB",
       "price": 17.7,
       "previousClose": 16.65,
-      "timestamp": 1796370929000,
+      "timestamp": 1796371250000,
       "percent": 6.3063063063063085
+    },
+    {
+      "symbol": "NRF.BK",
+      "name": "NR Instant Produce Public Company Limited",
+      "currency": "THB",
+      "price": 0.18,
+      "previousClose": 0.17,
+      "timestamp": 1796371298000,
+      "percent": 5.88235294117645
+    },
+    {
+      "symbol": "CSP.BK",
+      "name": "CSP Steel Center Public Company Limited",
+      "currency": "THB",
+      "price": 0.56,
+      "previousClose": 0.53,
+      "timestamp": 1796371520000,
+      "percent": 5.660377358490565
     },
     {
       "symbol": "J.BK",
       "name": "JAS Asset Public Company Limited",
       "currency": "THB",
-      "price": 0.68,
+      "price": 0.67,
       "previousClose": 0.64,
-      "timestamp": 1796370075000,
-      "percent": 6.25
-    },
-    {
-      "symbol": "MADAME.BK",
-      "name": "Madame Bioscience Public Company Limited",
-      "currency": "THB",
-      "price": 1.46,
-      "previousClose": 1.39,
-      "timestamp": 1796370903000,
-      "percent": 5.035971223021596
+      "timestamp": 1796371413000,
+      "percent": 4.6875
     },
     {
       "symbol": "SCGD.BK",
       "name": "SCG Decor Public Company Limited",
       "currency": "THB",
-      "price": 6.74,
+      "price": 6.72,
       "previousClose": 6.42,
-      "timestamp": 1796370885000,
-      "percent": 4.984423676012462
+      "timestamp": 1796371291000,
+      "percent": 4.672897196261672
     },
     {
       "symbol": "XYZ.BK",
@@ -485,29 +485,29 @@
       "percent": 4.347826086956519
     },
     {
-      "symbol": "BKGI.BK",
-      "name": "Bangkok Genomics Innovation Public Company Limited",
+      "symbol": "MADAME.BK",
+      "name": "Madame Bioscience Public Company Limited",
       "currency": "THB",
-      "price": 2.04,
-      "previousClose": 1.96,
-      "timestamp": 1796370942000,
-      "percent": 4.081632653061229
+      "price": 1.45,
+      "previousClose": 1.39,
+      "timestamp": 1796371512000,
+      "percent": 4.316546762589923
     }
   ],
   "todayScan": {
     "total": 862,
     "processed": 862,
-    "eligible": 784,
-    "missing": 78,
+    "eligible": 788,
+    "missing": 74,
     "failed": 0,
     "status": "complete",
     "source": "Yahoo Finance · full SET/mai universe",
     "priceBasis": "regular-session price vs previous regular-session close",
     "sessionDate": "2026-12-04",
-    "scheduledSlot": "2026-12-04T15:25[Asia/Bangkok]",
-    "updatedAt": 1796372748739
+    "scheduledSlot": "2026-12-04T15:35[Asia/Bangkok]",
+    "updatedAt": 1796373340777
   },
-  "todayGainersUpdatedAt": 1796372748739,
+  "todayGainersUpdatedAt": 1796373340777,
   "items": [
     {
       "symbol": "INSET.BK",
