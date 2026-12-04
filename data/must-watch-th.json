@@ -132,15 +132,6 @@
   },
   "todayGainers": [
     {
-      "symbol": "CIG.BK",
-      "name": "C.I. Group Public Company Limited",
-      "currency": "THB",
-      "price": 0.03,
-      "previousClose": 0.02,
-      "timestamp": 1796373089000,
-      "percent": 50
-    },
-    {
       "symbol": "TRITN.BK",
       "name": "Triton Holding Public Company Limited",
       "currency": "THB",
@@ -216,23 +207,23 @@
       "symbol": "MONO.BK",
       "name": "Mono Next Public Company Limited",
       "currency": "THB",
-      "price": 0.37,
+      "price": 0.38,
       "previousClose": 0.32,
-      "timestamp": 1796373311000,
-      "percent": 15.625
+      "timestamp": 1796373924000,
+      "percent": 18.75
+    },
+    {
+      "symbol": "GJS.BK",
+      "name": "G J Steel Public Company Limited",
+      "currency": "THB",
+      "price": 0.09,
+      "previousClose": 0.08,
+      "timestamp": 1796358244000,
+      "percent": 12.5
     }
   ],
   "todayCandidates": [
     {
-      "symbol": "CIG.BK",
-      "name": "C.I. Group Public Company Limited",
-      "currency": "THB",
-      "price": 0.03,
-      "previousClose": 0.02,
-      "timestamp": 1796373089000,
-      "percent": 50
-    },
-    {
       "symbol": "TRITN.BK",
       "name": "Triton Holding Public Company Limited",
       "currency": "THB",
@@ -308,10 +299,10 @@
       "symbol": "MONO.BK",
       "name": "Mono Next Public Company Limited",
       "currency": "THB",
-      "price": 0.37,
+      "price": 0.38,
       "previousClose": 0.32,
-      "timestamp": 1796373311000,
-      "percent": 15.625
+      "timestamp": 1796373924000,
+      "percent": 18.75
     },
     {
       "symbol": "GJS.BK",
@@ -328,17 +319,8 @@
       "currency": "THB",
       "price": 0.1,
       "previousClose": 0.09,
-      "timestamp": 1796373322000,
+      "timestamp": 1796373679000,
       "percent": 11.111111111111116
-    },
-    {
-      "symbol": "DOD.BK",
-      "name": "DOD Biotech Public Company Limited",
-      "currency": "THB",
-      "price": 0.61,
-      "previousClose": 0.55,
-      "timestamp": 1796373246000,
-      "percent": 10.90909090909089
     },
     {
       "symbol": "TURTLE.BK",
@@ -350,12 +332,21 @@
       "percent": 10.619469026548689
     },
     {
+      "symbol": "DOD.BK",
+      "name": "DOD Biotech Public Company Limited",
+      "currency": "THB",
+      "price": 0.6,
+      "previousClose": 0.55,
+      "timestamp": 1796373942000,
+      "percent": 9.090909090909083
+    },
+    {
       "symbol": "CWT.BK",
       "name": "Chai Watana Tannery Group Public Company Limited",
       "currency": "THB",
       "price": 0.85,
       "previousClose": 0.78,
-      "timestamp": 1796372768000,
+      "timestamp": 1796373606000,
       "percent": 8.974358974358964
     },
     {
@@ -380,10 +371,10 @@
       "symbol": "WPH.BK",
       "name": "Wattanapat Hospital Trang Public Company Limited",
       "currency": "THB",
-      "price": 6.6,
+      "price": 6.62,
       "previousClose": 6.14,
-      "timestamp": 1796373126000,
-      "percent": 7.491856677524433
+      "timestamp": 1796373936000,
+      "percent": 7.817589576547235
     },
     {
       "symbol": "FANCY.BK",
@@ -400,8 +391,26 @@
       "currency": "THB",
       "price": 0.3,
       "previousClose": 0.28,
-      "timestamp": 1796372631000,
+      "timestamp": 1796373471000,
       "percent": 7.14285714285714
+    },
+    {
+      "symbol": "TBSP.BK",
+      "name": "TBSP Public Company Limited",
+      "currency": "THB",
+      "price": 1.05,
+      "previousClose": 0.98,
+      "timestamp": 1796373763000,
+      "percent": 7.14285714285714
+    },
+    {
+      "symbol": "BBIK.BK",
+      "name": "Bluebik Group Public Company Limited",
+      "currency": "THB",
+      "price": 17.8,
+      "previousClose": 16.65,
+      "timestamp": 1796373764000,
+      "percent": 6.906906906906918
     },
     {
       "symbol": "BWG.BK",
@@ -409,17 +418,8 @@
       "currency": "THB",
       "price": 0.16,
       "previousClose": 0.15,
-      "timestamp": 1796370912000,
+      "timestamp": 1796373626000,
       "percent": 6.666666666666665
-    },
-    {
-      "symbol": "BBIK.BK",
-      "name": "Bluebik Group Public Company Limited",
-      "currency": "THB",
-      "price": 17.75,
-      "previousClose": 16.65,
-      "timestamp": 1796373219000,
-      "percent": 6.606606606606613
     },
     {
       "symbol": "BC.BK",
@@ -436,7 +436,7 @@
       "currency": "THB",
       "price": 1.47,
       "previousClose": 1.39,
-      "timestamp": 1796373314000,
+      "timestamp": 1796373445000,
       "percent": 5.755395683453246
     },
     {
@@ -470,19 +470,10 @@
       "symbol": "SCGD.BK",
       "name": "SCG Decor Public Company Limited",
       "currency": "THB",
-      "price": 6.72,
+      "price": 6.74,
       "previousClose": 6.42,
-      "timestamp": 1796373323000,
-      "percent": 4.672897196261672
-    },
-    {
-      "symbol": "SECURE.BK",
-      "name": "nForce Secure Public Company Limited",
-      "currency": "THB",
-      "price": 12.85,
-      "previousClose": 12.3,
-      "timestamp": 1796373186000,
-      "percent": 4.471544715447151
+      "timestamp": 1796373852000,
+      "percent": 4.984423676012462
     },
     {
       "symbol": "DHOUSE.BK",
@@ -492,6 +483,15 @@
       "previousClose": 0.23,
       "timestamp": 1796355321000,
       "percent": 4.347826086956519
+    },
+    {
+      "symbol": "BKGI.BK",
+      "name": "Bangkok Genomics Innovation Public Company Limited",
+      "currency": "THB",
+      "price": 2.04,
+      "previousClose": 1.96,
+      "timestamp": 1796370990000,
+      "percent": 4.081632653061229
     }
   ],
   "todayScan": {
@@ -504,10 +504,10 @@
     "source": "Yahoo Finance · full SET/mai universe",
     "priceBasis": "regular-session price vs previous regular-session close",
     "sessionDate": "2026-12-04",
-    "scheduledSlot": "2026-12-04T16:05[Asia/Bangkok]",
-    "updatedAt": 1796375143040
+    "scheduledSlot": "2026-12-04T16:15[Asia/Bangkok]",
+    "updatedAt": 1796375750777
   },
-  "todayGainersUpdatedAt": 1796375143040,
+  "todayGainersUpdatedAt": 1796375750777,
   "items": [
     {
       "symbol": "INSET.BK",
