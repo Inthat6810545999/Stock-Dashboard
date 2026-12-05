@@ -1,7 +1,7 @@
 import 'server-only';
 import {createClient, type User} from '@supabase/supabase-js';
 import Stripe from 'stripe';
-import {stripeCheckoutKeyAllowed,stripeKeyMatchesDeployment,stripeSecretForDeployment} from './plans';
+import {stripeKeyMatchesDeployment,stripeSecretForDeployment} from './plans';
 
 export const privateHeaders={'Cache-Control':'private, no-store'};
 export function json(body:unknown,status=200){return Response.json(body,{status,headers:privateHeaders})}
@@ -9,9 +9,9 @@ export function json(body:unknown,status=200){return Response.json(body,{status,
 export async function getSignedInUser(request:Request):Promise<{user:User;token:string;url:string;key:string}|{response:Response}>{
  const url=process.env.NEXT_PUBLIC_SUPABASE_URL;
  const key=process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY||process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
- if(!url||!key)return {response:json({error:'Membership services are temporarily unavailable.'},503)};
+ if(!url||!key)return {response:json({error:'Account services are temporarily unavailable.'},503)};
  const token=request.headers.get('authorization')?.match(/^Bearer ([^\s]+)$/i)?.[1];
- if(!token)return {response:json({error:'Sign in to manage membership.'},401)};
+ if(!token)return {response:json({error:'Sign in to continue.'},401)};
  const client=createClient(url,key,{auth:{persistSession:false,autoRefreshToken:false},global:{headers:{Authorization:`Bearer ${token}`}}});
  const {data,error}=await client.auth.getUser(token);
  if(error||!data.user)return {response:json({error:'Your session is no longer valid. Please sign in again.'},401)};
@@ -41,14 +41,9 @@ export async function getComplimentaryGrant(userId:string){
  return {grant:data,error:Boolean(error)};
 }
 
-export function checkoutReady(plan?:'monthly'|'yearly'){
- const stripeSecret=stripeSecretKey();
- const liveExplicitlyEnabled=process.env.BILLING_LIVE_CHARGING_ENABLED==='true';
- const stripeKeyAllowed=stripeCheckoutKeyAllowed(stripeSecret,process.env.VERCEL_ENV,liveExplicitlyEnabled);
- const priceReady=plan
-  ?Boolean(plan==='monthly'?process.env.STRIPE_PRICE_MONTHLY:process.env.STRIPE_PRICE_YEARLY)
-  :Boolean(process.env.STRIPE_PRICE_MONTHLY&&process.env.STRIPE_PRICE_YEARLY);
- return process.env.BILLING_CHECKOUT_ENABLED==='true'&&stripeKeyAllowed&&Boolean(getAdmin())&&priceReady;
+export function checkoutReady(_plan?:'monthly'|'yearly'){
+ // The former paid research screens are now included with every signed-in account.
+ return false;
 }
 
 export function sameOriginJsonRequest(request:Request){

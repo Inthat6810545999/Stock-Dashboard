@@ -1,5 +1,6 @@
 'use client';
 import {useEffect,useState} from 'react';
+import Link from 'next/link';
 import {ArrowUpRight,RefreshCw,Plus,Check,Info} from 'lucide-react';
 import {Dialog,DialogTrigger,DialogContent,DialogTitle,DialogDescription} from '@/components/ui/dialog';
 import {StockLogo} from './stock-logo';
@@ -10,11 +11,10 @@ import type {TodayGainer} from '@/lib/today-gainers';
 import type {WatchResult,WatchCandidate} from '@/lib/must-watch';
 import {getUsScanWindow} from '@/lib/us-market-session';
 import {getSupabaseBrowserClient} from '@/lib/supabase-browser';
-import {MustWatchPremiumGate} from '@/components/billing/must-watch-premium-gate';
 const QUOTE_REFRESH_MS=15_000;
 const multiple=(n:number)=>`${n<.1?n.toPrecision(2):n.toFixed(1)}x`;
 type Quote={price:number|null;previousClose?:number;timestamp?:number;currency?:string;percent?:number|null};
-type Props={watchlist:{symbol:string}[];onExplore:(symbol:string)=>void;onAdd:(stock:{symbol:string;name:string})=>void;onCheckMembership:()=>void;access:'checking'|'paid'|'unpaid'|'unknown';signedIn:boolean;language:'en'|'th'};
+type Props={watchlist:{symbol:string}[];onExplore:(symbol:string)=>void;onAdd:(stock:{symbol:string;name:string})=>void;signedIn:boolean;language:'en'|'th'};
 type CapSelection='all'|'small'|'mid'|'large';
 const capOptions=[['all','All'],['small','Small cap'],['mid','Mid cap'],['large','Large cap']] as const;
 function Pick({stock:s,index,quote,watchlist,onExplore,onAdd}:Props&{stock:WatchCandidate;index:number;quote?:Quote}){
@@ -40,35 +40,20 @@ function TodayGainerPick({stock:s,index,quote,live,source,watchlist,onExplore,on
 }
 
 export function MustWatch(props:Props){
- if(props.access==='checking'||props.access==='unknown')return <MembershipVerification access={props.access} language={props.language} onRetry={props.onCheckMembership}/>;
- if(props.access==='unpaid')return <MustWatchPremiumGate access="unpaid" signedIn={props.signedIn} language={props.language} onCheckMembership={props.onCheckMembership}/>;
- return <PaidMustWatch {...props} access="paid"/>;
+ if(!props.signedIn)return <section className="must-watch panel" id="must-watch" aria-labelledby="must-watch-title"><div className="screen-state"><h1 id="must-watch-title">Must Watch</h1><p>{props.language==='th'?'เข้าสู่ระบบเพื่อดูอันดับหุ้นและข้อมูลเชิงลึก':'Sign in to view stock rankings and research screens.'}</p><Link className="must-watch-signin" href="/login">{props.language==='th'?'เข้าสู่ระบบ':'Sign in'}</Link></div></section>;
+ return <RankingsMustWatch {...props}/>;
 }
 
-function MembershipVerification({access,language,onRetry}:{access:'checking'|'unknown';language:'en'|'th';onRetry:()=>void}){
- const th=language==='th',checking=access==='checking';
- return <section className="must-watch panel must-watch-verification" id="must-watch" aria-labelledby="must-watch-title" aria-busy={checking}>
-  <div className="must-watch-verification-heading"><p className="eyebrow">TOPPICKSTOCK · PREMIUM RESEARCH</p><h1 id="must-watch-title">Must watch <span>/ Growth meets value</span></h1></div>
-  <div className="must-watch-verification-status" role={checking?'status':'alert'}>
-   {checking&&<span className="must-watch-verification-spinner" aria-hidden="true"/>}
-   <div><strong>{checking?(th?'กำลังตรวจสอบสมาชิก':'Checking membership'):(th?'ตรวจสอบสมาชิกไม่สำเร็จ':'Membership status unavailable')}</strong><p>{checking?(th?'กำลังยืนยันสิทธิ์เพื่อแสดงอันดับหุ้น':'Verifying access to your stock rankings…'):(th?'ยังไม่สามารถยืนยันสิทธิ์ได้ ลองตรวจสอบอีกครั้ง':'We could not verify access. Your rankings stay protected until verification succeeds.')}</p></div>
-   {!checking&&<button type="button" onClick={onRetry}>{th?'ลองอีกครั้ง':'Try again'}</button>}
-  </div>
-  <div className="must-watch-verification-grid" aria-hidden="true">{Array.from({length:10},(_,index)=><div className="must-watch-verification-card" key={index}><span className="verification-placeholder verification-rank"/><span className="verification-placeholder verification-name"/><span className="verification-placeholder verification-value"/><span className="verification-placeholder verification-meta"/></div>)}</div>
- </section>;
-}
-
-function PaidMustWatch(props:Omit<Props,'access'>&{access:'paid'}){
+function RankingsMustWatch(props:Props){
  const [market,setMarket]=useState<'us'|'th'>('us');
  const [capBand,setCapBand]=useState<CapSelection>('all');
  const selectedCap=market==='us'?capBand:'all';
  const [result,setResult]=useState<WatchResult|null>(null),[error,setError]=useState(''),[retry,setRetry]=useState(0),[loading,setLoading]=useState(true),[quotes,setQuotes]=useState<Record<string,Quote>>({}),[todayQuotes,setTodayQuotes]=useState<Record<string,Quote>>({});
  useEffect(()=>{const controller=new AbortController();let timer:ReturnType<typeof setInterval>|undefined;
   async function load(){
-   if(props.access!=='paid'){setResult(null);setQuotes({});setTodayQuotes({});setError('');setLoading(props.access==='checking');return}
    try{
     const client=getSupabaseBrowserClient(),{data}=await client?.auth.getSession()??{data:{session:null}};
-    if(!data.session)throw Error('Sign in again to verify your Premium membership.');
+    if(!data.session)throw Error('Sign in again to view Must Watch.');
     const r=await fetch(`/api/must-watch?market=${market}`,{signal:controller.signal,cache:'no-store',headers:{Authorization:`Bearer ${data.session.access_token}`}});
     const json=await r.json() as WatchResult&{error?:string};if(!r.ok)throw Error(json.error||'Could not load market screen');
     if(!controller.signal.aborted){setResult(json);setError('')}
@@ -76,9 +61,9 @@ function PaidMustWatch(props:Omit<Props,'access'>&{access:'paid'}){
    finally{if(!controller.signal.aborted)setLoading(false)}
   }
   queueMicrotask(()=>{if(controller.signal.aborted)return;setLoading(true);setError('');setResult(null);setQuotes({});setTodayQuotes({});void load()});
-  if(props.access==='paid')timer=setInterval(()=>void load(),60000);
+  timer=setInterval(()=>void load(),60000);
   return()=>{controller.abort();if(timer)clearInterval(timer)};
- },[market,retry,props.access]);
+ },[market,retry]);
  const todayCandidates=selectedCap==='all'?(result?.todayCandidates||result?.todayGainers||[]):(result?.todayByMarketCap?.[selectedCap]||[]);const todaySymbols=todayCandidates.map(stock=>stock.symbol);const todaySymbolKey=todaySymbols.join(',');const stream=useQuoteStream(market==='us'?todaySymbols:[]);
  useEffect(()=>{if(!todaySymbolKey)return;const controller=new AbortController();async function refreshTodayQuotes(){try{const response=await fetch(`/api/watchlist?symbols=${encodeURIComponent(todaySymbolKey)}`,{signal:controller.signal,cache:'no-store'});if(response.ok){const latest=await response.json() as Record<string,Quote>;if(!controller.signal.aborted)setTodayQuotes(previous=>({...previous,...Object.fromEntries(Object.entries(latest).filter(([,quote])=>quote.price!==null))}))}}catch{ /* Keep the last timestamped price if polling fails. */ }}refreshTodayQuotes();const timer=setInterval(refreshTodayQuotes,QUOTE_REFRESH_MS);return()=>{controller.abort();clearInterval(timer)}},[todaySymbolKey]);
  const liveTodayGainers=(market==='us'?todayCandidates:(result?.todayGainers||[])).map(stock=>{const tick=stream.quotes[stock.symbol],isYahooLive=market==='us'&&getUsScanWindow()==='regular'&&!!tick&&stream.now-tick.receivedAt<30000,quote=isYahooLive&&tick?{price:tick.price,timestamp:tick.timestamp,percent:tick.percent}:todayQuotes[stock.symbol];const price=quote?.price??stock.price,previousClose=stock.previousClose;return {stock,quote,live:isYahooLive,source:isYahooLive?'Yahoo quote stream':quote?.timestamp?'Yahoo quote · checked every 15s':`Yahoo full-market scan · ${result?.todayGainersUpdatedAt?thaiTimestamp(result.todayGainersUpdatedAt)+' ICT':'latest snapshot'}`,percent:price>0?(price/previousClose-1)*100:stock.percent}}).filter(item=>item.percent>0).sort((a,b)=>b.percent-a.percent||a.stock.symbol.localeCompare(b.stock.symbol)).slice(0,10);

@@ -77,6 +77,7 @@ html[data-journal-motion="off"] .watch-pick{animation:none}
 
 /* Keep research metadata available without crowding the rankings. */
 .must-watch-heading{margin-bottom:16px}
+.must-watch-signin{display:inline-flex;align-items:center;justify-content:center;margin-top:18px;padding:10px 18px;border-radius:12px;background:#505ddd;color:#fff;font-weight:700}
 .must-watch-verification{gap:18px}
 .must-watch-verification-heading h1{margin:0}
 .must-watch-verification-status{display:flex;align-items:center;gap:14px;padding:17px 20px;border:1px solid #71819880;border-radius:14px;background:#35486042;color:#e5d8bd}
