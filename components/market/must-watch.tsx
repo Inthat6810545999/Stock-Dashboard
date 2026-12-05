@@ -49,7 +49,7 @@ function RankingsMustWatch(props:Props){
  const [capBand,setCapBand]=useState<CapSelection>('all');
  const selectedCap=market==='us'?capBand:'all';
  const [result,setResult]=useState<WatchResult|null>(null),[error,setError]=useState(''),[retry,setRetry]=useState(0),[loading,setLoading]=useState(true),[quotes,setQuotes]=useState<Record<string,Quote>>({}),[todayQuotes,setTodayQuotes]=useState<Record<string,Quote>>({});
- useEffect(()=>{const controller=new AbortController();let timer:ReturnType<typeof setInterval>|undefined;
+ useEffect(()=>{const controller=new AbortController();
   async function load(){
    try{
     const client=getSupabaseBrowserClient(),{data}=await client?.auth.getSession()??{data:{session:null}};
@@ -61,8 +61,8 @@ function RankingsMustWatch(props:Props){
    finally{if(!controller.signal.aborted)setLoading(false)}
   }
   queueMicrotask(()=>{if(controller.signal.aborted)return;setLoading(true);setError('');setResult(null);setQuotes({});setTodayQuotes({});void load()});
-  timer=setInterval(()=>void load(),60000);
-  return()=>{controller.abort();if(timer)clearInterval(timer)};
+  const timer=setInterval(()=>void load(),60000);
+  return()=>{controller.abort();clearInterval(timer)};
  },[market,retry]);
  const todayCandidates=selectedCap==='all'?(result?.todayCandidates||result?.todayGainers||[]):(result?.todayByMarketCap?.[selectedCap]||[]);const todaySymbols=todayCandidates.map(stock=>stock.symbol);const todaySymbolKey=todaySymbols.join(',');const stream=useQuoteStream(market==='us'?todaySymbols:[]);
  useEffect(()=>{if(!todaySymbolKey)return;const controller=new AbortController();async function refreshTodayQuotes(){try{const response=await fetch(`/api/watchlist?symbols=${encodeURIComponent(todaySymbolKey)}`,{signal:controller.signal,cache:'no-store'});if(response.ok){const latest=await response.json() as Record<string,Quote>;if(!controller.signal.aborted)setTodayQuotes(previous=>({...previous,...Object.fromEntries(Object.entries(latest).filter(([,quote])=>quote.price!==null))}))}}catch{ /* Keep the last timestamped price if polling fails. */ }}refreshTodayQuotes();const timer=setInterval(refreshTodayQuotes,QUOTE_REFRESH_MS);return()=>{controller.abort();clearInterval(timer)}},[todaySymbolKey]);

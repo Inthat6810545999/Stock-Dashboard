@@ -1,6 +1,5 @@
 const base='https://raw.githubusercontent.com/Inthat6810545999/Stock-Dashboard/main/data/';
-const files=['must-watch-us.json','must-watch-th.json','alpha-earnings-us.json','alpha-earnings-th.json'] as const;
-type SnapshotFile=typeof files[number];
+type SnapshotFile='must-watch-us.json'|'must-watch-th.json'|'alpha-earnings-us.json'|'alpha-earnings-th.json';
 
 /** Read the current GitHub Action snapshot without requiring a Vercel rebuild. */
 export async function liveMarketSnapshot<T>(file:SnapshotFile,fallback:T,revalidate:number):Promise<T>{
