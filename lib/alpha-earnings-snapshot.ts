@@ -1,13 +1,16 @@
 import snapshot from '@/data/alpha-earnings-us.json';
 import type {CorporateEvent} from './corporate-events';
 import type {AlphaHistory} from './alpha-earnings';
+import {liveMarketSnapshot} from './live-market-snapshot';
 
 type StoredEarnings={updatedAt:number;events:CorporateEvent[]};
-const stored=snapshot as {symbols:Record<string,StoredEarnings>};
+type StoredSnapshot={symbols:Record<string,StoredEarnings>};
+const bundled=snapshot as StoredSnapshot;
 const maxAge=600*86400000;
 
-/** Snapshot data is committed by the daily GitHub Action and bundled at deploy time. */
-export function getStoredAlphaEarnings(symbol:string,now=Date.now()):AlphaHistory{
+/** Daily GitHub Action snapshot, refreshed without deploying application code. */
+export async function getStoredAlphaEarnings(symbol:string,now=Date.now()):Promise<AlphaHistory>{
+ const stored=await liveMarketSnapshot('alpha-earnings-us.json',bundled,3600);
  const entry=stored.symbols[symbol];
  if(!entry)return {events:[],earnings:'unavailable'};
  const events=Array.isArray(entry.events)?entry.events:[];

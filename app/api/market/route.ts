@@ -60,7 +60,7 @@ export async function GET(request:Request){
   cached<YahooSummary>(`benchmark:${benchmarkSymbol}`,3600000,async()=>await yahoo.quoteSummary(benchmarkSymbol,{modules:['summaryDetail','defaultKeyStatistics']},{validateResult:false}) as YahooSummary),
   cached<QuotePrice>(`${symbol}:events-quote`,55000,async()=>await yahoo.quote(symbol) as QuotePrice),
   thai?thaiEarningsAnnouncements(symbol):Promise.resolve(null),
-  thai?Promise.resolve(null):process.env.VERCEL==='1'?Promise.resolve(getStoredAlphaEarnings(symbol)):fetchAlphaEarnings(symbol,process.env.ALPHA_VANTAGE_API_KEY)
+  thai?Promise.resolve(null):process.env.VERCEL==='1'?getStoredAlphaEarnings(symbol):fetchAlphaEarnings(symbol,process.env.ALPHA_VANTAGE_API_KEY)
  ]);
  const summaryResult=results[1].status==='fulfilled'?results[1].value:null;
  if(results[1].status==='rejected')console.error('Summary fetch:',String(results[1].reason));

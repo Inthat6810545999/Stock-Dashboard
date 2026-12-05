@@ -29,7 +29,7 @@ const pending=new Map<string,Promise<ThaiEarnings>>();
 function formatThaiDate(date:Date){return new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Bangkok',day:'2-digit',month:'2-digit',year:'numeric'}).format(date);}
 export async function thaiEarningsAnnouncements(symbol:string,fetcher:typeof fetch=fetch):Promise<ThaiEarnings>{
  if(!/^[A-Z0-9-]{1,15}\.BK$/.test(symbol))return {events:[],status:'empty'};
- const stored=getStoredThaiEarnings(symbol);
+ const stored=await getStoredThaiEarnings(symbol);
  if(stored.status!=='unavailable'){
   const events=symbol==='SCB.BK'?[...scbEvents(),...stored.events]:stored.events;
   const unique=new Map<string,CorporateEvent>();
