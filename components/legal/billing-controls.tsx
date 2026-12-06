@@ -84,7 +84,7 @@ export function BillingControls({checkoutResult=null}:BillingControlsProps){
    {canStartPlan&&<p>You can choose a new plan below when checkout is available.</p>}
   </div>:<div className="settings-block">
    <h3>Membership status</h3><p>{state.complimentaryAccess?'No paid subscription is linked to this account. Your complimentary status is shown above.':'No active membership is linked to this account.'}</p>
-   <p>{state.premiumRequired?'ToppickAI, Must Watch and the full AI Ecosystem require Premium access.':'Must Watch, ToppickAI and AI Ecosystem are included with every signed-in account while new memberships are paused.'}</p>
+   <p>{state.premiumRequired?'ToppickAI, Must Watch and the full AI Ecosystem require Premium access.':state.plans.monthly.available||state.plans.yearly.available?'Must Watch, ToppickAI and AI Ecosystem are currently included with every signed-in account. A membership checkout is available for this account.':'Must Watch, ToppickAI and AI Ecosystem are included with every signed-in account while public memberships are paused.'}</p>
   </div>}
   {(!sub||canStartPlan)&&<div className="billing-plan-actions"><button onClick={()=>void launch('/api/subscription/checkout',{plan:'monthly'})} disabled={!state.plans.monthly.available||Boolean(busy)}>Subscribe · {priceLabel('monthly')}</button><button onClick={()=>void launch('/api/subscription/checkout',{plan:'yearly'})} disabled={!state.plans.yearly.available||Boolean(busy)}>Subscribe · {priceLabel('yearly')}</button></div>}
   <div className="billing-footer-actions"><button onClick={()=>{setNotice('Membership status refreshed.');void load()}} disabled={Boolean(busy)}>Refresh status</button></div>

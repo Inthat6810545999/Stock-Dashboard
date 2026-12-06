@@ -2,6 +2,8 @@
 
 Updated 2026-12-07. The operator states commercial market-data rights are secured. Supporting grants and their scope have not been reviewed here; implementation work does not establish legal clearance.
 
+Current billing status: an owner-only Production Live Checkout pilot is enabled; public paid membership and Premium enforcement are off. The owner account opened a Live Stripe Checkout showing ฿199/month, with no payment submitted. The operator says the business is not VAT registered. See `compliance/LIVE_BILLING_2026-12-07.md` for current verification and remaining steps. Older dated sections below describe historical checks and are not current configuration statements.
+
 ## Implemented locally
 
 - Privacy notice, terms and factual ranking/data methodology pages, linked from login/signup and the dashboard.
