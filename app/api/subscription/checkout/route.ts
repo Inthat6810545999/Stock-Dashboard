@@ -9,7 +9,7 @@ export async function POST(request:Request){
  let body:unknown;try{body=await request.json()}catch{return json({error:'Choose a valid membership plan.'},400)}
  if(!body||typeof body!=='object'||!('plan' in body)||!['monthly','yearly'].includes(String(body.plan)))return json({error:'Choose a valid membership plan.'},400);
  const plan=body.plan as 'monthly'|'yearly';
- if(!checkoutReady(plan))return json({error:'Online membership checkout is not available yet. No payment has been taken.'},503);
+ if(!checkoutReady(plan,auth.user.email))return json({error:'Online membership checkout is not available yet. No payment has been taken.'},503);
  const admin=getAdmin(auth.url),stripe=getStripe();
  if(!admin||!stripe)return json({error:'Membership checkout is not configured.'},503);
  const liveMode=process.env.VERCEL_ENV==='production';

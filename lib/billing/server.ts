@@ -55,9 +55,11 @@ export async function hasPremiumAccess(userId:string){
 
 export function premiumRequired(){return process.env.BILLING_PREMIUM_ACCESS_ENABLED==='true'}
 
-export function checkoutReady(plan?:'monthly'|'yearly'){
+export function checkoutReady(plan?:'monthly'|'yearly',email?:string){
  const priceId=plan==='yearly'?process.env.STRIPE_PRICE_YEARLY:process.env.STRIPE_PRICE_MONTHLY;
- return Boolean(priceId&&getAdmin()&&process.env.STRIPE_WEBHOOK_SECRET&&premiumRequired()&&
+ const pilotEmail=process.env.BILLING_PILOT_EMAIL?.trim().toLowerCase();
+ const audienceReady=premiumRequired()||Boolean(pilotEmail&&email&&email.toLowerCase()===pilotEmail);
+ return Boolean(priceId&&getAdmin()&&process.env.STRIPE_WEBHOOK_SECRET&&audienceReady&&
   process.env.BILLING_CHECKOUT_ENABLED==='true'&&stripeCheckoutKeyAllowed(stripeSecretKey(),process.env.VERCEL_ENV,process.env.BILLING_LIVE_CHARGING_ENABLED==='true'));
 }
 

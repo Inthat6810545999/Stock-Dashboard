@@ -22,7 +22,7 @@ export async function GET(request:Request){
   premiumRequired:premiumRequired(),
   complimentaryAccess,
   complimentaryUntil:complimentaryAccess?grant?.expires_at:null,
-  plans:{monthly:{available:checkoutReady('monthly')},yearly:{available:checkoutReady('yearly')}},
+  plans:{monthly:{available:checkoutReady('monthly',auth.user.email)},yearly:{available:checkoutReady('yearly',auth.user.email)}},
   testMode:process.env.VERCEL_ENV!=='production',
   portalAvailable:Boolean(stripeSecretKey()&&(process.env.SUPABASE_SECRET_KEY||process.env.SUPABASE_SERVICE_ROLE_KEY)),
  });
