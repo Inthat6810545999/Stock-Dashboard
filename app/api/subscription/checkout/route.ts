@@ -29,7 +29,7 @@ export async function POST(request:Request){
   let customerId=mapping?.stripe_customer_id;
   if(!customerId){
    const customer=await stripe.customers.create({email:auth.user.email||undefined,metadata:{moonstar_user_id:auth.user.id}},{idempotencyKey:`moonstar-customer-${auth.user.id}`});
-   const {error:saveError}=await admin.from('billing_customers').upsert({user_id:auth.user.id,stripe_customer_id:customer.id,stripe_livemode:liveMode,updated_at:new Date().toISOString()},{onConflict:'user_id'});
+   const {error:saveError}=await admin.from('billing_customers').upsert({user_id:auth.user.id,stripe_customer_id:customer.id,stripe_livemode:liveMode,updated_at:new Date().toISOString()},{onConflict:'user_id,stripe_livemode'});
    if(saveError)return json({error:'Your billing profile could not be saved.'},503);
    customerId=customer.id;
   }

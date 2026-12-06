@@ -1,5 +1,5 @@
 import YahooFinance from 'yahoo-finance2';
-import {getSignedInUser,json,sameOriginJsonRequest} from '@/lib/billing/server';
+import {getSignedInUser,hasPremiumAccess,json,premiumRequired,sameOriginJsonRequest} from '@/lib/billing/server';
 import {validSymbol} from '@/lib/market-locale';
 import {annualFinancialHistory} from '@/lib/toppick-ai-financials';
 import {searchStockContext} from '@/lib/toppick-ai-search';
@@ -16,6 +16,11 @@ function geminiError(status:number){
 export async function POST(request:Request){
  if(!sameOriginJsonRequest(request))return json({error:'Invalid origin.'},403);
  const auth=await getSignedInUser(request);if('response'in auth)return auth.response;
+ if(premiumRequired()){
+  const entitlement=await hasPremiumAccess(auth.user.id);
+  if(entitlement.error)return json({error:'Membership access could not be checked.'},503);
+  if(!entitlement.access)return json({error:'Premium membership is required for ToppickAI.',upgradeUrl:'/pricing'},403);
+ }
  let body:unknown;try{body=await request.json()}catch{return json({error:'Invalid request.'},400)}
  const symbol=typeof body==='object'&&body!==null&&'symbol'in body&&typeof body.symbol==='string'?body.symbol.trim().toUpperCase():'';
  const mode=typeof body==='object'&&body!==null&&'mode'in body&&body.mode==='deep'?'deep':'quick';

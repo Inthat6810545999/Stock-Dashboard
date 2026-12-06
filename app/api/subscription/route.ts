@@ -1,5 +1,5 @@
 import {createClient} from '@supabase/supabase-js';
-import {checkoutReady,getComplimentaryGrant,getSignedInUser,json,stripeSecretKey} from '@/lib/billing/server';
+import {checkoutReady,getComplimentaryGrant,getSignedInUser,json,premiumRequired,stripeSecretKey} from '@/lib/billing/server';
 import {hasComplimentaryEntitlement,hasMembershipEntitlement} from '@/lib/billing/entitlements';
 
 export async function GET(request:Request){
@@ -19,6 +19,7 @@ export async function GET(request:Request){
   subscription:current,
   hasPaidAccess:paidAccess,
   hasPremiumAccess:paidAccess||complimentaryAccess,
+  premiumRequired:premiumRequired(),
   complimentaryAccess,
   complimentaryUntil:complimentaryAccess?grant?.expires_at:null,
   plans:{monthly:{available:checkoutReady('monthly')},yearly:{available:checkoutReady('yearly')}},

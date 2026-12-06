@@ -6,7 +6,7 @@ import {getSupabaseBrowserClient} from '@/lib/supabase-browser';
 import {membershipPlans} from '@/lib/billing/plans';
 
 type Subscription={plan_key:'monthly'|'yearly';status:string;current_period_start:string|null;current_period_end:string|null;cancel_at_period_end:boolean;canceled_at:string|null;trial_end:string|null;billing_attention_required:boolean;updated_at:string};
-type BillingState={subscription:Subscription|null;hasPaidAccess:boolean;hasPremiumAccess:boolean;complimentaryAccess:boolean;complimentaryUntil:string|null;plans:{monthly:{available:boolean};yearly:{available:boolean}};portalAvailable:boolean;testMode:boolean};
+type BillingState={subscription:Subscription|null;hasPaidAccess:boolean;hasPremiumAccess:boolean;complimentaryAccess:boolean;complimentaryUntil:string|null;plans:{monthly:{available:boolean};yearly:{available:boolean}};portalAvailable:boolean;testMode:boolean;premiumRequired:boolean};
 type BillingControlsProps={checkoutResult?:'return'|'canceled'|null};
 
 function dateLabel(value:string|null){
@@ -41,11 +41,11 @@ export function BillingControls({checkoutResult=null}:BillingControlsProps){
   if(checkoutResult==='canceled'){
    queueMicrotask(()=>{if(!active)return;setNotice('Checkout was canceled. No payment was made.');void load()});
   }else if(checkoutResult==='return'){
-   queueMicrotask(()=>{if(active)setNotice('Payment completed. Confirming your membership…')});
+   queueMicrotask(()=>{if(active)setNotice('Checkout returned. Confirming your membership from Stripe…')});
    const refresh=async()=>{
     const paid=await load();if(!active)return;attempts+=1;
     if(paid)setNotice('Your membership is active.');
-    else if(attempts>=6)setNotice('Payment completed, but verification is taking longer than expected. Refresh membership status shortly.');
+    else if(attempts>=6)setNotice('A paid membership has not been confirmed yet. Check your payment status or refresh shortly.');
     else timer=setTimeout(()=>void refresh(),3000);
    };
    queueMicrotask(()=>{if(active)void refresh()});
@@ -72,7 +72,7 @@ export function BillingControls({checkoutResult=null}:BillingControlsProps){
  const periodEnd=dateLabel(sub?.current_period_end??null);
  const canStartPlan=Boolean(sub&&['canceled','incomplete_expired'].includes(sub.status));
  return <section className="billing-controls" aria-live="polite">
-  {state.complimentaryAccess&&<div className="settings-block"><h3>Complimentary membership status</h3><p>This status is recorded through {dateLabel(state.complimentaryUntil)??'the stated end date'} (Bangkok time). Must Watch and ToppickAI remain available after that date when you are signed in. No card or automatic renewal is linked to this status.</p></div>}
+  {state.complimentaryAccess&&<div className="settings-block"><h3>Complimentary membership status</h3><p>This status is recorded through {dateLabel(state.complimentaryUntil)??'the stated end date'} (Bangkok time). Premium access ends after that date unless you have an active paid membership. No card or automatic renewal is linked to this status.</p></div>}
   {sub?<div className="settings-block">
    <h3>Current membership</h3>
    <p><strong>{sub.plan_key==='yearly'?'Annual':'Monthly'} membership · {priceLabel(sub.plan_key)}</strong> · {statusLabel(sub.status)}</p>
@@ -81,11 +81,12 @@ export function BillingControls({checkoutResult=null}:BillingControlsProps){
    {sub.billing_attention_required&&<p className="billing-error">Payment needs attention. Update your payment method in billing management.</p>}
    {sub.cancel_at_period_end&&<p>Your membership is set to end after the current paid period.</p>}
    {state.portalAvailable&&<button onClick={()=>void launch('/api/subscription/portal')} disabled={Boolean(busy)}>{busy?'Opening secure billing…':'Manage billing'}</button>}
-   {canStartPlan&&<p>New memberships are paused. Must Watch and ToppickAI are available to every signed-in account.</p>}
+   {canStartPlan&&<p>You can choose a new plan below when checkout is available.</p>}
   </div>:<div className="settings-block">
    <h3>Membership status</h3><p>{state.complimentaryAccess?'No paid subscription is linked to this account. Your complimentary status is shown above.':'No active membership is linked to this account.'}</p>
-   <p>Must Watch and ToppickAI are included with every signed-in account. New memberships are paused; no checkout is available.</p>
+   <p>{state.premiumRequired?'ToppickAI, Must Watch and the full AI Ecosystem require Premium access.':'Must Watch, ToppickAI and AI Ecosystem are included with every signed-in account while new memberships are paused.'}</p>
   </div>}
+  {(!sub||canStartPlan)&&<div className="billing-plan-actions"><button onClick={()=>void launch('/api/subscription/checkout',{plan:'monthly'})} disabled={!state.plans.monthly.available||Boolean(busy)}>Subscribe · {priceLabel('monthly')}</button><button onClick={()=>void launch('/api/subscription/checkout',{plan:'yearly'})} disabled={!state.plans.yearly.available||Boolean(busy)}>Subscribe · {priceLabel('yearly')}</button></div>}
   <div className="billing-footer-actions"><button onClick={()=>{setNotice('Membership status refreshed.');void load()}} disabled={Boolean(busy)}>Refresh status</button></div>
   {notice&&<p role="status">{notice}</p>}{error&&<p role="alert" className="billing-error">{error}</p>}
   <p><Link href="/terms">Read payment and cancellation terms</Link></p>

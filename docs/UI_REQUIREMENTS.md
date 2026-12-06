@@ -1,6 +1,6 @@
 # Agreed UI requirements
 
-Last updated: 2026-12-05 (Asia/Bangkok). The dashboard and Must Watch support US and Thai stocks. Must Watch and ToppickAI are available to every signed-in account without a paid membership. Keep the current TOPPICKSTOCK visual design and authentication flow while restoring the earlier Thai search, watchlist, quotes, company events and market scans. Thai quotes may be delayed and require their own timestamps and THB labels.
+Last updated: 2026-12-07 (Asia/Bangkok). The dashboard and Must Watch support US and Thai stocks. The requested Premium membership is ฿199/month or ฿1,990/year and includes ToppickAI, Must Watch, and the full AI Ecosystem. Until Live billing is explicitly enabled and verified, these features remain available to every signed-in account. Keep the current TOPPICKSTOCK visual design and authentication flow while restoring the earlier Thai search, watchlist, quotes, company events and market scans. Thai quotes may be delayed and require their own timestamps and THB labels.
 
 ## Dashboard and theme
 - Keep the navy / cream / muted gold journal theme and original moon header artwork.

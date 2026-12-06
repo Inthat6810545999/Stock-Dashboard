@@ -1,7 +1,8 @@
 import 'server-only';
 import {createClient, type User} from '@supabase/supabase-js';
 import Stripe from 'stripe';
-import {stripeKeyMatchesDeployment,stripeSecretForDeployment} from './plans';
+import {stripeCheckoutKeyAllowed,stripeKeyMatchesDeployment,stripeSecretForDeployment} from './plans';
+import {hasComplimentaryEntitlement,hasMembershipEntitlement} from './entitlements';
 
 export const privateHeaders={'Cache-Control':'private, no-store'};
 export function json(body:unknown,status=200){return Response.json(body,{status,headers:privateHeaders})}
@@ -41,9 +42,23 @@ export async function getComplimentaryGrant(userId:string){
  return {grant:data,error:Boolean(error)};
 }
 
-export function checkoutReady(_plan?:'monthly'|'yearly'){
- // The former paid research screens are now included with every signed-in account.
- return false;
+export async function hasPremiumAccess(userId:string){
+ const admin=getAdmin();
+ if(!admin)return {access:false,error:true} as const;
+ const {data,error}=await admin.from('subscriptions').select('status,current_period_end,billing_attention_required')
+  .eq('user_id',userId).eq('stripe_livemode',process.env.VERCEL_ENV==='production').eq('status','active').limit(10);
+ if(error)return {access:false,error:true} as const;
+ if(data?.some(row=>hasMembershipEntitlement(row)))return {access:true,error:false} as const;
+ const {grant,error:grantError}=await getComplimentaryGrant(userId);
+ return {access:hasComplimentaryEntitlement(grant),error:grantError} as const;
+}
+
+export function premiumRequired(){return process.env.BILLING_PREMIUM_ACCESS_ENABLED==='true'}
+
+export function checkoutReady(plan?:'monthly'|'yearly'){
+ const priceId=plan==='yearly'?process.env.STRIPE_PRICE_YEARLY:process.env.STRIPE_PRICE_MONTHLY;
+ return Boolean(priceId&&getAdmin()&&process.env.STRIPE_WEBHOOK_SECRET&&premiumRequired()&&
+  process.env.BILLING_CHECKOUT_ENABLED==='true'&&stripeCheckoutKeyAllowed(stripeSecretKey(),process.env.VERCEL_ENV,process.env.BILLING_LIVE_CHARGING_ENABLED==='true'));
 }
 
 export function sameOriginJsonRequest(request:Request){
