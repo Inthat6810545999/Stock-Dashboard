@@ -1,6 +1,6 @@
 # Commercial launch readiness — TOPPICKSTOCK
 
-Updated 2026-10-12. Implementation work does not establish legal clearance.
+Updated 2026-12-07. The operator states commercial market-data rights are secured. Supporting grants and their scope have not been reviewed here; implementation work does not establish legal clearance.
 
 ## Implemented locally
 
@@ -25,7 +25,7 @@ Verify the project's Google/email callback allowlist and email delivery configur
 
 ## External launch blockers (not solved by disclaimers)
 
-1. **Market data license.** Current Yahoo integration is unofficial. Obtain written commercial display/redistribution and derived-data permissions for quotations, history, valuation, analyst consensus, scans and snapshots, including exchange requirements. A library's open-source license is not a data license. Yahoo terms: https://legal.yahoo.com/us/en/yahoo/terms/otos/index.html.
+1. **Market data license.** The operator states that commercial rights are secured as of 2026-12-07. The grants have not been reviewed in this repository. Confirm that they cover the current Yahoo integration, commercial display/redistribution and derived-data uses for quotations, history, valuation, analyst consensus, scans and snapshots, including exchange requirements. A library's open-source license is not a data license. Yahoo terms: https://legal.yahoo.com/us/en/yahoo/terms/otos/index.html.
 2. **Other sources.** Inventory and clear Alpha Vantage earnings, Yahoo/publisher headlines/excerpts, Google favicon service and Financial Modeling Prep/company logos. Attribution alone does not grant reuse rights. Preserve the features by swapping to licensed sources where permission is unavailable. Never fabricate a cleared license flag.
 3. **Financial regulatory classification.** Have Thai counsel/SEC assess the full commercial service, screener content, marketing and any recommendation features. A neutral historical price ranking is not automatically classified here as licensed advice or exempt. Disclaimers do not determine regulatory status.
 4. **PDPA operations.** Confirm processing inventory/legal bases, vendor agreements, hosting/auth regions, international-transfer safeguards, retention/deletion schedule, backup/log treatment, rights workflow and incident response. Do not collect marketing consent by bundling it into account signup. Essential session storage does not require a blanket marketing/privacy consent checkbox.

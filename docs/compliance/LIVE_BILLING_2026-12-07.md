@@ -12,7 +12,7 @@ The requested Premium tier is ฿199/month or ฿1,990/year. It includes Toppick
 ## Still required before enabling collection
 
 1. Reconnect Stripe in Codex or inspect the Live account directly. The connector returned `UNAUTHORIZED` on 2026-12-07. Vercel CLI returns `[SECRET]` placeholders for sensitive Production variables. Current Live price values, account capability, webhook destination and signing secret could not be independently rechecked. Historical Test mode checks do not prove Live mode.
-2. Confirm written commercial display and redistribution rights for Yahoo, publisher/news and other market data in a paid service, plus any exchange requirements. The existing commercial-readiness report marks these unresolved.
+2. The operator stated on 2026-12-07 that commercial use rights for market data are fully secured. This is an operator attestation; the contracts and field-by-field scopes were not provided for review. Archive the grants and match them to each displayed provider and exchange before representing them as independently verified.
 3. Confirm seller identity, tax presentation, refund/cancellation and renewal disclosures, payment methods and applicable regulatory classification with the actual live offering.
 4. Re-run a separate Test checkout/webhook/portal lifecycle using the new code, then verify the Live Checkout page and signed Live webhook delivery with a controlled real transaction before public launch. Do not infer payment from a browser success redirect.
 5. Enable the three Production flags and deploy as one release, after all preceding checks are complete. Verify a nonmember cannot read Premium APIs, a member can, and cancellation/expiry removes access at the paid-through time.
