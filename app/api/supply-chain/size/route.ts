@@ -26,5 +26,5 @@ export async function GET(request:Request){
  if(!requested.length||requested.length>12||requested.some(s=>!validUsSymbol(s)||!businesses[s]||businesses[s].listingKind==='private'))return Response.json({error:'Choose up to 12 known US-listed companies'},{status:400});
  const key=requested.join(',');const cached=cache.get(key);let value=cached&&cached.expires>Date.now()?cached.value:null;
  if(!value){let task=pending.get(key);if(!task){task=sizes(requested);pending.set(key,task)}try{value=await task;const valid=value.some(v=>v.marketCapUsd!==null);if(cache.size>200)cache.clear();cache.set(key,{expires:Date.now()+(valid?3600000:60000),value})}finally{pending.delete(key)}}
- return Response.json({sizes:value,source:'Yahoo Finance',comparisonCurrency:'USD',retrievedAt:new Date().toISOString()},{headers:{'Cache-Control':'public, max-age=60, s-maxage=3600'}});
+ return Response.json({sizes:value,source:'Yahoo Finance',comparisonCurrency:'USD',retrievedAt:new Date().toISOString()},{headers:{'Cache-Control':premiumRequired()?'private, no-store':'public, max-age=60, s-maxage=3600'}});
 }
