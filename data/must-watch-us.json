@@ -490,15 +490,75 @@
     ]
   },
   "priceScan": {
-    "total": 5435,
-    "processed": 5435,
-    "eligible": 4974,
+    "total": 5434,
+    "processed": 5434,
+    "eligible": 4970,
     "excluded": 1,
-    "missing": 460,
+    "missing": 463,
     "failed": 0,
     "status": "complete"
   },
   "todayGainers": [
+    {
+      "symbol": "ABTS",
+      "name": "Abits Group Inc.",
+      "currency": "USD",
+      "price": 1.8348,
+      "previousClose": 0.09,
+      "timestamp": 1796418001000,
+      "percent": 1938.6666666666667,
+      "marketCap": 296439
+    },
+    {
+      "symbol": "VIVS",
+      "name": "VivoSim Labs, Inc.",
+      "currency": "USD",
+      "price": 4.054,
+      "previousClose": 0.2013,
+      "timestamp": 1796418000000,
+      "percent": 1913.9095876800795,
+      "marketCap": 4111056
+    },
+    {
+      "symbol": "CIGL",
+      "name": "Concorde International Group Ltd.",
+      "currency": "USD",
+      "price": 6.678,
+      "previousClose": 0.36,
+      "timestamp": 1796418001000,
+      "percent": 1755,
+      "marketCap": 109995808
+    },
+    {
+      "symbol": "LABT",
+      "name": "Lakewood-Amedex Biotherapeutics, Inc.",
+      "currency": "USD",
+      "price": 2.78075,
+      "previousClose": 0.1847,
+      "timestamp": 1796418001000,
+      "percent": 1405.549539794261,
+      "marketCap": 1422167
+    },
+    {
+      "symbol": "YMAT",
+      "name": "J-Star Holding Co., Ltd.",
+      "currency": "USD",
+      "price": 4.48,
+      "previousClose": 0.3899,
+      "timestamp": 1796418000000,
+      "percent": 1049.0125673249552,
+      "marketCap": 7745346
+    },
+    {
+      "symbol": "OPNW",
+      "name": "OpenWorld, Inc.",
+      "currency": "USD",
+      "price": 4.599,
+      "previousClose": 0.439,
+      "timestamp": 1796418000000,
+      "percent": 947.608200455581,
+      "marketCap": 71814296
+    },
     {
       "symbol": "EVRL",
       "name": "Everli Global Holdings, Inc.",
@@ -538,69 +598,69 @@
       "timestamp": 1796418001000,
       "percent": 64.95726495726497,
       "marketCap": 149793
-    },
-    {
-      "symbol": "JAGX",
-      "name": "Jaguar Health, Inc.",
-      "currency": "USD",
-      "price": 8.48,
-      "previousClose": 5.25,
-      "timestamp": 1796418001000,
-      "percent": 61.52380952380953,
-      "marketCap": 4526954
-    },
-    {
-      "symbol": "SPWR",
-      "name": "SunPower Inc.",
-      "currency": "USD",
-      "price": 3.6,
-      "previousClose": 2.32,
-      "timestamp": 1796418000000,
-      "percent": 55.17241379310347,
-      "marketCap": 33671608
-    },
-    {
-      "symbol": "GOVX",
-      "name": "GeoVax Labs, Inc.",
-      "currency": "USD",
-      "price": 8.31,
-      "previousClose": 5.41,
-      "timestamp": 1796418001000,
-      "percent": 53.60443622920519,
-      "marketCap": 4532964
-    },
-    {
-      "symbol": "DPU",
-      "name": "DB Commodity Long ETN",
-      "currency": "USD",
-      "price": 1.22,
-      "previousClose": 0.8179,
-      "timestamp": 1796418001000,
-      "percent": 49.162489301870636,
-      "marketCap": null
-    },
-    {
-      "symbol": "GSIW",
-      "name": "Garden Stage Limited",
-      "currency": "USD",
-      "price": 14.43,
-      "previousClose": 10.54,
-      "timestamp": 1796418001000,
-      "percent": 36.90702087286528,
-      "marketCap": 21102418
-    },
-    {
-      "symbol": "ELPW",
-      "name": "Elong Power Holding Limited",
-      "currency": "USD",
-      "price": 1.06,
-      "previousClose": 0.777,
-      "timestamp": 1796418001000,
-      "percent": 36.42213642213643,
-      "marketCap": 2905198
     }
   ],
   "todayCandidates": [
+    {
+      "symbol": "ABTS",
+      "name": "Abits Group Inc.",
+      "currency": "USD",
+      "price": 1.8348,
+      "previousClose": 0.09,
+      "timestamp": 1796418001000,
+      "percent": 1938.6666666666667,
+      "marketCap": 296439
+    },
+    {
+      "symbol": "VIVS",
+      "name": "VivoSim Labs, Inc.",
+      "currency": "USD",
+      "price": 4.054,
+      "previousClose": 0.2013,
+      "timestamp": 1796418000000,
+      "percent": 1913.9095876800795,
+      "marketCap": 4111056
+    },
+    {
+      "symbol": "CIGL",
+      "name": "Concorde International Group Ltd.",
+      "currency": "USD",
+      "price": 6.678,
+      "previousClose": 0.36,
+      "timestamp": 1796418001000,
+      "percent": 1755,
+      "marketCap": 109995808
+    },
+    {
+      "symbol": "LABT",
+      "name": "Lakewood-Amedex Biotherapeutics, Inc.",
+      "currency": "USD",
+      "price": 2.78075,
+      "previousClose": 0.1847,
+      "timestamp": 1796418001000,
+      "percent": 1405.549539794261,
+      "marketCap": 1422167
+    },
+    {
+      "symbol": "YMAT",
+      "name": "J-Star Holding Co., Ltd.",
+      "currency": "USD",
+      "price": 4.48,
+      "previousClose": 0.3899,
+      "timestamp": 1796418000000,
+      "percent": 1049.0125673249552,
+      "marketCap": 7745346
+    },
+    {
+      "symbol": "OPNW",
+      "name": "OpenWorld, Inc.",
+      "currency": "USD",
+      "price": 4.599,
+      "previousClose": 0.439,
+      "timestamp": 1796418000000,
+      "percent": 947.608200455581,
+      "marketCap": 71814296
+    },
     {
       "symbol": "EVRL",
       "name": "Everli Global Holdings, Inc.",
@@ -840,70 +900,70 @@
       "timestamp": 1796418001000,
       "percent": 23.863636363636353,
       "marketCap": 268285744
-    },
-    {
-      "symbol": "CIGL",
-      "name": "Concorde International Group Ltd.",
-      "currency": "USD",
-      "price": 0.4452,
-      "previousClose": 0.36,
-      "timestamp": 1796418001000,
-      "percent": 23.666666666666657,
-      "marketCap": 7333054
-    },
-    {
-      "symbol": "IZM",
-      "name": "ICZOOM Group Inc.",
-      "currency": "USD",
-      "price": 0.5706,
-      "previousClose": 0.4632,
-      "timestamp": 1796418001000,
-      "percent": 23.18652849740932,
-      "marketCap": 1371506
-    },
-    {
-      "symbol": "OPTH",
-      "name": "Optimi Health Corp.",
-      "currency": "USD",
-      "price": 2.88,
-      "previousClose": 2.34,
-      "timestamp": 1796418000000,
-      "percent": 23.076923076923084,
-      "marketCap": 16819642
-    },
-    {
-      "symbol": "CTY",
-      "name": "City Therapeutics, Inc.",
-      "currency": "USD",
-      "price": 29.91,
-      "previousClose": 24.31,
-      "timestamp": 1796418001000,
-      "percent": 23.0357877416701,
-      "marketCap": 1604212992
-    },
-    {
-      "symbol": "BYND",
-      "name": "Beyond Meat, Inc.",
-      "currency": "USD",
-      "price": 7.95,
-      "previousClose": 6.5,
-      "timestamp": 1796418001000,
-      "percent": 22.307692307692317,
-      "marketCap": 149108080
-    },
-    {
-      "symbol": "KCHVR",
-      "name": "Kochav Defense Acquisition Corp.",
-      "currency": "USD",
-      "price": 0.0609,
-      "previousClose": 0.05,
-      "timestamp": 1796418000000,
-      "percent": 21.799999999999997,
-      "marketCap": null
     }
   ],
   "todayByMarketCap": {
     "small": [
+      {
+        "symbol": "ABTS",
+        "name": "Abits Group Inc.",
+        "currency": "USD",
+        "price": 1.8348,
+        "previousClose": 0.09,
+        "timestamp": 1796418001000,
+        "percent": 1938.6666666666667,
+        "marketCap": 296439
+      },
+      {
+        "symbol": "VIVS",
+        "name": "VivoSim Labs, Inc.",
+        "currency": "USD",
+        "price": 4.054,
+        "previousClose": 0.2013,
+        "timestamp": 1796418000000,
+        "percent": 1913.9095876800795,
+        "marketCap": 4111056
+      },
+      {
+        "symbol": "CIGL",
+        "name": "Concorde International Group Ltd.",
+        "currency": "USD",
+        "price": 6.678,
+        "previousClose": 0.36,
+        "timestamp": 1796418001000,
+        "percent": 1755,
+        "marketCap": 109995808
+      },
+      {
+        "symbol": "LABT",
+        "name": "Lakewood-Amedex Biotherapeutics, Inc.",
+        "currency": "USD",
+        "price": 2.78075,
+        "previousClose": 0.1847,
+        "timestamp": 1796418001000,
+        "percent": 1405.549539794261,
+        "marketCap": 1422167
+      },
+      {
+        "symbol": "YMAT",
+        "name": "J-Star Holding Co., Ltd.",
+        "currency": "USD",
+        "price": 4.48,
+        "previousClose": 0.3899,
+        "timestamp": 1796418000000,
+        "percent": 1049.0125673249552,
+        "marketCap": 7745346
+      },
+      {
+        "symbol": "OPNW",
+        "name": "OpenWorld, Inc.",
+        "currency": "USD",
+        "price": 4.599,
+        "previousClose": 0.439,
+        "timestamp": 1796418000000,
+        "percent": 947.608200455581,
+        "marketCap": 71814296
+      },
       {
         "symbol": "EVRL",
         "name": "Everli Global Holdings, Inc.",
@@ -1115,16 +1175,6 @@
         "marketCap": 268285744
       },
       {
-        "symbol": "CIGL",
-        "name": "Concorde International Group Ltd.",
-        "currency": "USD",
-        "price": 0.4452,
-        "previousClose": 0.36,
-        "timestamp": 1796418001000,
-        "percent": 23.666666666666657,
-        "marketCap": 7333054
-      },
-      {
         "symbol": "IZM",
         "name": "ICZOOM Group Inc.",
         "currency": "USD",
@@ -1153,56 +1203,6 @@
         "timestamp": 1796418001000,
         "percent": 23.0357877416701,
         "marketCap": 1604212992
-      },
-      {
-        "symbol": "BYND",
-        "name": "Beyond Meat, Inc.",
-        "currency": "USD",
-        "price": 7.95,
-        "previousClose": 6.5,
-        "timestamp": 1796418001000,
-        "percent": 22.307692307692317,
-        "marketCap": 149108080
-      },
-      {
-        "symbol": "SWRD",
-        "name": "Stewards Inc.",
-        "currency": "USD",
-        "price": 1.47,
-        "previousClose": 1.21,
-        "timestamp": 1796418000000,
-        "percent": 21.487603305785118,
-        "marketCap": 323213792
-      },
-      {
-        "symbol": "BNAI",
-        "name": "Brand Engagement Network, Inc.",
-        "currency": "USD",
-        "price": 12.46,
-        "previousClose": 10.36,
-        "timestamp": 1796418001000,
-        "percent": 20.270270270270284,
-        "marketCap": 95379832
-      },
-      {
-        "symbol": "JDZG",
-        "name": "JIADE Limited",
-        "currency": "USD",
-        "price": 0.101,
-        "previousClose": 0.084,
-        "timestamp": 1796418001000,
-        "percent": 20.238095238095234,
-        "marketCap": 1048532
-      },
-      {
-        "symbol": "VRCA",
-        "name": "Verrica Pharmaceuticals Inc.",
-        "currency": "USD",
-        "price": 4.31,
-        "previousClose": 3.6,
-        "timestamp": 1796418000000,
-        "percent": 19.722222222222218,
-        "marketCap": 74040576
       }
     ],
     "mid": [
@@ -1736,7 +1736,7 @@
         "previousClose": 283.61,
         "timestamp": 1796418002000,
         "percent": 3.3778780720002732,
-        "marketCap": 103437434880
+        "marketCap": 104434278400
       },
       {
         "symbol": "VRSN",
@@ -1811,16 +1811,16 @@
     ]
   },
   "todayScan": {
-    "total": 5435,
-    "processed": 5435,
-    "eligible": 5434,
-    "missing": 1,
+    "total": 5434,
+    "processed": 5434,
+    "eligible": 5432,
+    "missing": 2,
     "failed": 0,
     "status": "complete",
     "source": "Yahoo Finance · full US exchange-listed universe",
-    "updatedAt": 1796528168178
+    "updatedAt": 1796615823085
   },
-  "todayGainersUpdatedAt": 1796528168178,
+  "todayGainersUpdatedAt": 1796615823085,
   "items": [
     {
       "symbol": "SNDK",
@@ -2801,20 +2801,20 @@
       }
     ]
   },
-  "checked": 5435,
-  "failed": 0,
-  "updatedAt": 1796528168185,
+  "checked": 5434,
+  "failed": 1,
+  "updatedAt": 1796615823090,
   "market": "us",
   "universe": "US exchange-listed equities from Nasdaq Trader; excludes OTC, funds, preferred shares, warrants, rights and units.",
   "scan": {
-    "total": 5435,
-    "processed": 5435,
+    "total": 5434,
+    "processed": 5434,
     "eligible": 605,
-    "excluded": 3176,
+    "excluded": 3174,
     "missing": 1654,
-    "failed": 0,
-    "startedAt": 1796527667999,
-    "directoryAt": 1796527667999,
+    "failed": 1,
+    "startedAt": 1796615259007,
+    "directoryAt": 1796615259007,
     "sources": [
       "https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt",
       "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt"
