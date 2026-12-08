@@ -132,12 +132,21 @@
   },
   "todayGainers": [
     {
+      "symbol": "EMC.BK",
+      "name": "EMC Public Company Limited",
+      "currency": "THB",
+      "price": 0.02,
+      "previousClose": 0.01,
+      "timestamp": 1796719435000,
+      "percent": 100
+    },
+    {
       "symbol": "CIG.BK",
       "name": "C.I. Group Public Company Limited",
       "currency": "THB",
       "price": 0.03,
       "previousClose": 0.02,
-      "timestamp": 1796714291000,
+      "timestamp": 1796719411000,
       "percent": 50
     },
     {
@@ -177,15 +186,6 @@
       "percent": 23.076923076923084
     },
     {
-      "symbol": "VPO.BK",
-      "name": "Vichitbhan Palmoil Public Company Limited",
-      "currency": "THB",
-      "price": 0.35,
-      "previousClose": 0.29,
-      "timestamp": 1796718886000,
-      "percent": 20.68965517241379
-    },
-    {
       "symbol": "EVER.BK",
       "name": "Everland Public Company Limited",
       "currency": "THB",
@@ -204,32 +204,41 @@
       "percent": 17.647058823529417
     },
     {
-      "symbol": "AFC.BK",
-      "name": "Asia Fiber Public Company Limited",
+      "symbol": "VPO.BK",
+      "name": "Vichitbhan Palmoil Public Company Limited",
       "currency": "THB",
-      "price": 3.88,
-      "previousClose": 3.44,
-      "timestamp": 1796713555000,
-      "percent": 12.790697674418606
+      "price": 0.34,
+      "previousClose": 0.29,
+      "timestamp": 1796719352000,
+      "percent": 17.24137931034484
     },
     {
-      "symbol": "NKI.BK",
-      "name": "The Navakij Insurance Public Company Limited",
+      "symbol": "APCS.BK",
+      "name": "Asia Precision Public Company Limited",
       "currency": "THB",
-      "price": 17.5,
-      "previousClose": 15.6,
-      "timestamp": 1796703114000,
-      "percent": 12.17948717948718
+      "price": 1.35,
+      "previousClose": 1.17,
+      "timestamp": 1796719023000,
+      "percent": 15.384615384615397
     }
   ],
   "todayCandidates": [
     {
+      "symbol": "EMC.BK",
+      "name": "EMC Public Company Limited",
+      "currency": "THB",
+      "price": 0.02,
+      "previousClose": 0.01,
+      "timestamp": 1796719435000,
+      "percent": 100
+    },
+    {
       "symbol": "CIG.BK",
       "name": "C.I. Group Public Company Limited",
       "currency": "THB",
       "price": 0.03,
       "previousClose": 0.02,
-      "timestamp": 1796714291000,
+      "timestamp": 1796719411000,
       "percent": 50
     },
     {
@@ -269,15 +278,6 @@
       "percent": 23.076923076923084
     },
     {
-      "symbol": "VPO.BK",
-      "name": "Vichitbhan Palmoil Public Company Limited",
-      "currency": "THB",
-      "price": 0.35,
-      "previousClose": 0.29,
-      "timestamp": 1796718886000,
-      "percent": 20.68965517241379
-    },
-    {
       "symbol": "EVER.BK",
       "name": "Everland Public Company Limited",
       "currency": "THB",
@@ -294,6 +294,24 @@
       "previousClose": 40.8,
       "timestamp": 1796718385000,
       "percent": 17.647058823529417
+    },
+    {
+      "symbol": "VPO.BK",
+      "name": "Vichitbhan Palmoil Public Company Limited",
+      "currency": "THB",
+      "price": 0.34,
+      "previousClose": 0.29,
+      "timestamp": 1796719352000,
+      "percent": 17.24137931034484
+    },
+    {
+      "symbol": "APCS.BK",
+      "name": "Asia Precision Public Company Limited",
+      "currency": "THB",
+      "price": 1.35,
+      "previousClose": 1.17,
+      "timestamp": 1796719023000,
+      "percent": 15.384615384615397
     },
     {
       "symbol": "AFC.BK",
@@ -319,17 +337,17 @@
       "currency": "THB",
       "price": 0.11,
       "previousClose": 0.1,
-      "timestamp": 1796717189000,
+      "timestamp": 1796719500000,
       "percent": 9.999999999999986
     },
     {
       "symbol": "AKP.BK",
       "name": "Akkhie Prakarn Public Company Limited",
       "currency": "THB",
-      "price": 0.83,
+      "price": 0.82,
       "previousClose": 0.76,
-      "timestamp": 1796718885000,
-      "percent": 9.210526315789469
+      "timestamp": 1796719357000,
+      "percent": 7.8947368421052655
     },
     {
       "symbol": "SGF.BK",
@@ -341,21 +359,21 @@
       "percent": 7.692307692307709
     },
     {
-      "symbol": "GLORY.BK",
-      "name": "Glory Forever Public Company Limited",
-      "currency": "THB",
-      "price": 0.85,
-      "previousClose": 0.79,
-      "timestamp": 1796718884000,
-      "percent": 7.594936708860756
-    },
-    {
       "symbol": "BWG.BK",
       "name": "Better World Green Public Company Limited",
       "currency": "THB",
       "price": 0.15,
       "previousClose": 0.14,
-      "timestamp": 1796717685000,
+      "timestamp": 1796719385000,
+      "percent": 7.14285714285714
+    },
+    {
+      "symbol": "DCON.BK",
+      "name": "Dcon Products Public Company Limited",
+      "currency": "THB",
+      "price": 0.15,
+      "previousClose": 0.14,
+      "timestamp": 1796719437000,
       "percent": 7.14285714285714
     },
     {
@@ -373,7 +391,7 @@
       "currency": "THB",
       "price": 1.6,
       "previousClose": 1.5,
-      "timestamp": 1796718894000,
+      "timestamp": 1796719356000,
       "percent": 6.666666666666665
     },
     {
@@ -382,8 +400,17 @@
       "currency": "THB",
       "price": 4.66,
       "previousClose": 4.38,
-      "timestamp": 1796718922000,
+      "timestamp": 1796719379000,
       "percent": 6.392694063926951
+    },
+    {
+      "symbol": "GLORY.BK",
+      "name": "Glory Forever Public Company Limited",
+      "currency": "THB",
+      "price": 0.84,
+      "previousClose": 0.79,
+      "timestamp": 1796719283000,
+      "percent": 6.329113924050622
     },
     {
       "symbol": "PPS.BK",
@@ -404,21 +431,12 @@
       "percent": 6.060606060606055
     },
     {
-      "symbol": "APCS.BK",
-      "name": "Asia Precision Public Company Limited",
-      "currency": "THB",
-      "price": 1.24,
-      "previousClose": 1.17,
-      "timestamp": 1796717841000,
-      "percent": 5.982905982905984
-    },
-    {
       "symbol": "BKGI.BK",
       "name": "Bangkok Genomics Innovation Public Company Limited",
       "currency": "THB",
       "price": 2.14,
       "previousClose": 2.02,
-      "timestamp": 1796718885000,
+      "timestamp": 1796719353000,
       "percent": 5.940594059405946
     },
     {
@@ -431,31 +449,22 @@
       "percent": 5.882352941176472
     },
     {
-      "symbol": "NRF.BK",
-      "name": "NR Instant Produce Public Company Limited",
-      "currency": "THB",
-      "price": 0.18,
-      "previousClose": 0.17,
-      "timestamp": 1796718894000,
-      "percent": 5.88235294117645
-    },
-    {
-      "symbol": "WIIK.BK",
-      "name": "WIIK Public Company Limited",
-      "currency": "THB",
-      "price": 1.12,
-      "previousClose": 1.06,
-      "timestamp": 1796718628000,
-      "percent": 5.660377358490565
-    },
-    {
       "symbol": "GABLE.BK",
       "name": "G-Able Public Company Limited",
       "currency": "THB",
-      "price": 4.8,
+      "price": 4.82,
       "previousClose": 4.56,
-      "timestamp": 1796718842000,
-      "percent": 5.263157894736836
+      "timestamp": 1796719529000,
+      "percent": 5.701754385964919
+    },
+    {
+      "symbol": "NEP.BK",
+      "name": "NEP Realty and Industry Public Company Limited",
+      "currency": "THB",
+      "price": 0.19,
+      "previousClose": 0.18,
+      "timestamp": 1796719507000,
+      "percent": 5.555555555555558
     },
     {
       "symbol": "NCH.BK",
@@ -467,30 +476,21 @@
       "percent": 5.263157894736836
     },
     {
-      "symbol": "CREDIT.BK",
-      "name": "Thai Credit Bank Public Company Limited",
-      "currency": "THB",
-      "price": 27.2,
-      "previousClose": 25.9,
-      "timestamp": 1796718761000,
-      "percent": 5.0193050193050315
-    },
-    {
       "symbol": "RBF.BK",
       "name": "R&B Food Supply Public Company Limited",
       "currency": "THB",
       "price": 4.82,
       "previousClose": 4.6,
-      "timestamp": 1796718927000,
+      "timestamp": 1796719504000,
       "percent": 4.782608695652191
     },
     {
-      "symbol": "TM.BK",
-      "name": "Techno Medical Public Company Limited",
+      "symbol": "WIIK.BK",
+      "name": "WIIK Public Company Limited",
       "currency": "THB",
       "price": 1.11,
       "previousClose": 1.06,
-      "timestamp": 1796718883000,
+      "timestamp": 1796719242000,
       "percent": 4.716981132075482
     }
   ],
@@ -504,10 +504,10 @@
     "source": "Yahoo Finance · full SET/mai universe",
     "priceBasis": "regular-session price vs previous regular-session close",
     "sessionDate": "2026-12-08",
-    "scheduledSlot": "2026-12-08T16:05[Asia/Bangkok]",
-    "updatedAt": 1796720736758
+    "scheduledSlot": "2026-12-08T16:15[Asia/Bangkok]",
+    "updatedAt": 1796721348614
   },
-  "todayGainersUpdatedAt": 1796720736758,
+  "todayGainersUpdatedAt": 1796721348614,
   "items": [
     {
       "symbol": "INSET.BK",
