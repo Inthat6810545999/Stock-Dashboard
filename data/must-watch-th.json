@@ -132,15 +132,6 @@
   },
   "todayGainers": [
     {
-      "symbol": "EMC.BK",
-      "name": "EMC Public Company Limited",
-      "currency": "THB",
-      "price": 0.02,
-      "previousClose": 0.01,
-      "timestamp": 1796714282000,
-      "percent": 100
-    },
-    {
       "symbol": "CIG.BK",
       "name": "C.I. Group Public Company Limited",
       "currency": "THB",
@@ -220,18 +211,18 @@
       "previousClose": 0.05,
       "timestamp": 1796715116000,
       "percent": 19.999999999999996
+    },
+    {
+      "symbol": "GLORY.BK",
+      "name": "Glory Forever Public Company Limited",
+      "currency": "THB",
+      "price": 0.93,
+      "previousClose": 0.79,
+      "timestamp": 1796715074000,
+      "percent": 17.721518987341778
     }
   ],
   "todayCandidates": [
-    {
-      "symbol": "EMC.BK",
-      "name": "EMC Public Company Limited",
-      "currency": "THB",
-      "price": 0.02,
-      "previousClose": 0.01,
-      "timestamp": 1796714282000,
-      "percent": 100
-    },
     {
       "symbol": "CIG.BK",
       "name": "C.I. Group Public Company Limited",
@@ -373,7 +364,7 @@
       "currency": "THB",
       "price": 0.82,
       "previousClose": 0.76,
-      "timestamp": 1796715130000,
+      "timestamp": 1796715260000,
       "percent": 7.8947368421052655
     },
     {
@@ -440,15 +431,6 @@
       "percent": 5.263157894736836
     },
     {
-      "symbol": "CREDIT.BK",
-      "name": "Thai Credit Bank Public Company Limited",
-      "currency": "THB",
-      "price": 27.2,
-      "previousClose": 25.9,
-      "timestamp": 1796715244000,
-      "percent": 5.0193050193050315
-    },
-    {
       "symbol": "BKGI.BK",
       "name": "Bangkok Genomics Innovation Public Company Limited",
       "currency": "THB",
@@ -456,15 +438,6 @@
       "previousClose": 2.02,
       "timestamp": 1796715126000,
       "percent": 4.950495049504955
-    },
-    {
-      "symbol": "RJH.BK",
-      "name": "Rajthanee Hospital Public Company Limited",
-      "currency": "THB",
-      "price": 19.25,
-      "previousClose": 18.35,
-      "timestamp": 1796715236000,
-      "percent": 4.9046321525885395
     },
     {
       "symbol": "GABLE.BK",
@@ -481,17 +454,44 @@
       "currency": "THB",
       "price": 1.11,
       "previousClose": 1.06,
-      "timestamp": 1796714781000,
+      "timestamp": 1796715291000,
       "percent": 4.716981132075482
     },
     {
-      "symbol": "PTC.BK",
-      "name": "Premier Tank Corporation Public Company Limited",
+      "symbol": "CREDIT.BK",
+      "name": "Thai Credit Bank Public Company Limited",
       "currency": "THB",
-      "price": 0.45,
-      "previousClose": 0.43,
-      "timestamp": 1796715187000,
-      "percent": 4.651162790697683
+      "price": 27.1,
+      "previousClose": 25.9,
+      "timestamp": 1796715322000,
+      "percent": 4.633204633204646
+    },
+    {
+      "symbol": "CHG.BK",
+      "name": "Chularat Hospital Public Company Limited",
+      "currency": "THB",
+      "price": 1.82,
+      "previousClose": 1.74,
+      "timestamp": 1796715297000,
+      "percent": 4.597701149425282
+    },
+    {
+      "symbol": "ESTAR.BK",
+      "name": "Eastern Star Real Estate Public Company Limited",
+      "currency": "THB",
+      "price": 0.23,
+      "previousClose": 0.22,
+      "timestamp": 1796713488000,
+      "percent": 4.545454545454541
+    },
+    {
+      "symbol": "AWC.BK",
+      "name": "Asset World Corp Public Company Limited",
+      "currency": "THB",
+      "price": 3.3,
+      "previousClose": 3.16,
+      "timestamp": 1796715317000,
+      "percent": 4.430379746835422
     }
   ],
   "todayScan": {
@@ -504,10 +504,10 @@
     "source": "Yahoo Finance · full SET/mai universe",
     "priceBasis": "regular-session price vs previous regular-session close",
     "sessionDate": "2026-12-08",
-    "scheduledSlot": "2026-12-08T15:00[Asia/Bangkok]",
-    "updatedAt": 1796717054061
+    "scheduledSlot": "2026-12-08T15:05[Asia/Bangkok]",
+    "updatedAt": 1796717139167
   },
-  "todayGainersUpdatedAt": 1796717054061,
+  "todayGainersUpdatedAt": 1796717139167,
   "items": [
     {
       "symbol": "INSET.BK",
