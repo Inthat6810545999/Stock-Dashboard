@@ -501,13 +501,14 @@
     "missing": 56,
     "failed": 0,
     "status": "complete",
-    "source": "Yahoo Finance · full SET/mai universe",
+    "source": "Yahoo Finance · full SET/mai universe · regular-session close rechecked after market close",
     "priceBasis": "regular-session price vs previous regular-session close",
+    "closingConfirmation": true,
     "sessionDate": "2026-12-09",
-    "scheduledSlot": "2026-12-09T17:05[Asia/Bangkok]",
-    "updatedAt": 1796810754563
+    "scheduledSlot": "2026-12-09T17:15[Asia/Bangkok]",
+    "updatedAt": 1796811340873
   },
-  "todayGainersUpdatedAt": 1796810754563,
+  "todayGainersUpdatedAt": 1796811340873,
   "items": [
     {
       "symbol": "INSET.BK",
@@ -771,5 +772,5 @@
     ],
     "status": "complete"
   },
-  "todayGainersSource": "Yahoo Finance · full SET/mai universe"
+  "todayGainersSource": "Yahoo Finance · full SET/mai universe · regular-session close rechecked after market close"
 }
