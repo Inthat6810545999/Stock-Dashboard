@@ -319,7 +319,7 @@
       "currency": "THB",
       "price": 0.05,
       "previousClose": 0.04,
-      "timestamp": 1796800175000,
+      "timestamp": 1796801225000,
       "percent": 25
     },
     {
@@ -341,15 +341,6 @@
       "percent": 19.23076923076923
     },
     {
-      "symbol": "RS.BK",
-      "name": "RS Public Company Limited",
-      "currency": "THB",
-      "price": 0.13,
-      "previousClose": 0.11,
-      "timestamp": 1796801080000,
-      "percent": 18.181818181818187
-    },
-    {
       "symbol": "SCM.BK",
       "name": "Successmore Being Public Company Limited",
       "currency": "THB",
@@ -362,19 +353,10 @@
       "symbol": "GLORY.BK",
       "name": "Glory Forever Public Company Limited",
       "currency": "THB",
-      "price": 0.9,
+      "price": 0.89,
       "previousClose": 0.78,
-      "timestamp": 1796801023000,
-      "percent": 15.384615384615374
-    },
-    {
-      "symbol": "BWG.BK",
-      "name": "Better World Green Public Company Limited",
-      "currency": "THB",
-      "price": 0.17,
-      "previousClose": 0.15,
-      "timestamp": 1796801042000,
-      "percent": 13.333333333333353
+      "timestamp": 1796801535000,
+      "percent": 14.102564102564097
     },
     {
       "symbol": "RP.BK",
@@ -382,7 +364,7 @@
       "currency": "THB",
       "price": 0.56,
       "previousClose": 0.5,
-      "timestamp": 1796801140000,
+      "timestamp": 1796801596000,
       "percent": 12.00000000000001
     },
     {
@@ -395,12 +377,12 @@
       "percent": 9.090909090909083
     },
     {
-      "symbol": "XYZ.BK",
-      "name": "RSXYZ Public Company Limited",
+      "symbol": "RS.BK",
+      "name": "RS Public Company Limited",
       "currency": "THB",
-      "price": 0.24,
-      "previousClose": 0.22,
-      "timestamp": 1796801086000,
+      "price": 0.12,
+      "previousClose": 0.11,
+      "timestamp": 1796801737000,
       "percent": 9.090909090909083
     },
     {
@@ -409,7 +391,7 @@
       "currency": "THB",
       "price": 5.2,
       "previousClose": 4.8,
-      "timestamp": 1796801112000,
+      "timestamp": 1796801725000,
       "percent": 8.333333333333348
     },
     {
@@ -418,8 +400,17 @@
       "currency": "THB",
       "price": 1,
       "previousClose": 0.93,
-      "timestamp": 1796800802000,
+      "timestamp": 1796801313000,
       "percent": 7.526881720430101
+    },
+    {
+      "symbol": "BBIK.BK",
+      "name": "Bluebik Group Public Company Limited",
+      "currency": "THB",
+      "price": 19.9,
+      "previousClose": 18.6,
+      "timestamp": 1796801735000,
+      "percent": 6.989247311827951
     },
     {
       "symbol": "MPJ.BK",
@@ -436,7 +427,25 @@
       "currency": "THB",
       "price": 0.16,
       "previousClose": 0.15,
-      "timestamp": 1796800838000,
+      "timestamp": 1796801400000,
+      "percent": 6.666666666666665
+    },
+    {
+      "symbol": "ANAN.BK",
+      "name": "Ananda Development Public Company Limited",
+      "currency": "THB",
+      "price": 0.32,
+      "previousClose": 0.3,
+      "timestamp": 1796801380000,
+      "percent": 6.666666666666665
+    },
+    {
+      "symbol": "BWG.BK",
+      "name": "Better World Green Public Company Limited",
+      "currency": "THB",
+      "price": 0.16,
+      "previousClose": 0.15,
+      "timestamp": 1796801711000,
       "percent": 6.666666666666665
     },
     {
@@ -449,13 +458,13 @@
       "percent": 6.666666666666665
     },
     {
-      "symbol": "BBIK.BK",
-      "name": "Bluebik Group Public Company Limited",
+      "symbol": "BE8.BK",
+      "name": "Beryl 8 Plus Public Company Limited",
       "currency": "THB",
-      "price": 19.7,
-      "previousClose": 18.6,
-      "timestamp": 1796801126000,
-      "percent": 5.913978494623651
+      "price": 3.9,
+      "previousClose": 3.66,
+      "timestamp": 1796801735000,
+      "percent": 6.557377049180313
     },
     {
       "symbol": "AMR.BK",
@@ -481,33 +490,24 @@
       "currency": "THB",
       "price": 0.18,
       "previousClose": 0.17,
-      "timestamp": 1796800856000,
+      "timestamp": 1796801679000,
       "percent": 5.88235294117645
-    },
-    {
-      "symbol": "TVT.BK",
-      "name": "TV Thunder Public Company Limited",
-      "currency": "THB",
-      "price": 0.2,
-      "previousClose": 0.19,
-      "timestamp": 1796799595000,
-      "percent": 5.263157894736836
     }
   ],
   "todayScan": {
     "total": 862,
     "processed": 862,
-    "eligible": 783,
-    "missing": 79,
+    "eligible": 787,
+    "missing": 75,
     "failed": 0,
     "status": "complete",
     "source": "Yahoo Finance · full SET/mai universe",
     "priceBasis": "regular-session price vs previous regular-session close",
     "sessionDate": "2026-12-09",
-    "scheduledSlot": "2026-12-09T14:55[Asia/Bangkok]",
-    "updatedAt": 1796802944716
+    "scheduledSlot": "2026-12-09T15:05[Asia/Bangkok]",
+    "updatedAt": 1796803541492
   },
-  "todayGainersUpdatedAt": 1796802944716,
+  "todayGainersUpdatedAt": 1796803541492,
   "items": [
     {
       "symbol": "INSET.BK",
