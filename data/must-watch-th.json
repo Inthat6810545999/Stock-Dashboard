@@ -150,6 +150,15 @@
       "percent": 100
     },
     {
+      "symbol": "CIG.BK",
+      "name": "C.I. Group Public Company Limited",
+      "currency": "THB",
+      "price": 0.03,
+      "previousClose": 0.02,
+      "timestamp": 1796802465000,
+      "percent": 50
+    },
+    {
       "symbol": "GTV.BK",
       "name": "Green Tech Ventures Public Company Limited",
       "currency": "THB",
@@ -211,15 +220,6 @@
       "previousClose": 0.03,
       "timestamp": 1796791694000,
       "percent": 33.33333333333335
-    },
-    {
-      "symbol": "A.BK",
-      "name": "Areeya Property Public Company Limited",
-      "currency": "THB",
-      "price": 2.12,
-      "previousClose": 1.64,
-      "timestamp": 1796792534000,
-      "percent": 29.268292682926834
     }
   ],
   "todayCandidates": [
@@ -240,6 +240,15 @@
       "previousClose": 0.01,
       "timestamp": 1796788453000,
       "percent": 100
+    },
+    {
+      "symbol": "CIG.BK",
+      "name": "C.I. Group Public Company Limited",
+      "currency": "THB",
+      "price": 0.03,
+      "previousClose": 0.02,
+      "timestamp": 1796802465000,
+      "percent": 50
     },
     {
       "symbol": "GTV.BK",
@@ -346,7 +355,7 @@
       "currency": "THB",
       "price": 0.13,
       "previousClose": 0.11,
-      "timestamp": 1796801908000,
+      "timestamp": 1796802870000,
       "percent": 18.181818181818187
     },
     {
@@ -364,7 +373,7 @@
       "currency": "THB",
       "price": 0.9,
       "previousClose": 0.78,
-      "timestamp": 1796802120000,
+      "timestamp": 1796802842000,
       "percent": 15.384615384615374
     },
     {
@@ -373,35 +382,26 @@
       "currency": "THB",
       "price": 0.56,
       "previousClose": 0.5,
-      "timestamp": 1796801861000,
+      "timestamp": 1796802887000,
       "percent": 12.00000000000001
-    },
-    {
-      "symbol": "CHEWA.BK",
-      "name": "Chewathai Public Company Limited",
-      "currency": "THB",
-      "price": 0.12,
-      "previousClose": 0.11,
-      "timestamp": 1796790946000,
-      "percent": 9.090909090909083
-    },
-    {
-      "symbol": "RBF.BK",
-      "name": "R&B Food Supply Public Company Limited",
-      "currency": "THB",
-      "price": 5.2,
-      "previousClose": 4.8,
-      "timestamp": 1796802322000,
-      "percent": 8.333333333333348
     },
     {
       "symbol": "BE8.BK",
       "name": "Beryl 8 Plus Public Company Limited",
       "currency": "THB",
-      "price": 3.94,
+      "price": 3.96,
       "previousClose": 3.66,
-      "timestamp": 1796802334000,
-      "percent": 7.650273224043702
+      "timestamp": 1796802877000,
+      "percent": 8.196721311475397
+    },
+    {
+      "symbol": "RBF.BK",
+      "name": "R&B Food Supply Public Company Limited",
+      "currency": "THB",
+      "price": 5.18,
+      "previousClose": 4.8,
+      "timestamp": 1796802918000,
+      "percent": 7.916666666666661
     },
     {
       "symbol": "ABM.BK",
@@ -409,7 +409,7 @@
       "currency": "THB",
       "price": 1,
       "previousClose": 0.93,
-      "timestamp": 1796802319000,
+      "timestamp": 1796802914000,
       "percent": 7.526881720430101
     },
     {
@@ -418,7 +418,7 @@
       "currency": "THB",
       "price": 19.9,
       "previousClose": 18.6,
-      "timestamp": 1796802331000,
+      "timestamp": 1796802943000,
       "percent": 6.989247311827951
     },
     {
@@ -436,7 +436,7 @@
       "currency": "THB",
       "price": 0.16,
       "previousClose": 0.15,
-      "timestamp": 1796802203000,
+      "timestamp": 1796802893000,
       "percent": 6.666666666666665
     },
     {
@@ -467,6 +467,15 @@
       "percent": 6.666666666666665
     },
     {
+      "symbol": "BLESS.BK",
+      "name": "Bless Asset Group Public Company Limited",
+      "currency": "THB",
+      "price": 0.17,
+      "previousClose": 0.16,
+      "timestamp": 1796802641000,
+      "percent": 6.25
+    },
+    {
       "symbol": "KIAT.BK",
       "name": "Kiattana Transport Public Company Limited",
       "currency": "THB",
@@ -483,31 +492,22 @@
       "previousClose": 0.34,
       "timestamp": 1796800587000,
       "percent": 5.88235294117645
-    },
-    {
-      "symbol": "BTC.BK",
-      "name": "The Brooker Group Public Company Limited",
-      "currency": "THB",
-      "price": 0.18,
-      "previousClose": 0.17,
-      "timestamp": 1796802167000,
-      "percent": 5.88235294117645
     }
   ],
   "todayScan": {
     "total": 862,
     "processed": 862,
-    "eligible": 789,
-    "missing": 73,
+    "eligible": 790,
+    "missing": 72,
     "failed": 0,
     "status": "complete",
     "source": "Yahoo Finance · full SET/mai universe",
     "priceBasis": "regular-session price vs previous regular-session close",
     "sessionDate": "2026-12-09",
-    "scheduledSlot": "2026-12-09T15:15[Asia/Bangkok]",
-    "updatedAt": 1796804147466
+    "scheduledSlot": "2026-12-09T15:25[Asia/Bangkok]",
+    "updatedAt": 1796804750866
   },
-  "todayGainersUpdatedAt": 1796804147466,
+  "todayGainersUpdatedAt": 1796804750866,
   "items": [
     {
       "symbol": "INSET.BK",
