@@ -132,15 +132,6 @@
   },
   "todayGainers": [
     {
-      "symbol": "GRAND.BK",
-      "name": "Grande Asset Hotels and Property Public Company Limited",
-      "currency": "THB",
-      "price": 0.02,
-      "previousClose": 0.01,
-      "timestamp": 1796799933000,
-      "percent": 100
-    },
-    {
       "symbol": "KC.BK",
       "name": "K.C. Property Public Company Limited",
       "currency": "THB",
@@ -182,99 +173,7 @@
       "currency": "THB",
       "price": 0.03,
       "previousClose": 0.02,
-      "timestamp": 1796799595000,
-      "percent": 50
-    },
-    {
-      "symbol": "TRITN.BK",
-      "name": "Triton Holding Public Company Limited",
-      "currency": "THB",
-      "price": 0.03,
-      "previousClose": 0.02,
-      "timestamp": 1796800985000,
-      "percent": 50
-    },
-    {
-      "symbol": "TSI.BK",
-      "name": "The Thai Setakij Insurance Public Company Limited",
-      "currency": "THB",
-      "price": 0.04,
-      "previousClose": 0.03,
-      "timestamp": 1796793600000,
-      "percent": 33.33333333333335
-    },
-    {
-      "symbol": "TVDH.BK",
-      "name": "TVD Holdings Public Company Limited",
-      "currency": "THB",
-      "price": 0.04,
-      "previousClose": 0.03,
-      "timestamp": 1796791694000,
-      "percent": 33.33333333333335
-    },
-    {
-      "symbol": "A.BK",
-      "name": "Areeya Property Public Company Limited",
-      "currency": "THB",
-      "price": 2.12,
-      "previousClose": 1.64,
-      "timestamp": 1796792534000,
-      "percent": 29.268292682926834
-    }
-  ],
-  "todayCandidates": [
-    {
-      "symbol": "GRAND.BK",
-      "name": "Grande Asset Hotels and Property Public Company Limited",
-      "currency": "THB",
-      "price": 0.02,
-      "previousClose": 0.01,
-      "timestamp": 1796799933000,
-      "percent": 100
-    },
-    {
-      "symbol": "KC.BK",
-      "name": "K.C. Property Public Company Limited",
-      "currency": "THB",
-      "price": 0.02,
-      "previousClose": 0.01,
-      "timestamp": 1796788453000,
-      "percent": 100
-    },
-    {
-      "symbol": "CIG.BK",
-      "name": "C.I. Group Public Company Limited",
-      "currency": "THB",
-      "price": 0.03,
-      "previousClose": 0.02,
-      "timestamp": 1796802465000,
-      "percent": 50
-    },
-    {
-      "symbol": "GTV.BK",
-      "name": "Green Tech Ventures Public Company Limited",
-      "currency": "THB",
-      "price": 0.03,
-      "previousClose": 0.02,
-      "timestamp": 1796800193000,
-      "percent": 50
-    },
-    {
-      "symbol": "NATION.BK",
-      "name": "Nation Group (Thailand) Public Company Limited",
-      "currency": "THB",
-      "price": 0.03,
-      "previousClose": 0.02,
-      "timestamp": 1796793605000,
-      "percent": 50
-    },
-    {
-      "symbol": "SDC.BK",
-      "name": "Samart Digital Public Company Limited",
-      "currency": "THB",
-      "price": 0.03,
-      "previousClose": 0.02,
-      "timestamp": 1796799595000,
+      "timestamp": 1796804718000,
       "percent": 50
     },
     {
@@ -319,7 +218,99 @@
       "currency": "THB",
       "price": 0.19,
       "previousClose": 0.15,
-      "timestamp": 1796803649000,
+      "timestamp": 1796804521000,
+      "percent": 26.666666666666682
+    }
+  ],
+  "todayCandidates": [
+    {
+      "symbol": "KC.BK",
+      "name": "K.C. Property Public Company Limited",
+      "currency": "THB",
+      "price": 0.02,
+      "previousClose": 0.01,
+      "timestamp": 1796788453000,
+      "percent": 100
+    },
+    {
+      "symbol": "CIG.BK",
+      "name": "C.I. Group Public Company Limited",
+      "currency": "THB",
+      "price": 0.03,
+      "previousClose": 0.02,
+      "timestamp": 1796802465000,
+      "percent": 50
+    },
+    {
+      "symbol": "GTV.BK",
+      "name": "Green Tech Ventures Public Company Limited",
+      "currency": "THB",
+      "price": 0.03,
+      "previousClose": 0.02,
+      "timestamp": 1796800193000,
+      "percent": 50
+    },
+    {
+      "symbol": "NATION.BK",
+      "name": "Nation Group (Thailand) Public Company Limited",
+      "currency": "THB",
+      "price": 0.03,
+      "previousClose": 0.02,
+      "timestamp": 1796793605000,
+      "percent": 50
+    },
+    {
+      "symbol": "SDC.BK",
+      "name": "Samart Digital Public Company Limited",
+      "currency": "THB",
+      "price": 0.03,
+      "previousClose": 0.02,
+      "timestamp": 1796804718000,
+      "percent": 50
+    },
+    {
+      "symbol": "TRITN.BK",
+      "name": "Triton Holding Public Company Limited",
+      "currency": "THB",
+      "price": 0.03,
+      "previousClose": 0.02,
+      "timestamp": 1796800985000,
+      "percent": 50
+    },
+    {
+      "symbol": "TSI.BK",
+      "name": "The Thai Setakij Insurance Public Company Limited",
+      "currency": "THB",
+      "price": 0.04,
+      "previousClose": 0.03,
+      "timestamp": 1796793600000,
+      "percent": 33.33333333333335
+    },
+    {
+      "symbol": "TVDH.BK",
+      "name": "TVD Holdings Public Company Limited",
+      "currency": "THB",
+      "price": 0.04,
+      "previousClose": 0.03,
+      "timestamp": 1796791694000,
+      "percent": 33.33333333333335
+    },
+    {
+      "symbol": "A.BK",
+      "name": "Areeya Property Public Company Limited",
+      "currency": "THB",
+      "price": 2.12,
+      "previousClose": 1.64,
+      "timestamp": 1796792534000,
+      "percent": 29.268292682926834
+    },
+    {
+      "symbol": "TCMC.BK",
+      "name": "TCM Corporation Public Company Limited",
+      "currency": "THB",
+      "price": 0.19,
+      "previousClose": 0.15,
+      "timestamp": 1796804521000,
       "percent": 26.666666666666682
     },
     {
@@ -364,35 +355,26 @@
       "currency": "THB",
       "price": 0.13,
       "previousClose": 0.11,
-      "timestamp": 1796803822000,
-      "percent": 18.181818181818187
-    },
-    {
-      "symbol": "SCM.BK",
-      "name": "Successmore Being Public Company Limited",
-      "currency": "THB",
-      "price": 0.13,
-      "previousClose": 0.11,
-      "timestamp": 1796804049000,
+      "timestamp": 1796804437000,
       "percent": 18.181818181818187
     },
     {
       "symbol": "GLORY.BK",
       "name": "Glory Forever Public Company Limited",
       "currency": "THB",
-      "price": 0.9,
+      "price": 0.89,
       "previousClose": 0.78,
-      "timestamp": 1796804123000,
-      "percent": 15.384615384615374
+      "timestamp": 1796804663000,
+      "percent": 14.102564102564097
     },
     {
       "symbol": "RP.BK",
       "name": "Raja Ferry Port Public Company Limited",
       "currency": "THB",
-      "price": 0.55,
+      "price": 0.57,
       "previousClose": 0.5,
-      "timestamp": 1796804069000,
-      "percent": 10.000000000000009
+      "timestamp": 1796804544000,
+      "percent": 13.99999999999999
     },
     {
       "symbol": "AJA.BK",
@@ -404,12 +386,30 @@
       "percent": 9.999999999999986
     },
     {
+      "symbol": "SCM.BK",
+      "name": "Successmore Being Public Company Limited",
+      "currency": "THB",
+      "price": 0.12,
+      "previousClose": 0.11,
+      "timestamp": 1796804202000,
+      "percent": 9.090909090909083
+    },
+    {
+      "symbol": "BE8.BK",
+      "name": "Beryl 8 Plus Public Company Limited",
+      "currency": "THB",
+      "price": 3.98,
+      "previousClose": 3.66,
+      "timestamp": 1796804722000,
+      "percent": 8.743169398907092
+    },
+    {
       "symbol": "RBF.BK",
       "name": "R&B Food Supply Public Company Limited",
       "currency": "THB",
       "price": 5.18,
       "previousClose": 4.8,
-      "timestamp": 1796804109000,
+      "timestamp": 1796804725000,
       "percent": 7.916666666666661
     },
     {
@@ -420,15 +420,6 @@
       "previousClose": 0.93,
       "timestamp": 1796803135000,
       "percent": 7.526881720430101
-    },
-    {
-      "symbol": "BE8.BK",
-      "name": "Beryl 8 Plus Public Company Limited",
-      "currency": "THB",
-      "price": 3.92,
-      "previousClose": 3.66,
-      "timestamp": 1796804112000,
-      "percent": 7.1038251366120075
     },
     {
       "symbol": "ALPHAX.BK",
@@ -445,7 +436,7 @@
       "currency": "THB",
       "price": 0.32,
       "previousClose": 0.3,
-      "timestamp": 1796803555000,
+      "timestamp": 1796804302000,
       "percent": 6.666666666666665
     },
     {
@@ -463,7 +454,7 @@
       "currency": "THB",
       "price": 0.16,
       "previousClose": 0.15,
-      "timestamp": 1796803550000,
+      "timestamp": 1796804420000,
       "percent": 6.666666666666665
     },
     {
@@ -476,6 +467,15 @@
       "percent": 6.25
     },
     {
+      "symbol": "BBIK.BK",
+      "name": "Bluebik Group Public Company Limited",
+      "currency": "THB",
+      "price": 19.75,
+      "previousClose": 18.6,
+      "timestamp": 1796804736000,
+      "percent": 6.182795698924726
+    },
+    {
       "symbol": "AMR.BK",
       "name": "AMR Asia Public Company Limited",
       "currency": "THB",
@@ -485,29 +485,29 @@
       "percent": 5.88235294117645
     },
     {
-      "symbol": "BTC.BK",
-      "name": "The Brooker Group Public Company Limited",
+      "symbol": "NRF.BK",
+      "name": "NR Instant Produce Public Company Limited",
       "currency": "THB",
       "price": 0.18,
       "previousClose": 0.17,
-      "timestamp": 1796802956000,
+      "timestamp": 1796802898000,
       "percent": 5.88235294117645
     }
   ],
   "todayScan": {
     "total": 862,
     "processed": 862,
-    "eligible": 790,
-    "missing": 72,
+    "eligible": 792,
+    "missing": 70,
     "failed": 0,
     "status": "complete",
     "source": "Yahoo Finance · full SET/mai universe",
     "priceBasis": "regular-session price vs previous regular-session close",
     "sessionDate": "2026-12-09",
-    "scheduledSlot": "2026-12-09T15:45[Asia/Bangkok]",
-    "updatedAt": 1796805938690
+    "scheduledSlot": "2026-12-09T15:55[Asia/Bangkok]",
+    "updatedAt": 1796806542851
   },
-  "todayGainersUpdatedAt": 1796805938690,
+  "todayGainersUpdatedAt": 1796806542851,
   "items": [
     {
       "symbol": "INSET.BK",
