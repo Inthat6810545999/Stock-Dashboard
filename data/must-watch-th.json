@@ -191,7 +191,7 @@
       "currency": "THB",
       "price": 0.03,
       "previousClose": 0.02,
-      "timestamp": 1796788194000,
+      "timestamp": 1796790056000,
       "percent": 50
     },
     {
@@ -283,7 +283,7 @@
       "currency": "THB",
       "price": 0.03,
       "previousClose": 0.02,
-      "timestamp": 1796788194000,
+      "timestamp": 1796790056000,
       "percent": 50
     },
     {
@@ -328,17 +328,17 @@
       "currency": "THB",
       "price": 0.05,
       "previousClose": 0.04,
-      "timestamp": 1796789730000,
+      "timestamp": 1796789998000,
       "percent": 25
     },
     {
-      "symbol": "ALPHAX.BK",
-      "name": "Alpha Divisions Public Company Limited",
+      "symbol": "GLORY.BK",
+      "name": "Glory Forever Public Company Limited",
       "currency": "THB",
-      "price": 0.17,
-      "previousClose": 0.15,
-      "timestamp": 1796789707000,
-      "percent": 13.333333333333353
+      "price": 0.89,
+      "previousClose": 0.78,
+      "timestamp": 1796790329000,
+      "percent": 14.102564102564097
     },
     {
       "symbol": "ANAN.BK",
@@ -346,26 +346,8 @@
       "currency": "THB",
       "price": 0.34,
       "previousClose": 0.3,
-      "timestamp": 1796789641000,
+      "timestamp": 1796790286000,
       "percent": 13.333333333333353
-    },
-    {
-      "symbol": "GLORY.BK",
-      "name": "Glory Forever Public Company Limited",
-      "currency": "THB",
-      "price": 0.88,
-      "previousClose": 0.78,
-      "timestamp": 1796789710000,
-      "percent": 12.82051282051282
-    },
-    {
-      "symbol": "MATCH.BK",
-      "name": "Matching Maximize Solution Public Company Limited",
-      "currency": "THB",
-      "price": 0.57,
-      "previousClose": 0.52,
-      "timestamp": 1796788683000,
-      "percent": 9.615384615384603
     },
     {
       "symbol": "DPAINT.BK",
@@ -395,6 +377,15 @@
       "percent": 9.090909090909083
     },
     {
+      "symbol": "MATCH.BK",
+      "name": "Matching Maximize Solution Public Company Limited",
+      "currency": "THB",
+      "price": 0.56,
+      "previousClose": 0.52,
+      "timestamp": 1796790296000,
+      "percent": 7.692307692307709
+    },
+    {
       "symbol": "ABM.BK",
       "name": "Asia Biomass Public Company Limited",
       "currency": "THB",
@@ -409,7 +400,7 @@
       "currency": "THB",
       "price": 0.16,
       "previousClose": 0.15,
-      "timestamp": 1796789618000,
+      "timestamp": 1796790296000,
       "percent": 6.666666666666665
     },
     {
@@ -431,12 +422,39 @@
       "percent": 6.25
     },
     {
+      "symbol": "PPS.BK",
+      "name": "Project Planning Service Public Company Limited",
+      "currency": "THB",
+      "price": 0.17,
+      "previousClose": 0.16,
+      "timestamp": 1796790223000,
+      "percent": 6.25
+    },
+    {
+      "symbol": "LTS.BK",
+      "name": "Light Up Total Solution Public Company Limited",
+      "currency": "THB",
+      "price": 2.06,
+      "previousClose": 1.94,
+      "timestamp": 1796790277000,
+      "percent": 6.185567010309279
+    },
+    {
+      "symbol": "PLANET.BK",
+      "name": "Planet Communications Asia Public Company Limited",
+      "currency": "THB",
+      "price": 0.35,
+      "previousClose": 0.33,
+      "timestamp": 1796789793000,
+      "percent": 6.060606060606055
+    },
+    {
       "symbol": "BTC.BK",
       "name": "The Brooker Group Public Company Limited",
       "currency": "THB",
       "price": 0.18,
       "previousClose": 0.17,
-      "timestamp": 1796789649000,
+      "timestamp": 1796790032000,
       "percent": 5.88235294117645
     },
     {
@@ -445,7 +463,7 @@
       "currency": "THB",
       "price": 0.18,
       "previousClose": 0.17,
-      "timestamp": 1796789575000,
+      "timestamp": 1796790242000,
       "percent": 5.88235294117645
     },
     {
@@ -463,51 +481,33 @@
       "currency": "THB",
       "price": 5.08,
       "previousClose": 4.8,
-      "timestamp": 1796789725000,
+      "timestamp": 1796790322000,
       "percent": 5.833333333333335
-    },
-    {
-      "symbol": "VIBE.BK",
-      "name": "Vibe Synergy Group Public Company Limited",
-      "currency": "THB",
-      "price": 0.4,
-      "previousClose": 0.38,
-      "timestamp": 1796786562000,
-      "percent": 5.263157894736836
-    },
-    {
-      "symbol": "LDC.BK",
-      "name": "LDC Dental Public Company Limited",
-      "currency": "THB",
-      "price": 0.23,
-      "previousClose": 0.22,
-      "timestamp": 1796789367000,
-      "percent": 4.545454545454541
     },
     {
       "symbol": "PROEN.BK",
       "name": "PROEN Corp Public Company Limited",
       "currency": "THB",
-      "price": 0.72,
+      "price": 0.73,
       "previousClose": 0.69,
-      "timestamp": 1796789428000,
-      "percent": 4.347826086956519
+      "timestamp": 1796790300000,
+      "percent": 5.797101449275366
     }
   ],
   "todayScan": {
     "total": 862,
     "processed": 862,
-    "eligible": 735,
-    "missing": 127,
+    "eligible": 739,
+    "missing": 123,
     "failed": 0,
     "status": "complete",
     "source": "Yahoo Finance · full SET/mai universe",
     "priceBasis": "regular-session price vs previous regular-session close",
     "sessionDate": "2026-12-09",
-    "scheduledSlot": "2026-12-09T11:45[Asia/Bangkok]",
-    "updatedAt": 1796791535062
+    "scheduledSlot": "2026-12-09T11:55[Asia/Bangkok]",
+    "updatedAt": 1796792137849
   },
-  "todayGainersUpdatedAt": 1796791535062,
+  "todayGainersUpdatedAt": 1796792137849,
   "items": [
     {
       "symbol": "INSET.BK",
