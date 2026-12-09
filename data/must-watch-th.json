@@ -195,15 +195,6 @@
       "percent": 50
     },
     {
-      "symbol": "TCMC.BK",
-      "name": "TCM Corporation Public Company Limited",
-      "currency": "THB",
-      "price": 0.2,
-      "previousClose": 0.15,
-      "timestamp": 1796799595000,
-      "percent": 33.33333333333335
-    },
-    {
       "symbol": "TSI.BK",
       "name": "The Thai Setakij Insurance Public Company Limited",
       "currency": "THB",
@@ -220,6 +211,15 @@
       "previousClose": 0.03,
       "timestamp": 1796791694000,
       "percent": 33.33333333333335
+    },
+    {
+      "symbol": "A.BK",
+      "name": "Areeya Property Public Company Limited",
+      "currency": "THB",
+      "price": 2.12,
+      "previousClose": 1.64,
+      "timestamp": 1796792534000,
+      "percent": 29.268292682926834
     }
   ],
   "todayCandidates": [
@@ -287,15 +287,6 @@
       "percent": 50
     },
     {
-      "symbol": "TCMC.BK",
-      "name": "TCM Corporation Public Company Limited",
-      "currency": "THB",
-      "price": 0.2,
-      "previousClose": 0.15,
-      "timestamp": 1796799595000,
-      "percent": 33.33333333333335
-    },
-    {
       "symbol": "TSI.BK",
       "name": "The Thai Setakij Insurance Public Company Limited",
       "currency": "THB",
@@ -323,12 +314,30 @@
       "percent": 29.268292682926834
     },
     {
+      "symbol": "TCMC.BK",
+      "name": "TCM Corporation Public Company Limited",
+      "currency": "THB",
+      "price": 0.19,
+      "previousClose": 0.15,
+      "timestamp": 1796803649000,
+      "percent": 26.666666666666682
+    },
+    {
       "symbol": "HYDRO.BK",
       "name": "Hydrotek Public Company Limited",
       "currency": "THB",
       "price": 0.05,
       "previousClose": 0.04,
       "timestamp": 1796801225000,
+      "percent": 25
+    },
+    {
+      "symbol": "NCL.BK",
+      "name": "NCL International Logistics Public Company Limited",
+      "currency": "THB",
+      "price": 0.05,
+      "previousClose": 0.04,
+      "timestamp": 1796803978000,
       "percent": 25
     },
     {
@@ -355,7 +364,7 @@
       "currency": "THB",
       "price": 0.13,
       "previousClose": 0.11,
-      "timestamp": 1796803127000,
+      "timestamp": 1796803822000,
       "percent": 18.181818181818187
     },
     {
@@ -364,26 +373,17 @@
       "currency": "THB",
       "price": 0.13,
       "previousClose": 0.11,
-      "timestamp": 1796803223000,
+      "timestamp": 1796804049000,
       "percent": 18.181818181818187
     },
     {
       "symbol": "GLORY.BK",
       "name": "Glory Forever Public Company Limited",
       "currency": "THB",
-      "price": 0.89,
+      "price": 0.9,
       "previousClose": 0.78,
-      "timestamp": 1796803398000,
-      "percent": 14.102564102564097
-    },
-    {
-      "symbol": "BWG.BK",
-      "name": "Better World Green Public Company Limited",
-      "currency": "THB",
-      "price": 0.17,
-      "previousClose": 0.15,
-      "timestamp": 1796803163000,
-      "percent": 13.333333333333353
+      "timestamp": 1796804123000,
+      "percent": 15.384615384615374
     },
     {
       "symbol": "RP.BK",
@@ -391,8 +391,17 @@
       "currency": "THB",
       "price": 0.55,
       "previousClose": 0.5,
-      "timestamp": 1796803491000,
+      "timestamp": 1796804069000,
       "percent": 10.000000000000009
+    },
+    {
+      "symbol": "AJA.BK",
+      "name": "AJ Advance Technology Public Company Limited",
+      "currency": "THB",
+      "price": 0.11,
+      "previousClose": 0.1,
+      "timestamp": 1796803701000,
+      "percent": 9.999999999999986
     },
     {
       "symbol": "RBF.BK",
@@ -400,17 +409,8 @@
       "currency": "THB",
       "price": 5.18,
       "previousClose": 4.8,
-      "timestamp": 1796803533000,
+      "timestamp": 1796804109000,
       "percent": 7.916666666666661
-    },
-    {
-      "symbol": "BE8.BK",
-      "name": "Beryl 8 Plus Public Company Limited",
-      "currency": "THB",
-      "price": 3.94,
-      "previousClose": 3.66,
-      "timestamp": 1796803482000,
-      "percent": 7.650273224043702
     },
     {
       "symbol": "ABM.BK",
@@ -422,13 +422,13 @@
       "percent": 7.526881720430101
     },
     {
-      "symbol": "BBIK.BK",
-      "name": "Bluebik Group Public Company Limited",
+      "symbol": "BE8.BK",
+      "name": "Beryl 8 Plus Public Company Limited",
       "currency": "THB",
-      "price": 19.85,
-      "previousClose": 18.6,
-      "timestamp": 1796803400000,
-      "percent": 6.720430107526876
+      "price": 3.92,
+      "previousClose": 3.66,
+      "timestamp": 1796804112000,
+      "percent": 7.1038251366120075
     },
     {
       "symbol": "ALPHAX.BK",
@@ -436,7 +436,7 @@
       "currency": "THB",
       "price": 0.16,
       "previousClose": 0.15,
-      "timestamp": 1796803406000,
+      "timestamp": 1796803912000,
       "percent": 6.666666666666665
     },
     {
@@ -445,7 +445,16 @@
       "currency": "THB",
       "price": 0.32,
       "previousClose": 0.3,
-      "timestamp": 1796802958000,
+      "timestamp": 1796803555000,
+      "percent": 6.666666666666665
+    },
+    {
+      "symbol": "BWG.BK",
+      "name": "Better World Green Public Company Limited",
+      "currency": "THB",
+      "price": 0.16,
+      "previousClose": 0.15,
+      "timestamp": 1796803839000,
       "percent": 6.666666666666665
     },
     {
@@ -454,7 +463,7 @@
       "currency": "THB",
       "price": 0.16,
       "previousClose": 0.15,
-      "timestamp": 1796799625000,
+      "timestamp": 1796803550000,
       "percent": 6.666666666666665
     },
     {
@@ -483,15 +492,6 @@
       "previousClose": 0.17,
       "timestamp": 1796802956000,
       "percent": 5.88235294117645
-    },
-    {
-      "symbol": "NRF.BK",
-      "name": "NR Instant Produce Public Company Limited",
-      "currency": "THB",
-      "price": 0.18,
-      "previousClose": 0.17,
-      "timestamp": 1796802898000,
-      "percent": 5.88235294117645
     }
   ],
   "todayScan": {
@@ -504,10 +504,10 @@
     "source": "Yahoo Finance · full SET/mai universe",
     "priceBasis": "regular-session price vs previous regular-session close",
     "sessionDate": "2026-12-09",
-    "scheduledSlot": "2026-12-09T15:35[Asia/Bangkok]",
-    "updatedAt": 1796805344922
+    "scheduledSlot": "2026-12-09T15:45[Asia/Bangkok]",
+    "updatedAt": 1796805938690
   },
-  "todayGainersUpdatedAt": 1796805344922,
+  "todayGainersUpdatedAt": 1796805938690,
   "items": [
     {
       "symbol": "INSET.BK",
