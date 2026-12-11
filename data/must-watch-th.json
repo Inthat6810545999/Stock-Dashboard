@@ -218,7 +218,7 @@
       "currency": "THB",
       "price": 0.39,
       "previousClose": 0.32,
-      "timestamp": 1796964009000,
+      "timestamp": 1796964820000,
       "percent": 21.875
     }
   ],
@@ -310,26 +310,17 @@
       "currency": "THB",
       "price": 0.39,
       "previousClose": 0.32,
-      "timestamp": 1796964009000,
+      "timestamp": 1796964820000,
       "percent": 21.875
-    },
-    {
-      "symbol": "EVER.BK",
-      "name": "Everland Public Company Limited",
-      "currency": "THB",
-      "price": 0.06,
-      "previousClose": 0.05,
-      "timestamp": 1796961194000,
-      "percent": 19.999999999999996
     },
     {
       "symbol": "IVF.BK",
       "name": "Inspire IVF Public Company Limited",
       "currency": "THB",
-      "price": 0.65,
+      "price": 0.66,
       "previousClose": 0.55,
-      "timestamp": 1796964314000,
-      "percent": 18.181818181818166
+      "timestamp": 1796964950000,
+      "percent": 19.999999999999996
     },
     {
       "symbol": "TURTLE.BK",
@@ -344,10 +335,10 @@
       "symbol": "RWI.BK",
       "name": "Rayong Wire Industries Public Company Limited",
       "currency": "THB",
-      "price": 0.55,
+      "price": 0.56,
       "previousClose": 0.49,
-      "timestamp": 1796964318000,
-      "percent": 12.244897959183687
+      "timestamp": 1796964948000,
+      "percent": 14.285714285714302
     },
     {
       "symbol": "AE.BK",
@@ -359,21 +350,21 @@
       "percent": 9.090909090909083
     },
     {
-      "symbol": "EFORL.BK",
-      "name": "E for L Aim Public Company Limited",
-      "currency": "THB",
-      "price": 0.12,
-      "previousClose": 0.11,
-      "timestamp": 1796960092000,
-      "percent": 9.090909090909083
-    },
-    {
       "symbol": "PROS.BK",
       "name": "Prosper Engineering Public Company Limited",
       "currency": "THB",
       "price": 0.12,
       "previousClose": 0.11,
       "timestamp": 1796959785000,
+      "percent": 9.090909090909083
+    },
+    {
+      "symbol": "SUPER.BK",
+      "name": "Super Energy Corporation Public Company Limited",
+      "currency": "THB",
+      "price": 0.12,
+      "previousClose": 0.11,
+      "timestamp": 1796964687000,
       "percent": 9.090909090909083
     },
     {
@@ -393,15 +384,6 @@
       "previousClose": 0.42,
       "timestamp": 1796963875000,
       "percent": 7.14285714285714
-    },
-    {
-      "symbol": "BPS.BK",
-      "name": "BPS Technology Public Company Limited",
-      "currency": "THB",
-      "price": 0.62,
-      "previousClose": 0.58,
-      "timestamp": 1796963698000,
-      "percent": 6.896551724137945
     },
     {
       "symbol": "SOLAR.BK",
@@ -438,6 +420,15 @@
       "previousClose": 0.37,
       "timestamp": 1796963950000,
       "percent": 5.405405405405417
+    },
+    {
+      "symbol": "SKE.BK",
+      "name": "Sakol Energy Public Company Limited",
+      "currency": "THB",
+      "price": 0.2,
+      "previousClose": 0.19,
+      "timestamp": 1796964408000,
+      "percent": 5.263157894736836
     },
     {
       "symbol": "FSX.BK",
@@ -481,7 +472,7 @@
       "currency": "THB",
       "price": 37.2,
       "previousClose": 35.6,
-      "timestamp": 1796963898000,
+      "timestamp": 1796964522000,
       "percent": 4.494382022471921
     },
     {
@@ -490,24 +481,33 @@
       "currency": "THB",
       "price": 0.25,
       "previousClose": 0.24,
-      "timestamp": 1796962526000,
+      "timestamp": 1796964531000,
       "percent": 4.166666666666674
+    },
+    {
+      "symbol": "BGRIM.BK",
+      "name": "B.Grimm Power Public Company Limited",
+      "currency": "THB",
+      "price": 20,
+      "previousClose": 19.25,
+      "timestamp": 1796964944000,
+      "percent": 3.8961038961038863
     }
   ],
   "todayScan": {
     "total": 862,
     "processed": 862,
-    "eligible": 753,
-    "missing": 109,
+    "eligible": 759,
+    "missing": 103,
     "failed": 0,
     "status": "complete",
     "source": "Yahoo Finance · full SET/mai universe",
     "priceBasis": "regular-session price vs previous regular-session close",
     "sessionDate": "2026-12-11",
-    "scheduledSlot": "2026-12-11T12:15[Asia/Bangkok]",
-    "updatedAt": 1796966133323
+    "scheduledSlot": "2026-12-11T12:25[Asia/Bangkok]",
+    "updatedAt": 1796966753788
   },
-  "todayGainersUpdatedAt": 1796966133323,
+  "todayGainersUpdatedAt": 1796966753788,
   "items": [
     {
       "symbol": "INSET.BK",
