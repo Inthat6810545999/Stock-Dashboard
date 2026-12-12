@@ -124,9 +124,9 @@
   "priceScan": {
     "total": 862,
     "processed": 862,
-    "eligible": 850,
+    "eligible": 849,
     "excluded": 1,
-    "missing": 11,
+    "missing": 12,
     "failed": 0,
     "status": "complete"
   },
@@ -537,14 +537,14 @@
   "todayScan": {
     "total": 862,
     "processed": 862,
-    "eligible": 858,
-    "missing": 4,
+    "eligible": 857,
+    "missing": 5,
     "failed": 0,
     "status": "complete",
     "source": "Yahoo Finance · full US exchange-listed universe",
-    "updatedAt": 1796990233049
+    "updatedAt": 1797077456319
   },
-  "todayGainersUpdatedAt": 1796990233049,
+  "todayGainersUpdatedAt": 1797077456319,
   "items": [
     {
       "symbol": "INSET.BK",
@@ -554,7 +554,7 @@
       "pe": 12.96,
       "forwardPe": 9.818181,
       "salesGrowth": 6.159,
-      "marketCap": 2604733440,
+      "marketCap": 2600197376,
       "timestamp": 1796981725000,
       "score": 62.73056078310229
     },
@@ -563,7 +563,7 @@
       "name": "Dusit Thani Public Company Limited",
       "currency": "THB",
       "price": 10,
-      "pe": 8.849558,
+      "pe": 8.928572,
       "forwardPe": 6.0060062,
       "salesGrowth": 2.585,
       "marketCap": 8452849664,
@@ -612,18 +612,18 @@
       "currency": "THB",
       "price": 39.1,
       "pe": 1.8789043,
-      "forwardPe": 3.619174,
+      "forwardPe": 3.619281,
       "salesGrowth": 0.478,
       "marketCap": 57202212864,
       "timestamp": 1796981725000,
-      "score": 13.207433519361047
+      "score": 13.207043056341853
     },
     {
       "symbol": "BBGI.BK",
       "name": "BBGI Public Company Limited",
       "currency": "THB",
       "price": 5.1,
-      "pe": 5.543478,
+      "pe": 5.368421,
       "forwardPe": 5.6043954,
       "salesGrowth": 0.678,
       "marketCap": 7374599680,
@@ -676,7 +676,7 @@
       "pe": 12.96,
       "forwardPe": 9.818181,
       "salesGrowth": 6.159,
-      "marketCap": 2604733440,
+      "marketCap": 2600197376,
       "timestamp": 1796981725000,
       "score": 62.73056078310229
     },
@@ -685,7 +685,7 @@
       "name": "Dusit Thani Public Company Limited",
       "currency": "THB",
       "price": 10,
-      "pe": 8.849558,
+      "pe": 8.928572,
       "forwardPe": 6.0060062,
       "salesGrowth": 2.585,
       "marketCap": 8452849664,
@@ -734,18 +734,18 @@
       "currency": "THB",
       "price": 39.1,
       "pe": 1.8789043,
-      "forwardPe": 3.619174,
+      "forwardPe": 3.619281,
       "salesGrowth": 0.478,
       "marketCap": 57202212864,
       "timestamp": 1796981725000,
-      "score": 13.207433519361047
+      "score": 13.207043056341853
     },
     {
       "symbol": "BBGI.BK",
       "name": "BBGI Public Company Limited",
       "currency": "THB",
       "price": 5.1,
-      "pe": 5.543478,
+      "pe": 5.368421,
       "forwardPe": 5.6043954,
       "salesGrowth": 0.678,
       "marketCap": 7374599680,
@@ -791,17 +791,17 @@
   ],
   "checked": 862,
   "failed": 4,
-  "updatedAt": 1796990233050,
+  "updatedAt": 1797077456320,
   "market": "th",
   "universe": "SET/mai company directory from Thailand SEC; excludes entries without a SET/mai classification.",
   "scan": {
     "total": 862,
     "processed": 862,
     "eligible": 104,
-    "excluded": 228,
-    "missing": 526,
+    "excluded": 227,
+    "missing": 527,
     "failed": 4,
-    "startedAt": 1796990105311,
+    "startedAt": 1797077336817,
     "directoryAt": 1795182779934,
     "sources": [
       "https://market.sec.or.th/public/idisc/th/company/listed/"
