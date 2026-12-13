@@ -492,9 +492,9 @@
   "priceScan": {
     "total": 5424,
     "processed": 5424,
-    "eligible": 4973,
+    "eligible": 4968,
     "excluded": 1,
-    "missing": 450,
+    "missing": 455,
     "failed": 0,
     "status": "complete"
   },
@@ -803,7 +803,7 @@
     },
     {
       "symbol": "BRNX",
-      "name": "BrenX Ltd.",
+      "name": "Brenmiller Energy Ltd",
       "currency": "USD",
       "price": 0.7199,
       "previousClose": 0.5567,
@@ -819,7 +819,7 @@
       "previousClose": 1.6,
       "timestamp": 1797022801000,
       "percent": 28.749999999999986,
-      "marketCap": 102682744
+      "marketCap": 97527184
     },
     {
       "symbol": "DFSC",
@@ -1086,7 +1086,7 @@
       },
       {
         "symbol": "BRNX",
-        "name": "BrenX Ltd.",
+        "name": "Brenmiller Energy Ltd",
         "currency": "USD",
         "price": 0.7199,
         "previousClose": 0.5567,
@@ -1102,7 +1102,7 @@
         "previousClose": 1.6,
         "timestamp": 1797022801000,
         "percent": 28.749999999999986,
-        "marketCap": 102682744
+        "marketCap": 97527184
       },
       {
         "symbol": "DFSC",
@@ -1736,7 +1736,7 @@
         "previousClose": 134.61,
         "timestamp": 1797022801000,
         "percent": 5.036772899487385,
-        "marketCap": 21604390912
+        "marketCap": 21533696000
       },
       {
         "symbol": "CVNA",
@@ -1750,7 +1750,7 @@
       },
       {
         "symbol": "ANT",
-        "name": "Anthropic, PBC",
+        "name": "Anthropic, PBC Class A Common Stock",
         "currency": "USD",
         "price": 121.64,
         "previousClose": 116.2,
@@ -1818,16 +1818,16 @@
     "failed": 0,
     "status": "complete",
     "source": "Yahoo Finance · full US exchange-listed universe",
-    "updatedAt": 1797077335763
+    "updatedAt": 1797155852777
   },
-  "todayGainersUpdatedAt": 1797077335763,
+  "todayGainersUpdatedAt": 1797155852777,
   "items": [
     {
       "symbol": "SNDK",
       "name": "Sandisk Corporation",
       "currency": "USD",
       "price": 85.59,
-      "pe": 5.546986,
+      "pe": 5.2477007,
       "forwardPe": 2.412378,
       "salesGrowth": 3.779,
       "marketCap": 97428365312,
@@ -1851,7 +1851,7 @@
       "name": "Super Micro Computer, Inc.",
       "currency": "USD",
       "price": 21.58,
-      "pe": 4.552743,
+      "pe": 4.7015247,
       "forwardPe": 3.1072447,
       "salesGrowth": 2.975,
       "marketCap": 14226126848,
@@ -1863,7 +1863,7 @@
       "name": "Kyivstar Group Ltd.",
       "currency": "USD",
       "price": 11.5,
-      "pe": 7.278481,
+      "pe": 7.4675326,
       "forwardPe": 0.18358818,
       "salesGrowth": 0.175,
       "marketCap": 2655161600,
@@ -1875,7 +1875,7 @@
       "name": "Okeanis Eco Tankers Corp.",
       "currency": "USD",
       "price": 79.45,
-      "pe": 4.3439035,
+      "pe": 4.476056,
       "forwardPe": 6.3357253,
       "salesGrowth": 4.535,
       "marketCap": 3102097920,
@@ -1899,12 +1899,12 @@
       "name": "SM Energy Company",
       "currency": "USD",
       "price": 27.08,
-      "pe": 5.912664,
-      "forwardPe": 3.5051932,
+      "pe": 5.8741865,
+      "forwardPe": 3.5211587,
       "salesGrowth": 1.611,
       "marketCap": 6364322304,
       "timestamp": 1797022803000,
-      "score": 45.96037673472606
+      "score": 45.75198499289453
     },
     {
       "symbol": "INR",
@@ -1923,12 +1923,12 @@
       "name": "Equitable Holdings, Inc.",
       "currency": "USD",
       "price": 46.6,
-      "pe": 8.978805,
-      "forwardPe": 5.2539363,
+      "pe": 9.173228,
+      "forwardPe": 5.261054,
       "salesGrowth": 1.725,
       "marketCap": 12427162624,
       "timestamp": 1797022803000,
-      "score": 32.832525967244784
+      "score": 32.788106717779364
     },
     {
       "symbol": "DHT",
@@ -1949,7 +1949,7 @@
       "name": "Sandisk Corporation",
       "currency": "USD",
       "price": 85.59,
-      "pe": 5.546986,
+      "pe": 5.2477007,
       "forwardPe": 2.412378,
       "salesGrowth": 3.779,
       "marketCap": 97428365312,
@@ -1973,7 +1973,7 @@
       "name": "Super Micro Computer, Inc.",
       "currency": "USD",
       "price": 21.58,
-      "pe": 4.552743,
+      "pe": 4.7015247,
       "forwardPe": 3.1072447,
       "salesGrowth": 2.975,
       "marketCap": 14226126848,
@@ -1985,7 +1985,7 @@
       "name": "Kyivstar Group Ltd.",
       "currency": "USD",
       "price": 11.5,
-      "pe": 7.278481,
+      "pe": 7.4675326,
       "forwardPe": 0.18358818,
       "salesGrowth": 0.175,
       "marketCap": 2655161600,
@@ -1998,18 +1998,18 @@
       "currency": "USD",
       "price": 43.31,
       "pe": 9.539648,
-      "forwardPe": 7.942621,
+      "forwardPe": 7.9115286,
       "salesGrowth": 5.97,
       "marketCap": 892624960,
       "timestamp": 1797022802000,
-      "score": 75.16410514866566
+      "score": 75.45950096167257
     },
     {
       "symbol": "ECO",
       "name": "Okeanis Eco Tankers Corp.",
       "currency": "USD",
       "price": 79.45,
-      "pe": 4.3439035,
+      "pe": 4.476056,
       "forwardPe": 6.3357253,
       "salesGrowth": 4.535,
       "marketCap": 3102097920,
@@ -2057,12 +2057,12 @@
       "name": "SM Energy Company",
       "currency": "USD",
       "price": 27.08,
-      "pe": 5.912664,
-      "forwardPe": 3.5051932,
+      "pe": 5.8741865,
+      "forwardPe": 3.5211587,
       "salesGrowth": 1.611,
       "marketCap": 6364322304,
       "timestamp": 1797022803000,
-      "score": 45.96037673472606
+      "score": 45.75198499289453
     }
   ],
   "growthByMarketCap": {
@@ -2073,11 +2073,11 @@
         "currency": "USD",
         "price": 43.31,
         "pe": 9.539648,
-        "forwardPe": 7.942621,
+        "forwardPe": 7.9115286,
         "salesGrowth": 5.97,
         "marketCap": 892624960,
         "timestamp": 1797022802000,
-        "score": 75.16410514866566
+        "score": 75.45950096167257
       },
       {
         "symbol": "EROC",
@@ -2132,7 +2132,7 @@
         "name": "Velocity Financial, Inc.",
         "currency": "USD",
         "price": 14.84,
-        "pe": 5.357401,
+        "pe": 5.3189964,
         "forwardPe": 4.787097,
         "salesGrowth": 2.011,
         "marketCap": 584020736,
@@ -2194,7 +2194,7 @@
         "name": "Kyivstar Group Ltd.",
         "currency": "USD",
         "price": 11.5,
-        "pe": 7.278481,
+        "pe": 7.4675326,
         "forwardPe": 0.18358818,
         "salesGrowth": 0.175,
         "marketCap": 2655161600,
@@ -2206,7 +2206,7 @@
         "name": "Okeanis Eco Tankers Corp.",
         "currency": "USD",
         "price": 79.45,
-        "pe": 4.3439035,
+        "pe": 4.476056,
         "forwardPe": 6.3357253,
         "salesGrowth": 4.535,
         "marketCap": 3102097920,
@@ -2218,12 +2218,12 @@
         "name": "SM Energy Company",
         "currency": "USD",
         "price": 27.08,
-        "pe": 5.912664,
-        "forwardPe": 3.5051932,
+        "pe": 5.8741865,
+        "forwardPe": 3.5211587,
         "salesGrowth": 1.611,
         "marketCap": 6364322304,
         "timestamp": 1797022803000,
-        "score": 45.96037673472606
+        "score": 45.75198499289453
       },
       {
         "symbol": "DHT",
@@ -2242,12 +2242,12 @@
         "name": "Ero Copper Corp.",
         "currency": "USD",
         "price": 20.45,
-        "pe": 5.527027,
-        "forwardPe": 4.474836,
+        "pe": 5.5121293,
+        "forwardPe": 4.3761477,
         "salesGrowth": 0.965,
         "marketCap": 2135372928,
         "timestamp": 1797022803000,
-        "score": 21.56503612646363
+        "score": 22.051358092872416
       },
       {
         "symbol": "CVI",
@@ -2316,7 +2316,7 @@
         "name": "Sandisk Corporation",
         "currency": "USD",
         "price": 85.59,
-        "pe": 5.546986,
+        "pe": 5.2477007,
         "forwardPe": 2.412378,
         "salesGrowth": 3.779,
         "marketCap": 97428365312,
@@ -2340,7 +2340,7 @@
         "name": "Super Micro Computer, Inc.",
         "currency": "USD",
         "price": 21.58,
-        "pe": 4.552743,
+        "pe": 4.7015247,
         "forwardPe": 3.1072447,
         "salesGrowth": 2.975,
         "marketCap": 14226126848,
@@ -2352,19 +2352,19 @@
         "name": "Equitable Holdings, Inc.",
         "currency": "USD",
         "price": 46.6,
-        "pe": 8.978805,
-        "forwardPe": 5.2539363,
+        "pe": 9.173228,
+        "forwardPe": 5.261054,
         "salesGrowth": 1.725,
         "marketCap": 12427162624,
         "timestamp": 1797022803000,
-        "score": 32.832525967244784
+        "score": 32.788106717779364
       },
       {
         "symbol": "PNFP",
         "name": "Pinnacle Financial Partners, Inc.",
         "currency": "USD",
         "price": 84.65,
-        "pe": 11.627748,
+        "pe": 12.024148,
         "forwardPe": 7.2766876,
         "salesGrowth": 1.395,
         "marketCap": 12792437760,
@@ -2388,24 +2388,12 @@
         "name": "Dell Technologies Inc.",
         "currency": "USD",
         "price": 300.8,
-        "pe": 12.681281,
-        "forwardPe": 8.648274,
+        "pe": 12.388797,
+        "forwardPe": 8.603838,
         "salesGrowth": 1.034,
         "marketCap": 187558461440,
         "timestamp": 1797022957000,
-        "score": 11.95614292516634
-      },
-      {
-        "symbol": "EQX",
-        "name": "Equinox Gold Corp.",
-        "currency": "USD",
-        "price": 9.5,
-        "pe": 22.61905,
-        "forwardPe": 6.9119062,
-        "salesGrowth": 0.792,
-        "marketCap": 11358114816,
-        "timestamp": 1797022800000,
-        "score": 11.458488831923097
+        "score": 12.017892480076915
       },
       {
         "symbol": "ALSN",
@@ -2420,16 +2408,28 @@
         "score": 11.102816008870546
       },
       {
+        "symbol": "EQX",
+        "name": "Equinox Gold Corp.",
+        "currency": "USD",
+        "price": 9.5,
+        "pe": 20.652174,
+        "forwardPe": 7.1969695,
+        "salesGrowth": 0.792,
+        "marketCap": 11358114816,
+        "timestamp": 1797022800000,
+        "score": 11.004631880126768
+      },
+      {
         "symbol": "CDE",
         "name": "Coeur Mining, Inc.",
         "currency": "USD",
         "price": 12.67,
         "pe": 14.732558,
-        "forwardPe": 7.2039804,
+        "forwardPe": 7.5754857,
         "salesGrowth": 0.774,
         "marketCap": 12947517440,
         "timestamp": 1797022802000,
-        "score": 10.744060325316822
+        "score": 10.217166669590572
       }
     ]
   },
@@ -2476,12 +2476,12 @@
         "name": "Tsakos Energy Navigation Limited",
         "currency": "USD",
         "price": 45,
-        "pe": 3.1271715,
-        "forwardPe": 3.508772,
+        "pe": 4.5592704,
+        "forwardPe": 3.7531276,
         "salesGrowth": 0.609,
         "marketCap": 1355742208,
         "timestamp": 1797022802000,
-        "score": 17.356499652870006
+        "score": 16.226466694071366
       },
       {
         "symbol": "ATLC",
@@ -2489,11 +2489,11 @@
         "currency": "USD",
         "price": 77.57,
         "pe": 7.567805,
-        "forwardPe": 5.788806,
+        "forwardPe": 5.696694,
         "salesGrowth": 0.801,
         "marketCap": 1190526720,
         "timestamp": 1797022802000,
-        "score": 13.837050334732242
+        "score": 14.06078683531185
       },
       {
         "symbol": "LADR",
@@ -2536,7 +2536,7 @@
         "name": "FirstSun Capital Bancorp",
         "currency": "USD",
         "price": 33.17,
-        "pe": 18.530725,
+        "pe": 18.427776,
         "forwardPe": 7.41229,
         "salesGrowth": 0.804,
         "marketCap": 1496338432,
@@ -2562,7 +2562,7 @@
         "name": "Kyivstar Group Ltd.",
         "currency": "USD",
         "price": 11.5,
-        "pe": 7.278481,
+        "pe": 7.4675326,
         "forwardPe": 0.18358818,
         "salesGrowth": 0.175,
         "marketCap": 2655161600,
@@ -2574,7 +2574,7 @@
         "name": "Okeanis Eco Tankers Corp.",
         "currency": "USD",
         "price": 79.45,
-        "pe": 4.3439035,
+        "pe": 4.476056,
         "forwardPe": 6.3357253,
         "salesGrowth": 4.535,
         "marketCap": 3102097920,
@@ -2586,12 +2586,12 @@
         "name": "SM Energy Company",
         "currency": "USD",
         "price": 27.08,
-        "pe": 5.912664,
-        "forwardPe": 3.5051932,
+        "pe": 5.8741865,
+        "forwardPe": 3.5211587,
         "salesGrowth": 1.611,
         "marketCap": 6364322304,
         "timestamp": 1797022803000,
-        "score": 45.96037673472606
+        "score": 45.75198499289453
       },
       {
         "symbol": "DHT",
@@ -2610,12 +2610,12 @@
         "name": "Ero Copper Corp.",
         "currency": "USD",
         "price": 20.45,
-        "pe": 5.527027,
-        "forwardPe": 4.474836,
+        "pe": 5.5121293,
+        "forwardPe": 4.3761477,
         "salesGrowth": 0.965,
         "marketCap": 2135372928,
         "timestamp": 1797022803000,
-        "score": 21.56503612646363
+        "score": 22.051358092872416
       },
       {
         "symbol": "CVI",
@@ -2684,7 +2684,7 @@
         "name": "Sandisk Corporation",
         "currency": "USD",
         "price": 85.59,
-        "pe": 5.546986,
+        "pe": 5.2477007,
         "forwardPe": 2.412378,
         "salesGrowth": 3.779,
         "marketCap": 97428365312,
@@ -2708,7 +2708,7 @@
         "name": "Super Micro Computer, Inc.",
         "currency": "USD",
         "price": 21.58,
-        "pe": 4.552743,
+        "pe": 4.7015247,
         "forwardPe": 3.1072447,
         "salesGrowth": 2.975,
         "marketCap": 14226126848,
@@ -2720,19 +2720,19 @@
         "name": "Equitable Holdings, Inc.",
         "currency": "USD",
         "price": 46.6,
-        "pe": 8.978805,
-        "forwardPe": 5.2539363,
+        "pe": 9.173228,
+        "forwardPe": 5.261054,
         "salesGrowth": 1.725,
         "marketCap": 12427162624,
         "timestamp": 1797022803000,
-        "score": 32.832525967244784
+        "score": 32.788106717779364
       },
       {
         "symbol": "PNFP",
         "name": "Pinnacle Financial Partners, Inc.",
         "currency": "USD",
         "price": 84.65,
-        "pe": 11.627748,
+        "pe": 12.024148,
         "forwardPe": 7.2766876,
         "salesGrowth": 1.395,
         "marketCap": 12792437760,
@@ -2756,24 +2756,12 @@
         "name": "Dell Technologies Inc.",
         "currency": "USD",
         "price": 300.8,
-        "pe": 12.681281,
-        "forwardPe": 8.648274,
+        "pe": 12.388797,
+        "forwardPe": 8.603838,
         "salesGrowth": 1.034,
         "marketCap": 187558461440,
         "timestamp": 1797022957000,
-        "score": 11.95614292516634
-      },
-      {
-        "symbol": "EQX",
-        "name": "Equinox Gold Corp.",
-        "currency": "USD",
-        "price": 9.5,
-        "pe": 22.61905,
-        "forwardPe": 6.9119062,
-        "salesGrowth": 0.792,
-        "marketCap": 11358114816,
-        "timestamp": 1797022800000,
-        "score": 11.458488831923097
+        "score": 12.017892480076915
       },
       {
         "symbol": "ALSN",
@@ -2788,33 +2776,45 @@
         "score": 11.102816008870546
       },
       {
+        "symbol": "EQX",
+        "name": "Equinox Gold Corp.",
+        "currency": "USD",
+        "price": 9.5,
+        "pe": 20.652174,
+        "forwardPe": 7.1969695,
+        "salesGrowth": 0.792,
+        "marketCap": 11358114816,
+        "timestamp": 1797022800000,
+        "score": 11.004631880126768
+      },
+      {
         "symbol": "CDE",
         "name": "Coeur Mining, Inc.",
         "currency": "USD",
         "price": 12.67,
         "pe": 14.732558,
-        "forwardPe": 7.2039804,
+        "forwardPe": 7.5754857,
         "salesGrowth": 0.774,
         "marketCap": 12947517440,
         "timestamp": 1797022802000,
-        "score": 10.744060325316822
+        "score": 10.217166669590572
       }
     ]
   },
   "checked": 5424,
   "failed": 0,
-  "updatedAt": 1797077335773,
+  "updatedAt": 1797155852785,
   "market": "us",
   "universe": "US exchange-listed equities from Nasdaq Trader; excludes OTC, funds, preferred shares, warrants, rights and units.",
   "scan": {
     "total": 5424,
     "processed": 5424,
-    "eligible": 632,
-    "excluded": 3143,
-    "missing": 1649,
+    "eligible": 628,
+    "excluded": 3171,
+    "missing": 1625,
     "failed": 0,
-    "startedAt": 1797076827639,
-    "directoryAt": 1797076827639,
+    "startedAt": 1797155320164,
+    "directoryAt": 1797155320164,
     "sources": [
       "https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt",
       "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt"
