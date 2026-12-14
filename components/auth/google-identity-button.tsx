@@ -4,7 +4,7 @@ import {useEffect,useRef,useState} from 'react';
 import Script from 'next/script';
 
 type CredentialResponse={credential?:string};
-type GoogleIdentity={accounts:{id:{initialize(options:{client_id:string;callback:(response:CredentialResponse)=>void;nonce:string}):void;renderButton(element:HTMLElement,options:{type:'standard';theme:'outline';size:'medium';locale:'th'|'en';text:'continue_with';shape:'rectangular';width:number}):void}}};
+type GoogleIdentity={accounts:{id:{initialize(options:{client_id:string;callback:(response:CredentialResponse)=>void;nonce:string}):void;renderButton(element:HTMLElement,options:{type:'standard';theme:'outline';size:'medium';locale:'th'|'en';text:'continue_with';shape:'rectangular';logo_alignment:'left';width:number}):void}}};
 declare global {interface Window {google?:GoogleIdentity}}
 
 const clientId=process.env.NEXT_PUBLIC_GOOGLE_CLIENT_ID;
@@ -24,6 +24,7 @@ export function GoogleIdentityButton({onCredential,onError}:{onCredential:(token
   let active=true;
   const target=container.current;
   let languageObserver:MutationObserver|undefined;
+  let resizeObserver:ResizeObserver|undefined;
   target.replaceChildren();
   void createNonce().then(({nonce,hashedNonce})=>{
    if(!active||!window.google)return;
@@ -32,16 +33,27 @@ export function GoogleIdentityButton({onCredential,onError}:{onCredential:(token
     if(response.credential)onCredential(response.credential,nonce);
     else onError();
    }});
+   let renderedLocale:string|undefined;
+   let renderedWidth=0;
    const renderButton=()=>{
     const locale=document.documentElement.lang==='th'?'th':'en';
+    const width=Math.min(400,target.clientWidth);
+    if(!width||(locale===renderedLocale&&width===renderedWidth))return;
+    renderedLocale=locale;
+    renderedWidth=width;
     target.replaceChildren();
-    window.google?.accounts.id.renderButton(target,{type:'standard',theme:'outline',size:'medium',locale,text:'continue_with',shape:'rectangular',width:Math.min(400,target.clientWidth)});
+    window.google?.accounts.id.renderButton(target,{
+     type:'standard',theme:'outline',size:'medium',locale,text:'continue_with',
+     shape:'rectangular',logo_alignment:'left',width,
+    });
    };
    renderButton();
    languageObserver=new MutationObserver(renderButton);
    languageObserver.observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+   resizeObserver=new ResizeObserver(renderButton);
+   resizeObserver.observe(target);
   }).catch(()=>{if(active)onError()});
-  return()=>{active=false;languageObserver?.disconnect();target.replaceChildren()};
+  return()=>{active=false;languageObserver?.disconnect();resizeObserver?.disconnect();target.replaceChildren()};
  },[ready,onCredential,onError]);
  return <><div className="google-login-container" ref={container} aria-label="Continue with Google">
   {!clientId&&<span>Google sign-in is unavailable</span>}
