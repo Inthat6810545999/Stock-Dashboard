@@ -9,3 +9,4 @@
 .login-error svg{flex:none;margin-top:1px}
 .login-card form .login-error--password{margin:0}
 .login-card input[aria-invalid="true"]{border-color:#b35b50;box-shadow:0 1px #b35b50}
+.google-login-container{width:100%;min-height:58px;display:flex;align-items:center;justify-content:center;overflow:hidden}.google-login-container>span{color:#63748a;font-size:14px}

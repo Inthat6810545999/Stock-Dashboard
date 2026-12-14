@@ -3,14 +3,16 @@ import {NextResponse, type NextRequest} from 'next/server';
 export function proxy(request:NextRequest){
  const nonce=btoa(crypto.randomUUID());
  const supabaseOrigin=process.env.NEXT_PUBLIC_SUPABASE_URL?new URL(process.env.NEXT_PUBLIC_SUPABASE_URL).origin:'';
- const scriptSource=`'self' 'nonce-${nonce}' 'strict-dynamic'${process.env.NODE_ENV==='development'?" 'unsafe-eval'":''}`;
+ const googleSignInPage=request.nextUrl.pathname==='/login'||request.nextUrl.pathname==='/signup';
+ const scriptSource=`'self' 'nonce-${nonce}' 'strict-dynamic'${googleSignInPage?' https://accounts.google.com/gsi/client':''}${process.env.NODE_ENV==='development'?" 'unsafe-eval'":''}`;
  const policy=[
   "default-src 'self'",
   `script-src ${scriptSource}`,
-  "style-src 'self' 'unsafe-inline'",
+  `style-src 'self' 'unsafe-inline'${googleSignInPage?' https://accounts.google.com/gsi/style':''}`,
   "img-src 'self' data: blob: https:",
   "font-src 'self' data:",
-  `connect-src 'self' blob: ${supabaseOrigin} wss://streamer.finance.yahoo.com`,
+  `connect-src 'self' blob: ${supabaseOrigin} wss://streamer.finance.yahoo.com${googleSignInPage?' https://accounts.google.com/gsi/':''}`,
+  ...(googleSignInPage?["frame-src https://accounts.google.com/gsi/"]:[]),
   "object-src 'none'",
   "base-uri 'self'",
   "form-action 'self'",
