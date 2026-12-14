@@ -141,15 +141,6 @@
       "percent": 50
     },
     {
-      "symbol": "NATION.BK",
-      "name": "Nation Group (Thailand) Public Company Limited",
-      "currency": "THB",
-      "price": 0.03,
-      "previousClose": 0.02,
-      "timestamp": 1797225600000,
-      "percent": 50
-    },
-    {
       "symbol": "TRITN.BK",
       "name": "Triton Holding Public Company Limited",
       "currency": "THB",
@@ -157,6 +148,15 @@
       "previousClose": 0.02,
       "timestamp": 1797231924000,
       "percent": 50
+    },
+    {
+      "symbol": "AE.BK",
+      "name": "All Energy & Utilities Public Company Limited",
+      "currency": "THB",
+      "price": 0.18,
+      "previousClose": 0.14,
+      "timestamp": 1797232533000,
+      "percent": 28.57142857142856
     },
     {
       "symbol": "PRIME.BK",
@@ -233,15 +233,6 @@
       "percent": 50
     },
     {
-      "symbol": "NATION.BK",
-      "name": "Nation Group (Thailand) Public Company Limited",
-      "currency": "THB",
-      "price": 0.03,
-      "previousClose": 0.02,
-      "timestamp": 1797225600000,
-      "percent": 50
-    },
-    {
       "symbol": "TRITN.BK",
       "name": "Triton Holding Public Company Limited",
       "currency": "THB",
@@ -249,6 +240,15 @@
       "previousClose": 0.02,
       "timestamp": 1797231924000,
       "percent": 50
+    },
+    {
+      "symbol": "AE.BK",
+      "name": "All Energy & Utilities Public Company Limited",
+      "currency": "THB",
+      "price": 0.18,
+      "previousClose": 0.14,
+      "timestamp": 1797232533000,
+      "percent": 28.57142857142856
     },
     {
       "symbol": "PRIME.BK",
@@ -317,10 +317,10 @@
       "symbol": "CNT.BK",
       "name": "Christiani & Nielsen (Thai) Public Company Limited",
       "currency": "THB",
-      "price": 1.88,
+      "price": 1.9,
       "previousClose": 1.71,
-      "timestamp": 1797231930000,
-      "percent": 9.941520467836252
+      "timestamp": 1797232532000,
+      "percent": 11.111111111111116
     },
     {
       "symbol": "MUD.BK",
@@ -355,7 +355,7 @@
       "currency": "THB",
       "price": 0.36,
       "previousClose": 0.33,
-      "timestamp": 1797231905000,
+      "timestamp": 1797232510000,
       "percent": 9.090909090909083
     },
     {
@@ -382,7 +382,16 @@
       "currency": "THB",
       "price": 0.13,
       "previousClose": 0.12,
-      "timestamp": 1797231567000,
+      "timestamp": 1797232489000,
+      "percent": 8.333333333333348
+    },
+    {
+      "symbol": "SCM.BK",
+      "name": "Successmore Being Public Company Limited",
+      "currency": "THB",
+      "price": 0.13,
+      "previousClose": 0.12,
+      "timestamp": 1797232248000,
       "percent": 8.333333333333348
     },
     {
@@ -398,28 +407,19 @@
       "symbol": "KCE.BK",
       "name": "KCE Electronics Public Company Limited",
       "currency": "THB",
-      "price": 55.5,
+      "price": 55.75,
       "previousClose": 51.5,
-      "timestamp": 1797231933000,
-      "percent": 7.7669902912621325
+      "timestamp": 1797232535000,
+      "percent": 8.252427184466015
     },
     {
       "symbol": "MGC.BK",
       "name": "Millennium Group Corporation (Asia) Public Company Limited",
       "currency": "THB",
-      "price": 6.46,
+      "price": 6.48,
       "previousClose": 6,
-      "timestamp": 1797231615000,
-      "percent": 7.666666666666666
-    },
-    {
-      "symbol": "AE.BK",
-      "name": "All Energy & Utilities Public Company Limited",
-      "currency": "THB",
-      "price": 0.15,
-      "previousClose": 0.14,
-      "timestamp": 1797231371000,
-      "percent": 7.14285714285714
+      "timestamp": 1797232446000,
+      "percent": 8.000000000000007
     },
     {
       "symbol": "FANCY.BK",
@@ -436,7 +436,7 @@
       "currency": "THB",
       "price": 0.61,
       "previousClose": 0.57,
-      "timestamp": 1797231906000,
+      "timestamp": 1797232526000,
       "percent": 7.017543859649122
     },
     {
@@ -454,7 +454,7 @@
       "currency": "THB",
       "price": 0.63,
       "previousClose": 0.59,
-      "timestamp": 1797231508000,
+      "timestamp": 1797232259000,
       "percent": 6.779661016949157
     },
     {
@@ -467,22 +467,22 @@
       "percent": 6.666666666666665
     },
     {
-      "symbol": "MTW.BK",
-      "name": "Make To Win Holding Public Company Limited",
-      "currency": "THB",
-      "price": 1,
-      "previousClose": 0.94,
-      "timestamp": 1797231371000,
-      "percent": 6.382978723404253
-    },
-    {
       "symbol": "RWI.BK",
       "name": "Rayong Wire Industries Public Company Limited",
       "currency": "THB",
       "price": 0.53,
       "previousClose": 0.5,
-      "timestamp": 1797231771000,
+      "timestamp": 1797232520000,
       "percent": 6.000000000000005
+    },
+    {
+      "symbol": "HANA.BK",
+      "name": "Hana Microelectronics Public Company Limited",
+      "currency": "THB",
+      "price": 42.6,
+      "previousClose": 40.2,
+      "timestamp": 1797232531000,
+      "percent": 5.970149253731338
     },
     {
       "symbol": "PERM.BK",
@@ -497,17 +497,17 @@
   "todayScan": {
     "total": 862,
     "processed": 862,
-    "eligible": 787,
-    "missing": 75,
+    "eligible": 789,
+    "missing": 73,
     "failed": 0,
     "status": "complete",
     "source": "Yahoo Finance · full SET/mai universe",
     "priceBasis": "regular-session price vs previous regular-session close",
     "sessionDate": "2026-12-14",
-    "scheduledSlot": "2026-12-14T14:35[Asia/Bangkok]",
-    "updatedAt": 1797233736795
+    "scheduledSlot": "2026-12-14T14:45[Asia/Bangkok]",
+    "updatedAt": 1797234340547
   },
-  "todayGainersUpdatedAt": 1797233736795,
+  "todayGainersUpdatedAt": 1797234340547,
   "items": [
     {
       "symbol": "INSET.BK",
