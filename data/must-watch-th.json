@@ -182,7 +182,7 @@
       "currency": "THB",
       "price": 2.16,
       "previousClose": 1.68,
-      "timestamp": 1797234025000,
+      "timestamp": 1797234461000,
       "percent": 28.57142857142858
     },
     {
@@ -191,7 +191,7 @@
       "currency": "THB",
       "price": 0.18,
       "previousClose": 0.14,
-      "timestamp": 1797234339000,
+      "timestamp": 1797234830000,
       "percent": 28.57142857142856
     },
     {
@@ -200,7 +200,7 @@
       "currency": "THB",
       "price": 0.05,
       "previousClose": 0.04,
-      "timestamp": 1797231371000,
+      "timestamp": 1797234640000,
       "percent": 25
     },
     {
@@ -274,7 +274,7 @@
       "currency": "THB",
       "price": 2.16,
       "previousClose": 1.68,
-      "timestamp": 1797234025000,
+      "timestamp": 1797234461000,
       "percent": 28.57142857142858
     },
     {
@@ -283,7 +283,7 @@
       "currency": "THB",
       "price": 0.18,
       "previousClose": 0.14,
-      "timestamp": 1797234339000,
+      "timestamp": 1797234830000,
       "percent": 28.57142857142856
     },
     {
@@ -292,7 +292,7 @@
       "currency": "THB",
       "price": 0.05,
       "previousClose": 0.04,
-      "timestamp": 1797231371000,
+      "timestamp": 1797234640000,
       "percent": 25
     },
     {
@@ -328,7 +328,7 @@
       "currency": "THB",
       "price": 2,
       "previousClose": 1.71,
-      "timestamp": 1797234339000,
+      "timestamp": 1797234927000,
       "percent": 16.959064327485372
     },
     {
@@ -364,7 +364,7 @@
       "currency": "THB",
       "price": 0.37,
       "previousClose": 0.33,
-      "timestamp": 1797234321000,
+      "timestamp": 1797234908000,
       "percent": 12.12121212121211
     },
     {
@@ -400,7 +400,7 @@
       "currency": "THB",
       "price": 0.12,
       "previousClose": 0.11,
-      "timestamp": 1797233441000,
+      "timestamp": 1797234513000,
       "percent": 9.090909090909083
     },
     {
@@ -411,6 +411,15 @@
       "previousClose": 0.58,
       "timestamp": 1797231760000,
       "percent": 8.62068965517242
+    },
+    {
+      "symbol": "META.BK",
+      "name": "Veeva Rico Public Company Limited",
+      "currency": "THB",
+      "price": 0.13,
+      "previousClose": 0.12,
+      "timestamp": 1797234919000,
+      "percent": 8.333333333333348
     },
     {
       "symbol": "RS.BK",
@@ -443,19 +452,10 @@
       "symbol": "KCE.BK",
       "name": "KCE Electronics Public Company Limited",
       "currency": "THB",
-      "price": 55.5,
+      "price": 55.25,
       "previousClose": 51.5,
-      "timestamp": 1797234345000,
-      "percent": 7.7669902912621325
-    },
-    {
-      "symbol": "MGC.BK",
-      "name": "Millennium Group Corporation (Asia) Public Company Limited",
-      "currency": "THB",
-      "price": 6.44,
-      "previousClose": 6,
-      "timestamp": 1797234341000,
-      "percent": 7.333333333333347
+      "timestamp": 1797234919000,
+      "percent": 7.281553398058249
     },
     {
       "symbol": "FANCY.BK",
@@ -472,8 +472,17 @@
       "currency": "THB",
       "price": 0.61,
       "previousClose": 0.57,
-      "timestamp": 1797234220000,
+      "timestamp": 1797234866000,
       "percent": 7.017543859649122
+    },
+    {
+      "symbol": "MGC.BK",
+      "name": "Millennium Group Corporation (Asia) Public Company Limited",
+      "currency": "THB",
+      "price": 6.42,
+      "previousClose": 6,
+      "timestamp": 1797234695000,
+      "percent": 7.000000000000006
     },
     {
       "symbol": "MATCH.BK",
@@ -483,15 +492,6 @@
       "previousClose": 0.58,
       "timestamp": 1797233862000,
       "percent": 6.896551724137945
-    },
-    {
-      "symbol": "THE.BK",
-      "name": "The Steel Public Company Limited",
-      "currency": "THB",
-      "price": 0.78,
-      "previousClose": 0.73,
-      "timestamp": 1797232639000,
-      "percent": 6.849315068493156
     }
   ],
   "todayScan": {
@@ -504,10 +504,10 @@
     "source": "Yahoo Finance · full SET/mai universe",
     "priceBasis": "regular-session price vs previous regular-session close",
     "sessionDate": "2026-12-14",
-    "scheduledSlot": "2026-12-14T15:15[Asia/Bangkok]",
-    "updatedAt": 1797236151601
+    "scheduledSlot": "2026-12-14T15:25[Asia/Bangkok]",
+    "updatedAt": 1797236740937
   },
-  "todayGainersUpdatedAt": 1797236151601,
+  "todayGainersUpdatedAt": 1797236740937,
   "items": [
     {
       "symbol": "INSET.BK",
