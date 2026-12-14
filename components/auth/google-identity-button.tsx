@@ -4,7 +4,7 @@ import {useEffect,useRef,useState} from 'react';
 import Script from 'next/script';
 
 type CredentialResponse={credential?:string};
-type GoogleIdentity={accounts:{id:{initialize(options:{client_id:string;callback:(response:CredentialResponse)=>void;nonce:string}):void;renderButton(element:HTMLElement,options:{type:'standard';theme:'outline';size:'medium';locale:'th'|'en';text:'continue_with';shape:'rectangular';logo_alignment:'left';width:number}):void}}};
+type GoogleIdentity={accounts:{id:{initialize(options:{client_id:string;callback:(response:CredentialResponse)=>void;nonce:string}):void;renderButton(element:HTMLElement,options:{type:'standard';theme:'outline';size:'medium';locale:'th'|'en';text:'continue_with';shape:'rectangular';logo_alignment:'center';width:number}):void}}};
 declare global {interface Window {google?:GoogleIdentity}}
 
 const clientId=process.env.NEXT_PUBLIC_GOOGLE_CLIENT_ID;
@@ -44,7 +44,7 @@ export function GoogleIdentityButton({onCredential,onError}:{onCredential:(token
     target.replaceChildren();
     window.google?.accounts.id.renderButton(target,{
      type:'standard',theme:'outline',size:'medium',locale,text:'continue_with',
-     shape:'rectangular',logo_alignment:'left',width,
+     shape:'rectangular',logo_alignment:'center',width,
     });
    };
    renderButton();
