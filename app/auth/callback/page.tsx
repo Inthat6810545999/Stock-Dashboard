@@ -9,10 +9,21 @@ import {CompassMark} from '@/components/market/journal-art';
 import './callback.css';
 
 const pendingExchanges=new Map<string,Promise<string|null>>();
-function exchangeCodeOnce(code:string,supabase:NonNullable<ReturnType<typeof getSupabaseBrowserClient>>){
+function exchangeCodeOnce(code:string,supabase:NonNullable<ReturnType<typeof getSupabaseBrowserClient>>,googleState:string|null){
   let exchange=pendingExchanges.get(code);
   if(!exchange){
-    exchange=supabase.auth.exchangeCodeForSession(code).then(({error})=>error?.message??null).catch(reason=>reason instanceof Error?reason.message:'We could not complete sign-in. Please try again.');
+    const result=googleState?fetch('/api/auth/google',{
+      method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'exchange',code,state:googleState}),
+    }).then(async response=>{
+      if(!response.ok)throw new Error('Google sign-in could not be completed. Please try again.');
+      const session=await response.json();
+      if(!session||typeof session!=='object'||!('access_token' in session)||!('refresh_token' in session)||
+        typeof session.access_token!=='string'||typeof session.refresh_token!=='string'){
+        throw new Error('Google sign-in could not be completed. Please try again.');
+      }
+      return supabase.auth.setSession({access_token:session.access_token,refresh_token:session.refresh_token});
+    }):supabase.auth.exchangeCodeForSession(code);
+    exchange=result.then(({error})=>error?.message??null).catch(reason=>reason instanceof Error?reason.message:'We could not complete sign-in. Please try again.');
     pendingExchanges.set(code,exchange);
   }
   return exchange;
@@ -30,6 +41,8 @@ export default function AuthCallbackPage(){
 
     async function finish(){
       const params=new URLSearchParams(window.location.search);
+      const state=params.get('state');
+      const googleState=state?.startsWith('google.')?state:null;
       const providerError=params.get('error_description')||params.get('error');
       if(providerError){if(active)setError(providerError);return}
 
@@ -44,7 +57,7 @@ export default function AuthCallbackPage(){
         return;
       }
 
-      const exchangeError=await exchangeCodeOnce(code,supabase);
+      const exchangeError=await exchangeCodeOnce(code,supabase,googleState);
       if(!active)return;
       if(exchangeError){
         const {data}=await supabase.auth.getSession();

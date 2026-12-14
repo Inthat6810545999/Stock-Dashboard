@@ -30,6 +30,21 @@ export function AuthCard({mode}:{mode:'login'|'signup'}){
       setError('Google sign-in could not be completed. Please continue with email.');
     }finally{setBusy(false)}
   },[rememberMe,router,signup]);
+  async function startGoogleSignIn(){
+    setRememberMePreference(signup||rememberMe);
+    setBusy(true);setError('');
+    try{
+      const response=await fetch('/api/auth/google',{
+        method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'start'}),
+      });
+      if(response.status===503||response.status===403){setUseGoogleIdentity(true);return}
+      if(!response.ok)throw new Error('Google sign-in is unavailable');
+      const payload=await response.json();
+      if(!payload||typeof payload!=='object'||!('url' in payload)||typeof payload.url!=='string')throw new Error('Google sign-in is unavailable');
+      window.location.assign(payload.url);
+    }catch{googleError()}
+    finally{setBusy(false)}
+  }
   async function continueWithEmail(){
     const shouldRemember=signup||rememberMe;setRememberMePreference(shouldRemember);
     const supabase=getSupabaseBrowserClient(shouldRemember);if(!supabase){setError('Sign-in is temporarily unavailable. Please try again later.');return}
@@ -63,7 +78,7 @@ export function AuthCard({mode}:{mode:'login'|'signup'}){
     <p className="login-subtitle">{signup?'Create an account to save your watchlist and access it anywhere.':'Save your watchlist and access it anywhere.'}</p>
     {useGoogleIdentity
       ? <GoogleIdentityButton onCredential={continueWithGoogle} onError={googleError}/>
-      : <button type="button" className="google-login" onClick={()=>setUseGoogleIdentity(true)} disabled={busy}><GoogleMark/>Continue with Google</button>}
+      : <button type="button" className="google-login" onClick={startGoogleSignIn} disabled={busy}><GoogleMark/>Continue with Google</button>}
     <div className="login-divider"><span>or</span></div>
     <form onSubmit={handleEmailSubmit}>
       <label className="sr-only" htmlFor="auth-email">Email address</label>
