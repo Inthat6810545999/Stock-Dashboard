@@ -492,13 +492,43 @@
   "priceScan": {
     "total": 5424,
     "processed": 5424,
-    "eligible": 4968,
+    "eligible": 4966,
     "excluded": 1,
-    "missing": 455,
+    "missing": 457,
     "failed": 0,
     "status": "complete"
   },
   "todayGainers": [
+    {
+      "symbol": "CENN",
+      "name": "Cenntro Inc.",
+      "currency": "USD",
+      "price": 1.5675,
+      "previousClose": 0.068,
+      "timestamp": 1797022801000,
+      "percent": 2205.147058823529,
+      "marketCap": 4237607
+    },
+    {
+      "symbol": "DGNX",
+      "name": "Diginex Limited",
+      "currency": "USD",
+      "price": 11,
+      "previousClose": 1.08,
+      "timestamp": 1797022801000,
+      "percent": 918.5185185185185,
+      "marketCap": 55264152
+    },
+    {
+      "symbol": "GMHS",
+      "name": "Gamehaus Holdings Inc.",
+      "currency": "USD",
+      "price": 4.51,
+      "previousClose": 0.67,
+      "timestamp": 1797022802000,
+      "percent": 573.1343283582089,
+      "marketCap": 38116408
+    },
     {
       "symbol": "CABO",
       "name": "Cable One, Inc.",
@@ -568,39 +598,39 @@
       "timestamp": 1797022801000,
       "percent": 51.78571428571428,
       "marketCap": 300438880
-    },
-    {
-      "symbol": "GVH",
-      "name": "Globavend Holdings Limited",
-      "currency": "USD",
-      "price": 1.06,
-      "previousClose": 0.6999,
-      "timestamp": 1797022801000,
-      "percent": 51.45020717245323,
-      "marketCap": 4562426
-    },
-    {
-      "symbol": "PMEC",
-      "name": "Primech Holdings Ltd.",
-      "currency": "USD",
-      "price": 0.4999,
-      "previousClose": 0.3305,
-      "timestamp": 1797022800000,
-      "percent": 51.25567322239031,
-      "marketCap": 19342238
-    },
-    {
-      "symbol": "RMSG",
-      "name": "Real Messenger Corporation",
-      "currency": "USD",
-      "price": 0.259,
-      "previousClose": 0.1739,
-      "timestamp": 1797022801000,
-      "percent": 48.93617021276597,
-      "marketCap": 4187685
     }
   ],
   "todayCandidates": [
+    {
+      "symbol": "CENN",
+      "name": "Cenntro Inc.",
+      "currency": "USD",
+      "price": 1.5675,
+      "previousClose": 0.068,
+      "timestamp": 1797022801000,
+      "percent": 2205.147058823529,
+      "marketCap": 4237607
+    },
+    {
+      "symbol": "DGNX",
+      "name": "Diginex Limited",
+      "currency": "USD",
+      "price": 11,
+      "previousClose": 1.08,
+      "timestamp": 1797022801000,
+      "percent": 918.5185185185185,
+      "marketCap": 55264152
+    },
+    {
+      "symbol": "GMHS",
+      "name": "Gamehaus Holdings Inc.",
+      "currency": "USD",
+      "price": 4.51,
+      "previousClose": 0.67,
+      "timestamp": 1797022802000,
+      "percent": 573.1343283582089,
+      "marketCap": 38116408
+    },
     {
       "symbol": "CABO",
       "name": "Cable One, Inc.",
@@ -870,40 +900,40 @@
       "timestamp": 1797022800000,
       "percent": 24.15349887133185,
       "marketCap": 1241009
-    },
-    {
-      "symbol": "AXG",
-      "name": "Solowin Holdings",
-      "currency": "USD",
-      "price": 1.06,
-      "previousClose": 0.8556,
-      "timestamp": 1797022802000,
-      "percent": 23.889668069191217,
-      "marketCap": 3405096
-    },
-    {
-      "symbol": "OLOX",
-      "name": "Olenox Industries Inc.",
-      "currency": "USD",
-      "price": 0.285,
-      "previousClose": 0.2304,
-      "timestamp": 1797022800000,
-      "percent": 23.69791666666665,
-      "marketCap": 2189968
-    },
-    {
-      "symbol": "TELO",
-      "name": "Telomir Pharmaceuticals, Inc.",
-      "currency": "USD",
-      "price": 0.293,
-      "previousClose": 0.2373,
-      "timestamp": 1797022800000,
-      "percent": 23.472397808680977,
-      "marketCap": 21586982
     }
   ],
   "todayByMarketCap": {
     "small": [
+      {
+        "symbol": "CENN",
+        "name": "Cenntro Inc.",
+        "currency": "USD",
+        "price": 1.5675,
+        "previousClose": 0.068,
+        "timestamp": 1797022801000,
+        "percent": 2205.147058823529,
+        "marketCap": 4237607
+      },
+      {
+        "symbol": "DGNX",
+        "name": "Diginex Limited",
+        "currency": "USD",
+        "price": 11,
+        "previousClose": 1.08,
+        "timestamp": 1797022801000,
+        "percent": 918.5185185185185,
+        "marketCap": 55264152
+      },
+      {
+        "symbol": "GMHS",
+        "name": "Gamehaus Holdings Inc.",
+        "currency": "USD",
+        "price": 4.51,
+        "previousClose": 0.67,
+        "timestamp": 1797022802000,
+        "percent": 573.1343283582089,
+        "marketCap": 38116408
+      },
       {
         "symbol": "CABO",
         "name": "Cable One, Inc.",
@@ -1173,36 +1203,6 @@
         "timestamp": 1797022800000,
         "percent": 23.69791666666665,
         "marketCap": 2189968
-      },
-      {
-        "symbol": "TELO",
-        "name": "Telomir Pharmaceuticals, Inc.",
-        "currency": "USD",
-        "price": 0.293,
-        "previousClose": 0.2373,
-        "timestamp": 1797022800000,
-        "percent": 23.472397808680977,
-        "marketCap": 21586982
-      },
-      {
-        "symbol": "SMID",
-        "name": "Smith-Midland Corporation",
-        "currency": "USD",
-        "price": 27.8,
-        "previousClose": 22.695,
-        "timestamp": 1797022800000,
-        "percent": 22.493941396783423,
-        "marketCap": 147533536
-      },
-      {
-        "symbol": "RPGL",
-        "name": "Republic Power Group Limited",
-        "currency": "USD",
-        "price": 20.81,
-        "previousClose": 17,
-        "timestamp": 1797022800000,
-        "percent": 22.411764705882355,
-        "marketCap": 151829824
       }
     ],
     "mid": [
@@ -1312,7 +1312,7 @@
         "currency": "USD",
         "price": 182.5,
         "previousClose": 167.8,
-        "timestamp": 1797022800000,
+        "timestamp": 1797022801000,
         "percent": 8.760429082240751,
         "marketCap": 5123022848
       },
@@ -1813,21 +1813,21 @@
   "todayScan": {
     "total": 5424,
     "processed": 5424,
-    "eligible": 5424,
-    "missing": 0,
+    "eligible": 5422,
+    "missing": 2,
     "failed": 0,
     "status": "complete",
     "source": "Yahoo Finance · full US exchange-listed universe",
-    "updatedAt": 1797155852777
+    "updatedAt": 1797243553901
   },
-  "todayGainersUpdatedAt": 1797155852777,
+  "todayGainersUpdatedAt": 1797243553901,
   "items": [
     {
       "symbol": "SNDK",
       "name": "Sandisk Corporation",
       "currency": "USD",
       "price": 85.59,
-      "pe": 5.2477007,
+      "pe": 5.472506,
       "forwardPe": 2.412378,
       "salesGrowth": 3.779,
       "marketCap": 97428365312,
@@ -1840,11 +1840,11 @@
       "currency": "USD",
       "price": 756.75,
       "pe": 10.180949,
-      "forwardPe": 3.716985,
+      "forwardPe": 3.7257898,
       "salesGrowth": 3.793,
       "marketCap": 858861535232,
       "timestamp": 1797022801000,
-      "score": 102.04507147594084
+      "score": 101.8039181920569
     },
     {
       "symbol": "SMCI",
@@ -1949,7 +1949,7 @@
       "name": "Sandisk Corporation",
       "currency": "USD",
       "price": 85.59,
-      "pe": 5.2477007,
+      "pe": 5.472506,
       "forwardPe": 2.412378,
       "salesGrowth": 3.779,
       "marketCap": 97428365312,
@@ -1962,11 +1962,11 @@
       "currency": "USD",
       "price": 756.75,
       "pe": 10.180949,
-      "forwardPe": 3.716985,
+      "forwardPe": 3.7257898,
       "salesGrowth": 3.793,
       "marketCap": 858861535232,
       "timestamp": 1797022801000,
-      "score": 102.04507147594084
+      "score": 101.8039181920569
     },
     {
       "symbol": "SMCI",
@@ -2316,7 +2316,7 @@
         "name": "Sandisk Corporation",
         "currency": "USD",
         "price": 85.59,
-        "pe": 5.2477007,
+        "pe": 5.472506,
         "forwardPe": 2.412378,
         "salesGrowth": 3.779,
         "marketCap": 97428365312,
@@ -2329,11 +2329,11 @@
         "currency": "USD",
         "price": 756.75,
         "pe": 10.180949,
-        "forwardPe": 3.716985,
+        "forwardPe": 3.7257898,
         "salesGrowth": 3.793,
         "marketCap": 858861535232,
         "timestamp": 1797022801000,
-        "score": 102.04507147594084
+        "score": 101.8039181920569
       },
       {
         "symbol": "SMCI",
@@ -2364,12 +2364,12 @@
         "name": "Pinnacle Financial Partners, Inc.",
         "currency": "USD",
         "price": 84.65,
-        "pe": 12.024148,
-        "forwardPe": 7.2766876,
+        "pe": 11.331995,
+        "forwardPe": 7.274787,
         "salesGrowth": 1.395,
         "marketCap": 12792437760,
         "timestamp": 1797022803000,
-        "score": 19.170810630924983
+        "score": 19.175819168313794
       },
       {
         "symbol": "NVDA",
@@ -2377,11 +2377,11 @@
         "currency": "USD",
         "price": 127.53,
         "pe": 13.6981735,
-        "forwardPe": 7.658668,
+        "forwardPe": 7.6634364,
         "salesGrowth": 1.032,
         "marketCap": 3060719943680,
         "timestamp": 1797022800000,
-        "score": 13.474928016203341
+        "score": 13.466543546965433
       },
       {
         "symbol": "DELL",
@@ -2684,7 +2684,7 @@
         "name": "Sandisk Corporation",
         "currency": "USD",
         "price": 85.59,
-        "pe": 5.2477007,
+        "pe": 5.472506,
         "forwardPe": 2.412378,
         "salesGrowth": 3.779,
         "marketCap": 97428365312,
@@ -2697,11 +2697,11 @@
         "currency": "USD",
         "price": 756.75,
         "pe": 10.180949,
-        "forwardPe": 3.716985,
+        "forwardPe": 3.7257898,
         "salesGrowth": 3.793,
         "marketCap": 858861535232,
         "timestamp": 1797022801000,
-        "score": 102.04507147594084
+        "score": 101.8039181920569
       },
       {
         "symbol": "SMCI",
@@ -2732,12 +2732,12 @@
         "name": "Pinnacle Financial Partners, Inc.",
         "currency": "USD",
         "price": 84.65,
-        "pe": 12.024148,
-        "forwardPe": 7.2766876,
+        "pe": 11.331995,
+        "forwardPe": 7.274787,
         "salesGrowth": 1.395,
         "marketCap": 12792437760,
         "timestamp": 1797022803000,
-        "score": 19.170810630924983
+        "score": 19.175819168313794
       },
       {
         "symbol": "NVDA",
@@ -2745,11 +2745,11 @@
         "currency": "USD",
         "price": 127.53,
         "pe": 13.6981735,
-        "forwardPe": 7.658668,
+        "forwardPe": 7.6634364,
         "salesGrowth": 1.032,
         "marketCap": 3060719943680,
         "timestamp": 1797022800000,
-        "score": 13.474928016203341
+        "score": 13.466543546965433
       },
       {
         "symbol": "DELL",
@@ -2802,8 +2802,8 @@
     ]
   },
   "checked": 5424,
-  "failed": 0,
-  "updatedAt": 1797155852785,
+  "failed": 2,
+  "updatedAt": 1797243553908,
   "market": "us",
   "universe": "US exchange-listed equities from Nasdaq Trader; excludes OTC, funds, preferred shares, warrants, rights and units.",
   "scan": {
@@ -2811,10 +2811,10 @@
     "processed": 5424,
     "eligible": 628,
     "excluded": 3171,
-    "missing": 1625,
-    "failed": 0,
-    "startedAt": 1797155320164,
-    "directoryAt": 1797155320164,
+    "missing": 1623,
+    "failed": 2,
+    "startedAt": 1797243084540,
+    "directoryAt": 1797243084540,
     "sources": [
       "https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt",
       "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt"
