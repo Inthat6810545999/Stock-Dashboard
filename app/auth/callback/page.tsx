@@ -21,7 +21,6 @@ function exchangeCodeOnce(code:string,supabase:NonNullable<ReturnType<typeof get
 export default function AuthCallbackPage(){
   const router=useRouter();
   const [error,setError]=useState('');
-  const [googleRedirect,setGoogleRedirect]=useState(false);
 
   useEffect(()=>{
     let active=true;
@@ -31,10 +30,8 @@ export default function AuthCallbackPage(){
 
     async function finish(){
       const params=new URLSearchParams(window.location.search);
-      const fromGoogle=params.has('google_redirect');
-      if(active)setGoogleRedirect(fromGoogle);
       const providerError=params.get('error_description')||params.get('error');
-      if(providerError){if(active)setError(fromGoogle?'Google sign-in could not be completed. Please try again.':providerError);return}
+      if(providerError){if(active)setError(providerError);return}
 
       const supabase=getSupabaseBrowserClient();
       if(!supabase){if(active)setError('Sign-in is temporarily unavailable. Please try again shortly.');return}
@@ -74,7 +71,7 @@ export default function AuthCallbackPage(){
       <h1>{error?'We couldn’t finish signing you in':'Finishing sign in'}</h1>
       <p className="auth-callback-message">{error||'Your account is being verified securely. This should only take a moment.'}</p>
       {!error&&<div className="auth-callback-progress"><span/><i/></div>}
-      {error&&<div className="auth-callback-actions"><Link className="auth-callback-primary" href={googleRedirect?'/login?google_retry=1':'/login'}><RefreshCw size={16}/> Try signing in again</Link><Link className="auth-callback-secondary" href="/"><ArrowLeft size={16}/> Back to TOPPICKSTOCK</Link></div>}
+      {error&&<div className="auth-callback-actions"><Link className="auth-callback-primary" href="/login"><RefreshCw size={16}/> Try signing in again</Link><Link className="auth-callback-secondary" href="/"><ArrowLeft size={16}/> Back to TOPPICKSTOCK</Link></div>}
       {!error&&<p className="auth-callback-footnote"><Check size={13}/> Your password stays with your sign-in provider</p>}
     </section>
     <p className="auth-callback-legal">TOPPICKSTOCK <span>·</span> A brighter market perspective</p>
