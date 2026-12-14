@@ -23,6 +23,23 @@ export async function POST(request:NextRequest){
   const input=await request.json().catch(()=>null);
   const body=input&&typeof input==='object'?input as Record<string,unknown>:null;
   if(body?.action==='start'){
+    const turnstileSecret=process.env.TURNSTILE_SECRET_KEY;
+    if(process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY||turnstileSecret){
+      if(!turnstileSecret)return json({},500);
+      if(typeof body.captchaToken!=='string'||!body.captchaToken||body.captchaToken.length>2048)return json({},400);
+      try{
+        const verification=await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify',{
+          method:'POST',body:new URLSearchParams({secret:turnstileSecret,response:body.captchaToken}),
+          cache:'no-store',signal:AbortSignal.timeout(8000),
+        });
+        const result=verification.ok?await verification.json():null;
+        if(!result||typeof result!=='object'||!('success' in result)||result.success!==true||
+          !('hostname' in result)||result.hostname!==new URL(origin).hostname||
+          !('action' in result)||result.action!=='google_sign_in')return json({},422);
+      }catch{
+        return json({},502);
+      }
+    }
     const state='google.'+randomValue();
     const verifier=randomValue();
     const nonce=randomValue();

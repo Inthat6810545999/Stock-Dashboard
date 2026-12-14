@@ -1,6 +1,7 @@
 'use client';
 import {useCallback,useRef,useState} from 'react';
 import Link from 'next/link';
+import {Turnstile,type TurnstileInstance} from '@marsidev/react-turnstile';
 import {useRouter} from 'next/navigation';
 import {ArrowLeft,CheckCircle2,CircleAlert} from 'lucide-react';
 import {policyVersion} from '@/lib/legal';
@@ -11,6 +12,9 @@ function GoogleMark(){return <svg aria-hidden="true" viewBox="0 0 48 48" width="
 
 export function AuthCard({mode}:{mode:'login'|'signup'}){
   const router=useRouter();
+  const siteKey=process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY;
+  const turnstile=useRef<TurnstileInstance>(null);
+  const [captchaToken,setCaptchaToken]=useState('');
   const [useGoogleIdentity,setUseGoogleIdentity]=useState(false);
   const signup=mode==='signup';
   const passwordInput=useRef<HTMLInputElement>(null);
@@ -35,14 +39,14 @@ export function AuthCard({mode}:{mode:'login'|'signup'}){
     setBusy(true);setError('');
     try{
       const response=await fetch('/api/auth/google',{
-        method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'start'}),
+        method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'start',captchaToken}),
       });
-      if(response.status===503||response.status===403){setUseGoogleIdentity(true);return}
+      if(!siteKey&&(response.status===503||response.status===403)){setUseGoogleIdentity(true);return}
       if(!response.ok)throw new Error('Google sign-in is unavailable');
       const payload=await response.json();
       if(!payload||typeof payload!=='object'||!('url' in payload)||typeof payload.url!=='string')throw new Error('Google sign-in is unavailable');
       window.location.assign(payload.url);
-    }catch{googleError()}
+    }catch{googleError();setCaptchaToken('');turnstile.current?.reset()}
     finally{setBusy(false)}
   }
   async function continueWithEmail(){
@@ -76,9 +80,12 @@ export function AuthCard({mode}:{mode:'login'|'signup'}){
     <Link className="login-brand" href="/">✦ <span>TOPPICKSTOCK</span></Link>
     <h1>{signup?'Create your TOPPICKSTOCK account':'Log in to TOPPICKSTOCK'}</h1>
     <p className="login-subtitle">{signup?'Create an account to save your watchlist and access it anywhere.':'Save your watchlist and access it anywhere.'}</p>
+    {siteKey&&!useGoogleIdentity&&<Turnstile ref={turnstile} siteKey={siteKey}
+      options={{action:'google_sign_in',appearance:'interaction-only'}}
+      onSuccess={setCaptchaToken} onExpire={()=>setCaptchaToken('')} onError={()=>{setCaptchaToken('');googleError()}}/>}
     {useGoogleIdentity
       ? <GoogleIdentityButton onCredential={continueWithGoogle} onError={googleError}/>
-      : <button type="button" className="google-login" onClick={startGoogleSignIn} disabled={busy}><GoogleMark/>Continue with Google</button>}
+      : <button type="button" className="google-login" onClick={startGoogleSignIn} disabled={busy||Boolean(siteKey&&!captchaToken)}><GoogleMark/>Continue with Google</button>}
     <div className="login-divider"><span>or</span></div>
     <form onSubmit={handleEmailSubmit}>
       <label className="sr-only" htmlFor="auth-email">Email address</label>
