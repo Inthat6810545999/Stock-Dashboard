@@ -209,7 +209,7 @@
       "currency": "THB",
       "price": 0.16,
       "previousClose": 0.14,
-      "timestamp": 1797222840000,
+      "timestamp": 1797223426000,
       "percent": 14.28571428571428
     },
     {
@@ -218,7 +218,7 @@
       "currency": "THB",
       "price": 0.09,
       "previousClose": 0.08,
-      "timestamp": 1797222747000,
+      "timestamp": 1797223031000,
       "percent": 12.5
     }
   ],
@@ -301,7 +301,7 @@
       "currency": "THB",
       "price": 0.16,
       "previousClose": 0.14,
-      "timestamp": 1797222840000,
+      "timestamp": 1797223426000,
       "percent": 14.28571428571428
     },
     {
@@ -310,8 +310,17 @@
       "currency": "THB",
       "price": 0.09,
       "previousClose": 0.08,
-      "timestamp": 1797222747000,
+      "timestamp": 1797223031000,
       "percent": 12.5
+    },
+    {
+      "symbol": "MONO.BK",
+      "name": "Mono Next Public Company Limited",
+      "currency": "THB",
+      "price": 0.37,
+      "previousClose": 0.33,
+      "timestamp": 1797223497000,
+      "percent": 12.12121212121211
     },
     {
       "symbol": "AJA.BK",
@@ -350,15 +359,6 @@
       "percent": 9.090909090909083
     },
     {
-      "symbol": "MONO.BK",
-      "name": "Mono Next Public Company Limited",
-      "currency": "THB",
-      "price": 0.36,
-      "previousClose": 0.33,
-      "timestamp": 1797222867000,
-      "percent": 9.090909090909083
-    },
-    {
       "symbol": "SUPER.BK",
       "name": "Super Energy Corporation Public Company Limited",
       "currency": "THB",
@@ -368,21 +368,12 @@
       "percent": 9.090909090909083
     },
     {
-      "symbol": "STX.BK",
-      "name": "Stone One Public Company Limited",
-      "currency": "THB",
-      "price": 0.64,
-      "previousClose": 0.59,
-      "timestamp": 1797222659000,
-      "percent": 8.47457627118644
-    },
-    {
       "symbol": "RS.BK",
       "name": "RS Public Company Limited",
       "currency": "THB",
       "price": 0.13,
       "previousClose": 0.12,
-      "timestamp": 1797222133000,
+      "timestamp": 1797223428000,
       "percent": 8.333333333333348
     },
     {
@@ -391,7 +382,7 @@
       "currency": "THB",
       "price": 0.13,
       "previousClose": 0.12,
-      "timestamp": 1797219728000,
+      "timestamp": 1797223449000,
       "percent": 8.333333333333348
     },
     {
@@ -400,7 +391,7 @@
       "currency": "THB",
       "price": 0.54,
       "previousClose": 0.5,
-      "timestamp": 1797222796000,
+      "timestamp": 1797223286000,
       "percent": 8.000000000000007
     },
     {
@@ -413,13 +404,13 @@
       "percent": 7.8947368421052655
     },
     {
-      "symbol": "DCON.BK",
-      "name": "Dcon Products Public Company Limited",
+      "symbol": "MGC.BK",
+      "name": "Millennium Group Corporation (Asia) Public Company Limited",
       "currency": "THB",
-      "price": 0.15,
-      "previousClose": 0.14,
-      "timestamp": 1797220933000,
-      "percent": 7.14285714285714
+      "price": 6.44,
+      "previousClose": 6,
+      "timestamp": 1797223466000,
+      "percent": 7.333333333333347
     },
     {
       "symbol": "FANCY.BK",
@@ -436,26 +427,17 @@
       "currency": "THB",
       "price": 0.61,
       "previousClose": 0.57,
-      "timestamp": 1797222825000,
+      "timestamp": 1797223531000,
       "percent": 7.017543859649122
     },
     {
-      "symbol": "CNT.BK",
-      "name": "Christiani & Nielsen (Thai) Public Company Limited",
+      "symbol": "STX.BK",
+      "name": "Stone One Public Company Limited",
       "currency": "THB",
-      "price": 1.83,
-      "previousClose": 1.71,
-      "timestamp": 1797222898000,
-      "percent": 7.017543859649122
-    },
-    {
-      "symbol": "MGC.BK",
-      "name": "Millennium Group Corporation (Asia) Public Company Limited",
-      "currency": "THB",
-      "price": 6.42,
-      "previousClose": 6,
-      "timestamp": 1797222702000,
-      "percent": 7.000000000000006
+      "price": 0.63,
+      "previousClose": 0.59,
+      "timestamp": 1797223455000,
+      "percent": 6.779661016949157
     },
     {
       "symbol": "B52.BK",
@@ -492,22 +474,40 @@
       "previousClose": 0.17,
       "timestamp": 1797221721000,
       "percent": 5.88235294117645
+    },
+    {
+      "symbol": "CNT.BK",
+      "name": "Christiani & Nielsen (Thai) Public Company Limited",
+      "currency": "THB",
+      "price": 1.81,
+      "previousClose": 1.71,
+      "timestamp": 1797223482000,
+      "percent": 5.84795321637428
+    },
+    {
+      "symbol": "NV.BK",
+      "name": "Nova Organic Public Company Limited",
+      "currency": "THB",
+      "price": 0.56,
+      "previousClose": 0.53,
+      "timestamp": 1797223502000,
+      "percent": 5.660377358490565
     }
   ],
   "todayScan": {
     "total": 862,
     "processed": 862,
-    "eligible": 768,
-    "missing": 94,
+    "eligible": 772,
+    "missing": 90,
     "failed": 0,
     "status": "complete",
     "source": "Yahoo Finance · full SET/mai universe",
     "priceBasis": "regular-session price vs previous regular-session close",
     "sessionDate": "2026-12-14",
-    "scheduledSlot": "2026-12-14T12:05[Asia/Bangkok]",
-    "updatedAt": 1797224737828
+    "scheduledSlot": "2026-12-14T12:15[Asia/Bangkok]",
+    "updatedAt": 1797225343286
   },
-  "todayGainersUpdatedAt": 1797224737828,
+  "todayGainersUpdatedAt": 1797225343286,
   "items": [
     {
       "symbol": "INSET.BK",
