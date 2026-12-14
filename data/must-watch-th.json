@@ -204,6 +204,15 @@
       "percent": 19.20529801324504
     },
     {
+      "symbol": "TPOLY.BK",
+      "name": "Thai Polycons Public Company Limited",
+      "currency": "THB",
+      "price": 0.07,
+      "previousClose": 0.06,
+      "timestamp": 1797221948000,
+      "percent": 16.666666666666675
+    },
+    {
       "symbol": "AFC.BK",
       "name": "Asia Fiber Public Company Limited",
       "currency": "THB",
@@ -211,15 +220,6 @@
       "previousClose": 3.74,
       "timestamp": 1797221176000,
       "percent": 16.042780748663098
-    },
-    {
-      "symbol": "BTW.BK",
-      "name": "BT Wealth Industries Public Company Limited",
-      "currency": "THB",
-      "price": 0.09,
-      "previousClose": 0.08,
-      "timestamp": 1797220935000,
-      "percent": 12.5
     }
   ],
   "todayCandidates": [
@@ -296,6 +296,15 @@
       "percent": 19.20529801324504
     },
     {
+      "symbol": "TPOLY.BK",
+      "name": "Thai Polycons Public Company Limited",
+      "currency": "THB",
+      "price": 0.07,
+      "previousClose": 0.06,
+      "timestamp": 1797221948000,
+      "percent": 16.666666666666675
+    },
+    {
       "symbol": "AFC.BK",
       "name": "Asia Fiber Public Company Limited",
       "currency": "THB",
@@ -310,7 +319,7 @@
       "currency": "THB",
       "price": 0.09,
       "previousClose": 0.08,
-      "timestamp": 1797220935000,
+      "timestamp": 1797222088000,
       "percent": 12.5
     },
     {
@@ -337,7 +346,7 @@
       "currency": "THB",
       "price": 0.59,
       "previousClose": 0.54,
-      "timestamp": 1797221572000,
+      "timestamp": 1797222218000,
       "percent": 9.259259259259256
     },
     {
@@ -359,12 +368,21 @@
       "percent": 9.090909090909083
     },
     {
+      "symbol": "SUPER.BK",
+      "name": "Super Energy Corporation Public Company Limited",
+      "currency": "THB",
+      "price": 0.12,
+      "previousClose": 0.11,
+      "timestamp": 1797221999000,
+      "percent": 9.090909090909083
+    },
+    {
       "symbol": "RS.BK",
       "name": "RS Public Company Limited",
       "currency": "THB",
       "price": 0.13,
       "previousClose": 0.12,
-      "timestamp": 1797220714000,
+      "timestamp": 1797222133000,
       "percent": 8.333333333333348
     },
     {
@@ -382,7 +400,7 @@
       "currency": "THB",
       "price": 0.54,
       "previousClose": 0.5,
-      "timestamp": 1797221742000,
+      "timestamp": 1797222267000,
       "percent": 8.000000000000007
     },
     {
@@ -400,7 +418,7 @@
       "currency": "THB",
       "price": 1.01,
       "previousClose": 0.94,
-      "timestamp": 1797221393000,
+      "timestamp": 1797221974000,
       "percent": 7.446808510638303
     },
     {
@@ -409,7 +427,7 @@
       "currency": "THB",
       "price": 6.44,
       "previousClose": 6,
-      "timestamp": 1797221719000,
+      "timestamp": 1797222329000,
       "percent": 7.333333333333347
     },
     {
@@ -418,7 +436,7 @@
       "currency": "THB",
       "price": 0.15,
       "previousClose": 0.14,
-      "timestamp": 1797221707000,
+      "timestamp": 1797222226000,
       "percent": 7.14285714285714
     },
     {
@@ -445,7 +463,7 @@
       "currency": "THB",
       "price": 0.61,
       "previousClose": 0.57,
-      "timestamp": 1797221659000,
+      "timestamp": 1797222305000,
       "percent": 7.017543859649122
     },
     {
@@ -454,7 +472,7 @@
       "currency": "THB",
       "price": 0.63,
       "previousClose": 0.59,
-      "timestamp": 1797221718000,
+      "timestamp": 1797222317000,
       "percent": 6.779661016949157
     },
     {
@@ -467,47 +485,29 @@
       "percent": 6.666666666666665
     },
     {
-      "symbol": "CNT.BK",
-      "name": "Christiani & Nielsen (Thai) Public Company Limited",
+      "symbol": "MONO.BK",
+      "name": "Mono Next Public Company Limited",
       "currency": "THB",
-      "price": 1.82,
-      "previousClose": 1.71,
-      "timestamp": 1797221726000,
-      "percent": 6.432748538011701
-    },
-    {
-      "symbol": "PERM.BK",
-      "name": "Permsin Steel Works Public Company Limited",
-      "currency": "THB",
-      "price": 0.18,
-      "previousClose": 0.17,
-      "timestamp": 1797221721000,
-      "percent": 5.88235294117645
-    },
-    {
-      "symbol": "CRD.BK",
-      "name": "Chiangmai Rimdoi Public Company Limited",
-      "currency": "THB",
-      "price": 0.37,
-      "previousClose": 0.35,
-      "timestamp": 1797221056000,
-      "percent": 5.714285714285716
+      "price": 0.35,
+      "previousClose": 0.33,
+      "timestamp": 1797222281000,
+      "percent": 6.060606060606055
     }
   ],
   "todayScan": {
     "total": 862,
     "processed": 862,
-    "eligible": 754,
-    "missing": 108,
+    "eligible": 762,
+    "missing": 100,
     "failed": 0,
     "status": "complete",
     "source": "Yahoo Finance · full SET/mai universe",
     "priceBasis": "regular-session price vs previous regular-session close",
     "sessionDate": "2026-12-14",
-    "scheduledSlot": "2026-12-14T11:45[Asia/Bangkok]",
-    "updatedAt": 1797223545941
+    "scheduledSlot": "2026-12-14T11:55[Asia/Bangkok]",
+    "updatedAt": 1797224138609
   },
-  "todayGainersUpdatedAt": 1797223545941,
+  "todayGainersUpdatedAt": 1797224138609,
   "items": [
     {
       "symbol": "INSET.BK",
