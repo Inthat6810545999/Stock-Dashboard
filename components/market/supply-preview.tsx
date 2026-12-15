@@ -1,4 +1,5 @@
 'use client';
+import {JournalLoading} from '@/components/ui/journal-loading';
 
 import {useEffect, useRef, useState} from 'react';
 import {ArrowRight, Check, Crown, LockKeyhole, Plus, RotateCcw, Search, X} from 'lucide-react';
@@ -37,7 +38,7 @@ export default function SupplyPreview({account,language,demo=false,...props}:Pro
     reveal();
     return ()=>observer.disconnect();
   },[state]);
-  if (!state) return <p role="status">Loading board…</p>;
+  if (!state) return <JournalLoading fill>Loading board…</JournalLoading>;
   const p=state, {selected,premium,used}=p;
   const picks=board(p);
   const full=!premium && used.length>=maxPicks;

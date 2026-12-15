@@ -1,10 +1,11 @@
 'use client';
+import {LoadingMark} from '@/components/ui/journal-loading';
 
 import {useEffect,useState} from 'react';
 import Link from 'next/link';
 import {afterLogin} from '@/lib/billing/return-path';
 import {useRouter} from 'next/navigation';
-import {ArrowLeft,Check,Compass,RefreshCw,Stars} from 'lucide-react';
+import {ArrowLeft,Check,Compass,RefreshCw} from 'lucide-react';
 import {getSupabaseBrowserClient} from '@/lib/supabase-browser';
 import {CompassMark} from '@/components/market/journal-art';
 import './callback.css';
@@ -79,12 +80,11 @@ export default function AuthCallbackPage(){
     <section className="auth-callback-card" aria-live="polite" aria-busy={!error}>
       <Link className="auth-callback-brand" href="/" aria-label="TOPPICKSTOCK home"><CompassMark/><span>TOPPICKSTOCK</span></Link>
       <div className={`auth-callback-symbol${error?' is-error':''}`} aria-hidden="true">
-        {error?<Compass size={27}/>:<><span className="auth-callback-spinner"/><Stars className="auth-callback-sparkle" size={17}/></>}
+        {error?<Compass size={27}/>:<LoadingMark/>}
       </div>
       <p className="auth-callback-eyebrow">{error?'ACCOUNT ACCESS':'SECURE SIGN IN'}</p>
       <h1>{error?'We couldn’t finish signing you in':'Finishing sign in'}</h1>
       <p className="auth-callback-message">{error||'Your account is being verified securely. This should only take a moment.'}</p>
-      {!error&&<div className="auth-callback-progress"><span/><i/></div>}
       {error&&<div className="auth-callback-actions"><Link className="auth-callback-primary" href="/login"><RefreshCw size={16}/> Try signing in again</Link><Link className="auth-callback-secondary" href="/"><ArrowLeft size={16}/> Back to TOPPICKSTOCK</Link></div>}
       {!error&&<p className="auth-callback-footnote"><Check size={13}/> Your password stays with your sign-in provider</p>}
     </section>

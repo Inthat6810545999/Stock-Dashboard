@@ -1,4 +1,5 @@
 'use client';
+import {LoadingMark} from '@/components/ui/journal-loading';
 import {useCallback,useRef,useState} from 'react';
 import Link from 'next/link';
 import {Turnstile,type TurnstileInstance} from '@marsidev/react-turnstile';
@@ -93,7 +94,7 @@ export function AuthCard({mode}:{mode:'login'|'signup'}){
       <input id="auth-email" type="email" autoComplete="email" placeholder="Enter your email" required value={email} readOnly={passwordStep} onChange={e=>setEmail(e.target.value)}/>
       {passwordStep&&<><button type="button" className="auth-method-toggle auth-change-email" disabled={busy} onClick={()=>{setPasswordStep(false);setPassword('');setPasswordError('');setError('');setMessage('')}}>Change email</button><label className="sr-only" htmlFor="auth-password">Password</label><input ref={passwordInput} id="auth-password" type="password" autoComplete="current-password" placeholder="Enter your password" autoFocus required value={password} aria-invalid={Boolean(passwordError)} aria-describedby={passwordError?'auth-password-error':undefined} onChange={e=>{setPassword(e.target.value);setPasswordError('')}}/>{passwordError&&<div id="auth-password-error" className="login-error login-error--password" role="alert"><CircleAlert size={19} aria-hidden="true"/><span>{passwordError}</span></div>}</>}
       {!signup&&<label className="remember-me"><input className="remember-me-input" type="checkbox" checked={rememberMe} onChange={e=>{setRememberMe(e.target.checked);setRememberMePreference(e.target.checked)}}/>Remember me</label>}
-      <button className="email-login" disabled={busy||!email.trim()||(passwordStep&&!password)}>{busy?'Please wait…':signup?'Create account with email':passwordStep?'Log in':'Continue'}</button>
+      <button className="email-login" disabled={busy||!email.trim()||(passwordStep&&!password)}>{busy?<><LoadingMark inline/> Please wait…</>:signup?'Create account with email':passwordStep?'Log in':'Continue'}</button>
     </form>
     {passwordStep&&<button type="button" className="auth-method-toggle" disabled={busy} onClick={()=>void continueWithEmail()}>Email me a sign-in link instead</button>}
     <p className="auth-policy">By continuing, you agree to the <Link href="/terms">Terms</Link> and acknowledge the <Link href="/privacy">Privacy notice</Link>. Optional analytics is your choice.</p>

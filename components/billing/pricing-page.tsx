@@ -1,4 +1,5 @@
 'use client';
+import {LoadingMark} from '@/components/ui/journal-loading';
 
 import {useEffect,useState} from 'react';
 import Link from 'next/link';
@@ -87,7 +88,7 @@ export function PricingPage({premiumRequired}:{premiumRequired:boolean}){
    <article className="pricing-card pricing-card--featured"><div className="pricing-recommended">TOPPICKSTOCK PREMIUM</div><div className="pricing-card-heading"><div><p className="pricing-card-label">SELECTED PLAN</p><h2>Premium</h2><p>Full stock research tools</p></div></div><div className="pricing-amount"><strong>฿{cycle==='monthly'?amount.toLocaleString('en-US'):yearlyMonthly}</strong><span>/{cycle==='monthly'?'month':'month, billed yearly'}</span></div><p className="pricing-summary">{cycle==='yearly'?`฿${membershipPlans.yearly.amountThb.toLocaleString('en-US')} charged once per year.`:`฿${membershipPlans.monthly.amountThb.toLocaleString('en-US')} charged each month.`}</p><ul><li><Check/>Full Must Watch market rankings</li><li><Check/>ToppickAI standard and deep analysis</li><li><Check/>Full AI Ecosystem and company links</li><li><Check/>Manage or cancel membership from Settings</li></ul><p className="pricing-benefit-note">Membership renews automatically until canceled. <Link href="/terms">Read payment and cancellation terms</Link>.</p>
     <button className="pricing-primary" disabled={loading||busy||(signedIn&&!manage&&!available)}
       onClick={choosePlan}>
-      {loading?'Checking membership…':busy?'Opening secure checkout…':manage?'Manage membership'
+      {(loading||busy)&&<LoadingMark inline/>} {loading?'Checking membership…':busy?'Opening secure checkout…':manage?'Manage membership'
         :!signedIn?'Log in to view plans':available?'Choose membership':'Checkout unavailable'}
     </button>
     {available&&state?.testMode&&<p className="pricing-coming">Stripe Test mode · Use a test card only.</p>}

@@ -1,4 +1,5 @@
 'use client';
+import {JournalLoading} from '@/components/ui/journal-loading';
 
 import type {WatchResult} from '@/lib/must-watch';
 import us from '@/data/must-watch-us.json';
@@ -17,7 +18,7 @@ function snapshot(market:'us'|'th'):WatchResult {
 
 export default function MustWatchPreview({account,...props}:WatchProps & {account:string}){
   const [plan,setPlan]=useLocalPlan(account);
-  if(!plan)return <p role="status">Loading Must Watch…</p>;
+  if(!plan)return <JournalLoading fill>Loading Must Watch…</JournalLoading>;
   const selectPlan=(premium:boolean)=>setPlan(changePlan(plan,premium));
   return <FreeMustWatch {...props} demo={{
     premium:plan.premium, snapshot, upgrade:()=>selectPlan(true),
