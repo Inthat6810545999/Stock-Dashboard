@@ -1,7 +1,7 @@
 'use client';
 
 import {useState} from 'react';
-import {ArrowRight,Crown,LockKeyhole} from 'lucide-react';
+import {ArrowRight,Crown} from 'lucide-react';
 import {Dialog,DialogContent,DialogDescription,DialogTitle} from '@/components/ui/dialog';
 import {membershipPlans} from '@/lib/billing/plans';
 import {changePlan} from '@/lib/supply-preview';
@@ -11,7 +11,7 @@ import us from '@/data/must-watch-us.json';
 import th from '@/data/must-watch-th.json';
 import {PlanSwitch,useLocalPlan} from './local-preview';
 import {RankingsMustWatch,type WatchProps,type WatchPreview} from './must-watch';
-import './must-watch-preview.css';
+import {LockedPick,labels} from './locked-pick';
 
 // Local demo uses the same checked-in scans as the local server.
 // The normal Must Watch API still requires a session and checks membership.
@@ -20,28 +20,7 @@ function snapshot(market:'us'|'th'):WatchResult {
   return {...result,stale:!result.updatedAt||Date.now()-result.updatedAt>36*3600000} as WatchResult;
 }
 
-const labels={
-  en:{daily:'Change from previous close',annual:'Past 1 year · Price return',growth:'Sales growth · YoY'},
-  th:{daily:'เทียบกับราคาปิดก่อนหน้า',annual:'ผลตอบแทนราคา 1 ปี',growth:'ยอดขายเติบโตเทียบปีก่อน'},
-};
 
-function LockedPick({item,language,open}:{item:RankPreview;language:'en'|'th';open:()=>void}){
-  const {rank,kind,percent}=item;
-  const metric=labels[language][kind];
-  const unlock=language==='th'?'ปลดล็อกหุ้น':'Unlock stock';
-  return <article className="watch-pick gainer-pick mw-locked" style={{animationDelay:rank*35+'ms'}}>
-    <div className="pick-title">
-      <span className="pick-rank">{String(rank).padStart(2,'0')}</span>
-      <span className="mw-mask" aria-hidden="true"><i/><i/><i/></span>
-      <LockKeyhole className="mw-lock-icon" size={16} aria-hidden="true"/>
-    </div>
-    <div className="gainer-return positive">{percent}<small>{metric}</small></div>
-    <div className="mw-hidden-prices" aria-hidden="true"><i/><i/></div>
-    <button className="mw-unlock" aria-label={`${unlock} #${rank} · ${metric} · ${percent}`} onClick={open}>
-      <LockKeyhole size={13}/>{unlock}
-    </button>
-  </article>;
-}
 
 type Prompt={item:RankPreview}|{apply:()=>void};
 

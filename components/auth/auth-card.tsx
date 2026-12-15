@@ -2,6 +2,7 @@
 import {useCallback,useRef,useState} from 'react';
 import Link from 'next/link';
 import {Turnstile,type TurnstileInstance} from '@marsidev/react-turnstile';
+import {afterLogin} from '@/lib/billing/return-path';
 import {useRouter} from 'next/navigation';
 import {ArrowLeft,CheckCircle2,CircleAlert} from 'lucide-react';
 import {policyVersion} from '@/lib/legal';
@@ -29,7 +30,7 @@ export function AuthCard({mode}:{mode:'login'|'signup'}){
     try{
       const {error}=await supabase.auth.signInWithIdToken({provider:'google',token,nonce});
       if(error)setError(error.status===429?'Too many attempts. Please wait before trying again.':'Google sign-in could not be completed. Please continue with email.');
-      else router.replace('/');
+      else router.replace(afterLogin());
     }catch{
       setError('Google sign-in could not be completed. Please continue with email.');
     }finally{setBusy(false)}
@@ -66,7 +67,7 @@ export function AuthCard({mode}:{mode:'login'|'signup'}){
     try{
       const {error}=await supabase.auth.signInWithPassword({email:email.trim(),password});
       if(error){setPasswordError(error.status===429?'Too many attempts. Please wait before trying again.':'Incorrect email or password. Please check your details and try again.');passwordInput.current?.focus();return}
-      router.replace('/');
+      router.replace(afterLogin());
     }catch{setPasswordError('Sign-in could not be completed. Please try again.');passwordInput.current?.focus()}
     finally{setBusy(false)}
   }

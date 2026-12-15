@@ -27,7 +27,11 @@ test('public SEO contract against the running local app', { skip: !local }, asyn
     assert.deepEqual(tags(head, 'link').filter(({ rel }) => rel === 'canonical').map(({ href }) => new URL(href).href),
       [new URL(path, canonicalOrigin).href], path);
 
+    assert.ok(tags(head, 'meta').some(tag => tag.property === 'og:url' &&
+      new URL(tag.content).href === new URL(path, canonicalOrigin).href));
     if (path === '/') {
+      assert.match(html, /application\/ld\+json/);
+      assert.ok(tags(html, 'a').some(tag => tag.href === '/pricing'));
       for (const href of Object.values(paths)) assert.ok(tags(html, 'a').some((tag) => tag.href === href), href);
     }
   }
@@ -50,6 +54,7 @@ test('public SEO contract against the running local app', { skip: !local }, asyn
     Object.fromEntries(Object.entries(paths).map(([key, value]) => [key, new URL(value, canonicalOrigin).href])));
     assert.ok(tags(html, 'a').some(({ href, hreflang }) => href === paths[other] && hreflang === other));
     assert.ok(tags(html, 'a').some(({ href }) => href === '/data-methodology'));
+    assert.ok(tags(html, 'a').some(tag => tag.href === '/pricing'));
     const article = (document) => document.match(/<article\b[^>]*>(.*?)<\/article>/s)?.[1];
     assert.ok(article(html));
     assert.equal(article(html), article(bot));

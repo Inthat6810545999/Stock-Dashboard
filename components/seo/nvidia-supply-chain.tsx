@@ -61,6 +61,8 @@ export function NvidiaSupplyChain({ language }: { language: NvidiaLanguage }) {
     <main className={styles.page}>
       <div className={styles.container}>
         <header className={styles.header}>
+          {/* Full navigation restores the dashboard language runtime from the root layout. */}
+          {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
           <a href="/">TOPPICKSTOCK</a>
           <a href={nvidiaPaths[alternate]} hrefLang={alternate} lang={alternate}>
             {content.switchLanguage}
@@ -87,6 +89,9 @@ export function NvidiaSupplyChain({ language }: { language: NvidiaLanguage }) {
             <p><a href={source} hrefLang="en">{content.announcement}</a> · <time dateTime="2024-03-18">{content.date}</time></p>
             <p><a href="/data-methodology" hrefLang="en">{content.methodology}</a></p>
           </section>
+          <p><a href="/pricing">{language === 'th' ? 'เปรียบเทียบแพ็กเกจ Free และ Premium' : 'Compare Free and Premium research tools'}</a></p>
+          {/* Full navigation restores the dashboard language runtime from the root layout. */}
+          {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
           <a className={styles.cta} href="/">{content.dashboard}</a>
         </article>
       </div>

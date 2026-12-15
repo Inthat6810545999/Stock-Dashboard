@@ -8,4 +8,4 @@ export const metadata = publicMetadata(
   "Compare TOPPICKSTOCK Free and Premium plans and see which stock research and watchlist features each plan includes.",
 );
 
-export default function Page(){return <PricingPage/>}
+export default function Page(){return <PricingPage premiumRequired={process.env.BILLING_PREMIUM_ACCESS_ENABLED === 'true'}/>}

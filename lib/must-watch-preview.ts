@@ -13,3 +13,7 @@ export function rankPreview(premium:boolean,index:number,kind:RankKind,value:num
     : '—';
   return {rank:index+1,kind,percent};
 }
+
+export function lockedGainers(rows: readonly {percent:number}[]) {
+  return rows.slice(0, 5).map((row, index) => rankPreview(false, index, 'daily', row.percent));
+}

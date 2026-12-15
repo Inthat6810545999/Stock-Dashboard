@@ -2,6 +2,7 @@
 
 import {useEffect,useState} from 'react';
 import Link from 'next/link';
+import {afterLogin} from '@/lib/billing/return-path';
 import {useRouter} from 'next/navigation';
 import {ArrowLeft,Check,Compass,RefreshCw,Stars} from 'lucide-react';
 import {getSupabaseBrowserClient} from '@/lib/supabase-browser';
@@ -52,7 +53,7 @@ export default function AuthCallbackPage(){
       const code=params.get('code');
       if(!code){
         const {data}=await supabase.auth.getSession();
-        if(active&&data.session)router.replace('/');
+        if(active&&data.session)router.replace(afterLogin());
         else if(active)setError('The sign-in link is missing or has expired. Please start again.');
         return;
       }
@@ -61,11 +62,11 @@ export default function AuthCallbackPage(){
       if(!active)return;
       if(exchangeError){
         const {data}=await supabase.auth.getSession();
-        if(data.session)router.replace('/');
+        if(data.session)router.replace(afterLogin());
         else setError(exchangeError);
         return;
       }
-      router.replace('/');
+      router.replace(afterLogin());
     }
 
     void finish().catch(reason=>{if(active)setError(reason instanceof Error?reason.message:'We could not complete sign-in. Please try again.')}).finally(()=>window.clearTimeout(timeout));

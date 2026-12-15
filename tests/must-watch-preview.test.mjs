@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {rankPreview} from '../lib/must-watch-preview.ts';
+import {lockedGainers,rankPreview} from '../lib/must-watch-preview.ts';
 
 test('only ranks 1–5 are masked in Free across every ranking type',()=>{
   for(const kind of ['daily','annual','growth']){
@@ -22,4 +22,13 @@ test('locked rankings use the same precision and units as open cards',()=>{
   assert.equal(rankPreview(false,4,'growth',3.779).percent,'+377.9%');
   assert.equal(rankPreview(false,0,'growth',0.105).percent,'+10.5%');
   assert.equal(rankPreview(false,0,'daily',NaN).percent,'—');
+});
+
+test('Free API projection strips identities and limits results to five ranks', () => {
+  const rows = Array.from({length: 8}, (_, index) => ({
+    symbol: 'PRIVATE', name: 'Restricted', percent: 10 - index, price: 123,
+  }));
+  assert.deepEqual(lockedGainers(rows), Array.from({length: 5}, (_, index) => ({
+    rank: index + 1, kind: 'daily', percent: '+' + (10 - index) + '.00%',
+  })));
 });

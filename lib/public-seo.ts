@@ -13,7 +13,16 @@ export const publicPaths = [
 ];
 
 export function publicMetadata(path: string, title: string, description: string): Metadata {
-  return { title, description, alternates: { canonical: new URL(path, siteOrigin) } };
+  const url = new URL(path, siteOrigin).href;
+  return {
+    title, description,
+    alternates: { canonical: url },
+    openGraph: {
+      title, description, url, siteName: 'TOPPICKSTOCK', type: 'website',
+      locale: nvidiaLanguageForPath(path) === 'th' ? 'th_TH' : 'en_US',
+    },
+    twitter: { card: 'summary', title, description },
+  };
 }
 
 export function nvidiaLanguageForPath(path: string): NvidiaLanguage | undefined {
