@@ -164,7 +164,7 @@
       "currency": "THB",
       "price": 0.32,
       "previousClose": 0.25,
-      "timestamp": 1797323230000,
+      "timestamp": 1797324175000,
       "percent": 28.000000000000004
     },
     {
@@ -200,7 +200,7 @@
       "currency": "THB",
       "price": 0.37,
       "previousClose": 0.32,
-      "timestamp": 1797323178000,
+      "timestamp": 1797324244000,
       "percent": 15.625
     },
     {
@@ -256,7 +256,7 @@
       "currency": "THB",
       "price": 0.32,
       "previousClose": 0.25,
-      "timestamp": 1797323230000,
+      "timestamp": 1797324175000,
       "percent": 28.000000000000004
     },
     {
@@ -292,7 +292,7 @@
       "currency": "THB",
       "price": 0.37,
       "previousClose": 0.32,
-      "timestamp": 1797323178000,
+      "timestamp": 1797324244000,
       "percent": 15.625
     },
     {
@@ -314,6 +314,15 @@
       "percent": 9.090909090909083
     },
     {
+      "symbol": "HUMAN.BK",
+      "name": "Humanica Public Company Limited",
+      "currency": "THB",
+      "price": 5.26,
+      "previousClose": 4.9,
+      "timestamp": 1797324321000,
+      "percent": 7.346938775510181
+    },
+    {
       "symbol": "SGF.BK",
       "name": "SGF Capital Public Company Limited",
       "currency": "THB",
@@ -321,15 +330,6 @@
       "previousClose": 0.14,
       "timestamp": 1797323094000,
       "percent": 7.14285714285714
-    },
-    {
-      "symbol": "HUMAN.BK",
-      "name": "Humanica Public Company Limited",
-      "currency": "THB",
-      "price": 5.24,
-      "previousClose": 4.9,
-      "timestamp": 1797323732000,
-      "percent": 6.938775510204076
     },
     {
       "symbol": "B52.BK",
@@ -391,16 +391,16 @@
       "currency": "THB",
       "price": 0.82,
       "previousClose": 0.78,
-      "timestamp": 1797322722000,
+      "timestamp": 1797323848000,
       "percent": 5.12820512820511
     },
     {
-      "symbol": "PTC.BK",
-      "name": "Premier Tank Corporation Public Company Limited",
+      "symbol": "STELLA.BK",
+      "name": "Stella X Public Company Limited",
       "currency": "THB",
-      "price": 0.42,
-      "previousClose": 0.4,
-      "timestamp": 1797318393000,
+      "price": 0.21,
+      "previousClose": 0.2,
+      "timestamp": 1797324179000,
       "percent": 4.999999999999982
     },
     {
@@ -436,7 +436,7 @@
       "currency": "THB",
       "price": 1.57,
       "previousClose": 1.5,
-      "timestamp": 1797323734000,
+      "timestamp": 1797324290000,
       "percent": 4.666666666666663
     },
     {
@@ -445,7 +445,7 @@
       "currency": "THB",
       "price": 20.65,
       "previousClose": 19.75,
-      "timestamp": 1797323743000,
+      "timestamp": 1797324326000,
       "percent": 4.556962025316458
     },
     {
@@ -456,15 +456,6 @@
       "previousClose": 0.22,
       "timestamp": 1797311051000,
       "percent": 4.545454545454541
-    },
-    {
-      "symbol": "ATP30.BK",
-      "name": "ATP 30 Public Company Limited",
-      "currency": "THB",
-      "price": 0.73,
-      "previousClose": 0.7,
-      "timestamp": 1797323560000,
-      "percent": 4.285714285714293
     },
     {
       "symbol": "XPG.BK",
@@ -492,22 +483,31 @@
       "previousClose": 0.25,
       "timestamp": 1797321601000,
       "percent": 4.0000000000000036
+    },
+    {
+      "symbol": "BEAUTY.BK",
+      "name": "Beauty Community Public Company Limited",
+      "currency": "THB",
+      "price": 0.27,
+      "previousClose": 0.26,
+      "timestamp": 1797323879000,
+      "percent": 3.8461538461538547
     }
   ],
   "todayScan": {
     "total": 862,
     "processed": 862,
-    "eligible": 794,
-    "missing": 68,
+    "eligible": 798,
+    "missing": 64,
     "failed": 0,
     "status": "complete",
     "source": "Yahoo Finance · full SET/mai universe",
     "priceBasis": "regular-session price vs previous regular-session close",
     "sessionDate": "2026-12-15",
-    "scheduledSlot": "2026-12-15T16:05[Asia/Bangkok]",
-    "updatedAt": 1797325546978
+    "scheduledSlot": "2026-12-15T16:15[Asia/Bangkok]",
+    "updatedAt": 1797326138407
   },
-  "todayGainersUpdatedAt": 1797325546978,
+  "todayGainersUpdatedAt": 1797326138407,
   "items": [
     {
       "symbol": "INSET.BK",
