@@ -1,5 +1,6 @@
 'use client';
 
+import {JournalLoading} from '@/components/ui/journal-loading';
 import {useCallback,useEffect,useState} from 'react';
 import Link from 'next/link';
 import {getSupabaseBrowserClient} from '@/lib/supabase-browser';
@@ -66,7 +67,7 @@ export function BillingControls({checkoutResult=null}:BillingControlsProps){
   }catch(e){setError(e instanceof Error?e.message:'The secure billing page is unavailable.');setBusy('')}
  }
 
- if(loading)return <p role="status">Loading membership status…</p>;
+ if(loading)return <JournalLoading>Loading membership status…</JournalLoading>;
  if(!state)return <>{checkoutResult&&notice&&<p role="status">{notice}</p>}<p>View your plan, renewal and cancellation details here. Signing in is required to load private billing information.</p><p><Link href="/login">Sign in</Link></p>{error&&<p role="alert" className="billing-error">{error}</p>}</>;
  const sub=state.subscription;
  const periodEnd=dateLabel(sub?.current_period_end??null);

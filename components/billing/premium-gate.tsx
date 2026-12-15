@@ -1,5 +1,6 @@
 'use client';
 
+import {LoadingMark} from '@/components/ui/journal-loading';
 import {useEffect,useState,type ReactNode} from 'react';
 import Link from 'next/link';
 import {ArrowRight,ChartNoAxesCombined,Compass,LockKeyhole,Sparkles} from 'lucide-react';
@@ -57,7 +58,7 @@ export function PremiumGate({children,feature,language='en'}:{children:ReactNode
   <div className="premium-gate-copy">
    <div className="premium-gate-kicker"><span className="premium-gate-kicker-mark" aria-hidden="true">✦</span> TOPPICKSTOCK <span className="premium-gate-kicker-divider"/> {isThai?'พื้นที่วิจัยหุ้น':'RESEARCH WORKSPACE'}</div>
    <div className="premium-gate-heading"><span className="premium-gate-icon" aria-hidden="true"><Icon size={27} strokeWidth={1.8}/></span><div><p className="premium-gate-feature">{feature}</p><h1 id="premium-gate-title">{isThai?detail.th:detail.en}</h1></div></div>
-   <div className="premium-gate-status" role="status"><span className={state==='loading'?'premium-gate-pulse':'premium-gate-status-icon'} aria-hidden="true">{state==='loading'?null:<LockKeyhole size={16}/>}</span><div><strong>{message}</strong><p>{description}</p></div></div>
+   <div className="premium-gate-status" role="status">{state==='loading'?<LoadingMark/>:<span className="premium-gate-status-icon" aria-hidden="true"><LockKeyhole size={16}/></span>}<div><strong>{message}</strong><p>{description}</p></div></div>
    {action?<Link className="premium-gate-action" href={action.href}>{action.label}<ArrowRight size={18} aria-hidden="true"/></Link>:null}
   </div>
   <div className="premium-gate-art" aria-hidden="true"><div className="premium-gate-orbit premium-gate-orbit-one"/><div className="premium-gate-orbit premium-gate-orbit-two"/><div className="premium-gate-art-core"><Icon size={72} strokeWidth={1.15}/></div><span className="premium-gate-art-star premium-gate-art-star-one">✦</span><span className="premium-gate-art-star premium-gate-art-star-two">✦</span><span className="premium-gate-art-star premium-gate-art-star-three">✦</span></div>

@@ -44,3 +44,8 @@ html[data-moonstar-theme='light'] .premium-gate-art-core{border-color:#a5b4ef;ba
 @media(prefers-reduced-motion:reduce){.premium-gate-pulse:before{animation:none}.premium-gate-action{transition:none}}
 html[data-journal-motion='off'] .premium-gate-pulse:before{animation:none}
 @keyframes gate-spin{to{transform:rotate(360deg)}}
+
+.page-wrap > .premium-gate.panel{
+ flex:1 0 auto;
+ margin-bottom:clamp(8px,1.2vh,16px);
+}
