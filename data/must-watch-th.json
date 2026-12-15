@@ -159,15 +159,6 @@
       "percent": 50
     },
     {
-      "symbol": "HYDRO.BK",
-      "name": "Hydrotek Public Company Limited",
-      "currency": "THB",
-      "price": 0.05,
-      "previousClose": 0.04,
-      "timestamp": 1797307605000,
-      "percent": 25
-    },
-    {
       "symbol": "PLE.BK",
       "name": "Power Line Engineering Public Company Limited",
       "currency": "THB",
@@ -191,7 +182,7 @@
       "currency": "THB",
       "price": 0.36,
       "previousClose": 0.32,
-      "timestamp": 1797308690000,
+      "timestamp": 1797309325000,
       "percent": 12.5
     },
     {
@@ -200,7 +191,7 @@
       "currency": "THB",
       "price": 0.21,
       "previousClose": 0.19,
-      "timestamp": 1797308686000,
+      "timestamp": 1797308946000,
       "percent": 10.526315789473673
     },
     {
@@ -220,6 +211,15 @@
       "previousClose": 0.12,
       "timestamp": 1797308624000,
       "percent": 8.333333333333348
+    },
+    {
+      "symbol": "TCMC.BK",
+      "name": "TCM Corporation Public Company Limited",
+      "currency": "THB",
+      "price": 0.27,
+      "previousClose": 0.25,
+      "timestamp": 1797307521000,
+      "percent": 8.000000000000007
     }
   ],
   "todayCandidates": [
@@ -251,15 +251,6 @@
       "percent": 50
     },
     {
-      "symbol": "HYDRO.BK",
-      "name": "Hydrotek Public Company Limited",
-      "currency": "THB",
-      "price": 0.05,
-      "previousClose": 0.04,
-      "timestamp": 1797307605000,
-      "percent": 25
-    },
-    {
       "symbol": "PLE.BK",
       "name": "Power Line Engineering Public Company Limited",
       "currency": "THB",
@@ -283,7 +274,7 @@
       "currency": "THB",
       "price": 0.36,
       "previousClose": 0.32,
-      "timestamp": 1797308690000,
+      "timestamp": 1797309325000,
       "percent": 12.5
     },
     {
@@ -292,7 +283,7 @@
       "currency": "THB",
       "price": 0.21,
       "previousClose": 0.19,
-      "timestamp": 1797308686000,
+      "timestamp": 1797308946000,
       "percent": 10.526315789473673
     },
     {
@@ -364,8 +355,26 @@
       "currency": "THB",
       "price": 5.24,
       "previousClose": 4.9,
-      "timestamp": 1797308735000,
+      "timestamp": 1797309348000,
       "percent": 6.938775510204076
+    },
+    {
+      "symbol": "SIMAT.BK",
+      "name": "Simat Technologies Public Company Limited",
+      "currency": "THB",
+      "price": 1.6,
+      "previousClose": 1.5,
+      "timestamp": 1797309332000,
+      "percent": 6.666666666666665
+    },
+    {
+      "symbol": "OHTL.BK",
+      "name": "OHTL Public Company Limited",
+      "currency": "THB",
+      "price": 286,
+      "previousClose": 269,
+      "timestamp": 1797308791000,
+      "percent": 6.3197026022304925
     },
     {
       "symbol": "KCM.BK",
@@ -382,7 +391,7 @@
       "currency": "THB",
       "price": 0.53,
       "previousClose": 0.5,
-      "timestamp": 1797308321000,
+      "timestamp": 1797309051000,
       "percent": 6.000000000000005
     },
     {
@@ -411,15 +420,6 @@
       "previousClose": 0.18,
       "timestamp": 1797305667000,
       "percent": 5.555555555555558
-    },
-    {
-      "symbol": "SIMAT.BK",
-      "name": "Simat Technologies Public Company Limited",
-      "currency": "THB",
-      "price": 1.58,
-      "previousClose": 1.5,
-      "timestamp": 1797308732000,
-      "percent": 5.3333333333333455
     },
     {
       "symbol": "PRECHA.BK",
@@ -463,17 +463,8 @@
       "currency": "THB",
       "price": 0.22,
       "previousClose": 0.21,
-      "timestamp": 1797306672000,
+      "timestamp": 1797308961000,
       "percent": 4.761904761904767
-    },
-    {
-      "symbol": "KISS.BK",
-      "name": "Rojukiss International Public Company Limited",
-      "currency": "THB",
-      "price": 3.72,
-      "previousClose": 3.56,
-      "timestamp": 1797308505000,
-      "percent": 4.494382022471921
     },
     {
       "symbol": "KWM.BK",
@@ -492,22 +483,31 @@
       "previousClose": 0.25,
       "timestamp": 1797306455000,
       "percent": 4.0000000000000036
+    },
+    {
+      "symbol": "MJD.BK",
+      "name": "Major Development Public Company Limited",
+      "currency": "THB",
+      "price": 0.27,
+      "previousClose": 0.26,
+      "timestamp": 1797308105000,
+      "percent": 3.8461538461538547
     }
   ],
   "todayScan": {
     "total": 862,
     "processed": 862,
-    "eligible": 750,
-    "missing": 112,
+    "eligible": 754,
+    "missing": 108,
     "failed": 0,
     "status": "complete",
     "source": "Yahoo Finance · full SET/mai universe",
     "priceBasis": "regular-session price vs previous regular-session close",
     "sessionDate": "2026-12-15",
-    "scheduledSlot": "2026-12-15T11:55[Asia/Bangkok]",
-    "updatedAt": 1797310554617
+    "scheduledSlot": "2026-12-15T12:05[Asia/Bangkok]",
+    "updatedAt": 1797311153186
   },
-  "todayGainersUpdatedAt": 1797310554617,
+  "todayGainersUpdatedAt": 1797311153186,
   "items": [
     {
       "symbol": "INSET.BK",
