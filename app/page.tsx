@@ -1,4 +1,5 @@
 'use client';
+import {filterPreviewRejection} from '@/lib/local-preview-errors';
 import {marketLocale,formatMoney,validSymbol,validUsSymbol,displayTimeZone,thaiTimestamp} from '@/lib/market-locale';
 import {thaiNewsSearchUrl} from '@/lib/thai-news';
 import {lazy,Suspense,useEffect,useState,useRef} from 'react';
@@ -44,8 +45,10 @@ const watchlistRef=useRef<HTMLElement>(null);
 const [motion,setMotion]=useState(true);
 const [localPreview,setLocalPreview]=useState(false);
 useEffect(()=>{
-  if (SupplyPreview && ['localhost','127.0.0.1','[::1]'].includes(window.location.hostname))
-    queueMicrotask(()=>setLocalPreview(true));
+  if (process.env.NODE_ENV !== 'development' || !['localhost','127.0.0.1','[::1]'].includes(window.location.hostname)) return;
+  queueMicrotask(()=>setLocalPreview(true));
+  window.addEventListener('unhandledrejection',filterPreviewRejection,true);
+  return ()=>window.removeEventListener('unhandledrejection',filterPreviewRejection,true);
 },[]);
 const [editingWatchlist,setEditingWatchlist]=useState(false);
 function closeSearch(open:boolean){setSearch(open);if(!open){setEditingWatchlist(false);if(nav==='watchlist')setNav('dashboard')}}
