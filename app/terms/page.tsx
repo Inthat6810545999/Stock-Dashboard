@@ -1,5 +1,12 @@
+import { publicMetadata } from '@/lib/public-seo';
 import {LegalPage} from '@/components/legal/legal-page';
 export const dynamic='force-dynamic';
+export const metadata = publicMetadata(
+  "/terms",
+  "Terms of Service | TOPPICKSTOCK",
+  "Read the terms for using TOPPICKSTOCK stock research, market data, and account features.",
+);
+
 export default function TermsPage(){
 const premium=process.env.BILLING_PREMIUM_ACCESS_ENABLED==='true';
 return <LegalPage title="Terms of service">

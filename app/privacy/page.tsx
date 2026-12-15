@@ -1,4 +1,11 @@
+import { publicMetadata } from '@/lib/public-seo';
 import {LegalPage} from '@/components/legal/legal-page';
+export const metadata = publicMetadata(
+  "/privacy",
+  "Privacy Notice | TOPPICKSTOCK",
+  "See how TOPPICKSTOCK handles account information, watchlists, cookies, and optional analytics.",
+);
+
 export default function PrivacyPage(){return <LegalPage title="Privacy notice">
 <section><h2>Data we process</h2><p>Account email, user ID, account creation and sign-in dates, and identity information supplied by your chosen Google or email authentication provider. Saved stock symbols, company names and watchlist update times are linked to your account. Authentication services and hosting providers may process IP addresses, device information and operational/security logs.</p><p>We use account and saved-stock data for sign-in and watchlist syncing. Current features do not request national ID, bank-account or invested-balance information.</p></section>
 <section><h2>Purposes and legal bases</h2><p>Account authentication and watchlist sync are needed to provide the service you request (contractual necessity). Proportionate operational and security processing supports legitimate interests in keeping the service reliable and preventing abuse. Optional usage analytics is enabled only when you choose to allow it; you can withdraw that choice through Privacy settings. No marketing subscription is created by signing up.</p></section>

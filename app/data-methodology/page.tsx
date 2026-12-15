@@ -1,4 +1,11 @@
+import { publicMetadata } from '@/lib/public-seo';
 import {LegalPage} from '@/components/legal/legal-page';
+export const metadata = publicMetadata(
+  "/data-methodology",
+  "Market Data & Methodology | TOPPICKSTOCK",
+  "Learn how TOPPICKSTOCK calculates stock rankings and uses market data across US and Thai markets.",
+);
+
 export default function DataMethodologyPage(){return <LegalPage title="Data & methodology">
 <section><h2>Today’s gainers</h2><p>Percentage change = (regular-session price ÷ previous regular-session close − 1) × 100. The US scanner checks the configured US exchange directory; the Thai scanner checks its SET/mai directory. Each publishes available eligible quotes, with coverage and missing/failed counts shown separately. The directories and data provider determine coverage.</p><p>During market hours, displayed candidate prices may update more often than the full-universe scan. Reordering these candidates is not a fresh scan of every listed stock. Closing confirmation rechecks provider regular-session prices after the session; it does not certify an official exchange closing price. Thai quotes may be delayed. After-hours prices are shown separately on supported stock dashboards and are excluded from regular-session daily ranks.</p></section>
 <section><h2>Annual price gainers</h2><p>Price return compares the available recent price with the eligible trading day on or before the year-ago date, subject to the scanner’s history checks. It excludes dividends and is not total shareholder return. Stocks with missing or insufficient history are excluded. Source adjustments, splits and other corporate actions can affect comparison.</p></section>

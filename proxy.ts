@@ -1,3 +1,4 @@
+import { nvidiaLanguageForPath } from '@/lib/public-seo';
 import {NextResponse, type NextRequest} from 'next/server';
 
 export function proxy(request:NextRequest){
@@ -21,10 +22,16 @@ export function proxy(request:NextRequest){
   ...(process.env.NODE_ENV==='development'?[]:["upgrade-insecure-requests"]),
  ].join('; ');
  const requestHeaders=new Headers(request.headers);
+ const language = nvidiaLanguageForPath(request.nextUrl.pathname);
+ if (language) requestHeaders.set('x-toppick-language', language);
+ else requestHeaders.delete('x-toppick-language');
  requestHeaders.set('x-nonce',nonce);
  requestHeaders.set('Content-Security-Policy',policy);
  const response=NextResponse.next({request:{headers:requestHeaders}});
  response.headers.set('Content-Security-Policy',policy);
+ if (/^\/(account|settings|auth)(\/|$)/.test(request.nextUrl.pathname)) {
+  response.headers.set('X-Robots-Tag', 'noindex');
+ }
  return response;
 }
 
