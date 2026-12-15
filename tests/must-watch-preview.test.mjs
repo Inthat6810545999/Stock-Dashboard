@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {lockedGainers,rankPreview} from '../lib/must-watch-preview.ts';
+import {freeRankings,rankPreview} from '../lib/must-watch-preview.ts';
 
 test('only ranks 1–5 are masked in Free across every ranking type',()=>{
   for(const kind of ['daily','annual','growth']){
@@ -24,11 +24,18 @@ test('locked rankings use the same precision and units as open cards',()=>{
   assert.equal(rankPreview(false,0,'daily',NaN).percent,'—');
 });
 
-test('Free API projection strips identities and limits results to five ranks', () => {
-  const rows = Array.from({length: 8}, (_, index) => ({
-    symbol: 'PRIVATE', name: 'Restricted', percent: 10 - index, price: 123,
+test('Free rankings omit top-five identities, quote candidates and size bands', () => {
+  const rows = Array.from({length:10}, (_, i) => ({
+    symbol:i<5?'RESTRICTED':'OPEN', percent:10-i, salesGrowth:(10-i)/10,
   }));
-  assert.deepEqual(lockedGainers(rows), Array.from({length: 5}, (_, index) => ({
-    rank: index + 1, kind: 'daily', percent: '+' + (10 - index) + '.00%',
-  })));
+  const response = freeRankings({
+    todayGainers:rows, priceGainers:rows, items:rows, allSizes:rows,
+    todayCandidates:rows, growthByMarketCap:{small:rows},
+  });
+  assert.doesNotMatch(JSON.stringify(response), /RESTRICTED|todayCandidates|growthByMarketCap/);
+  for (const key of ['daily','annual']) assert.deepEqual(response.locked[key],[10,9,8,7,6]);
+  for (const key of ['growth','allSizes']) assert.deepEqual(response.locked[key],[1,.9,.8,.7,.6]);
+  for (const key of ['items','allSizes','todayGainers','priceGainers']) {
+    assert.deepEqual(response[key],rows.slice(5));
+  }
 });

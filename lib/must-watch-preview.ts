@@ -1,3 +1,4 @@
+import type {WatchResult} from './must-watch';
 export type RankKind='daily'|'annual'|'growth';
 export type RankPreview={rank:number;kind:RankKind;percent:string};
 
@@ -14,6 +15,27 @@ export function rankPreview(premium:boolean,index:number,kind:RankKind,value:num
   return {rank:index+1,kind,percent};
 }
 
-export function lockedGainers(rows: readonly {percent:number}[]) {
-  return rows.slice(0, 5).map((row, index) => rankPreview(false, index, 'daily', row.percent));
+// Return only the public metric for hidden ranks. Never spread the full
+// snapshot here: candidate pools and size bands also contain stock identities.
+export function freeRankings(result: WatchResult) {
+  const daily = result.todayGainers ?? [];
+  const annual = result.priceGainers ?? [];
+  return {
+    locked: {
+      daily: daily.slice(0, 5).map(row => row.percent),
+      annual: annual.slice(0, 5).map(row => row.percent),
+      growth: result.items.slice(0, 5).map(row => row.salesGrowth),
+      allSizes: result.allSizes.slice(0, 5).map(row => row.salesGrowth),
+    },
+    todayGainers: daily.slice(5, 10),
+    priceGainers: annual.slice(5, 10),
+    items: result.items.slice(5, 10),
+    allSizes: result.allSizes.slice(5, 10),
+    todayScan: result.todayScan,
+    todayGainersUpdatedAt: result.todayGainersUpdatedAt,
+    priceScan: result.priceScan,
+    scan: result.scan,
+    activeScan: result.activeScan,
+    updatedAt: result.updatedAt,
+  };
 }

@@ -119,3 +119,8 @@ button.sc-locked-row,.ai-related button.sc-locked-row {position:relative;display
   .sc-dialog [data-slot=dialog-title] {font-size:16px}
   .sc-dialog [data-slot=dialog-description] {font-size:11px}
 }
+
+.page-wrap:has(.sc-toolbar) > :is(.watchlist-toolbar, .watchlist, .notice) {
+  display: none;
+}
+.sc-dialog a.sc-primary { text-decoration: none; }

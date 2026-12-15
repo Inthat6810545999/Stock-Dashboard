@@ -1,17 +1,12 @@
 'use client';
 
-import {useState} from 'react';
-import {ArrowRight,Crown} from 'lucide-react';
-import {Dialog,DialogContent,DialogDescription,DialogTitle} from '@/components/ui/dialog';
-import {membershipPlans} from '@/lib/billing/plans';
-import {changePlan} from '@/lib/supply-preview';
-import {rankPreview,type RankPreview} from '@/lib/must-watch-preview';
 import type {WatchResult} from '@/lib/must-watch';
 import us from '@/data/must-watch-us.json';
 import th from '@/data/must-watch-th.json';
 import {PlanSwitch,useLocalPlan} from './local-preview';
-import {RankingsMustWatch,type WatchProps,type WatchPreview} from './must-watch';
-import {LockedPick,labels} from './locked-pick';
+import {changePlan} from '@/lib/supply-preview';
+import type {WatchProps} from './must-watch';
+import {FreeMustWatch} from './free-must-watch';
 
 // Local demo uses the same checked-in scans as the local server.
 // The normal Must Watch API still requires a session and checks membership.
@@ -20,51 +15,16 @@ function snapshot(market:'us'|'th'):WatchResult {
   return {...result,stale:!result.updatedAt||Date.now()-result.updatedAt>36*3600000} as WatchResult;
 }
 
-
-
-type Prompt={item:RankPreview}|{apply:()=>void};
-
 export default function MustWatchPreview({account,...props}:WatchProps & {account:string}){
   const [plan,setPlan]=useLocalPlan(account);
-  const [prompt,setPrompt]=useState<Prompt|null>(null);
   if(!plan)return <p role="status">Loading Must Watch…</p>;
-  const thai=props.language==='th';
   const selectPlan=(premium:boolean)=>setPlan(changePlan(plan,premium));
-  const preview:WatchPreview={
-    locked:!plan.premium,
+  return <FreeMustWatch {...props} demo={{
+    premium:plan.premium, snapshot, upgrade:()=>selectPlan(true),
     controls:<div className="sc-preview mw-preview">
       <div className="sc-controls">
-        <PlanSwitch premium={plan.premium} th={thai} onChange={selectPlan}/>
+        <PlanSwitch premium={plan.premium} th={props.language==='th'} onChange={selectPlan}/>
       </div>
     </div>,
-    snapshot,
-    onSize:apply=>setPrompt({apply}),
-    previewCard(index,kind,value){
-      const item=rankPreview(plan.premium,index,kind,value);
-      return item?<LockedPick key={item.rank} item={item} language={props.language} open={()=>setPrompt({item})}/>:null;
-    },
-  };
-  const item=prompt&&'item' in prompt?prompt.item:null;
-  return <>
-    <RankingsMustWatch {...props} preview={preview}/>
-    <Dialog open={!!prompt} onOpenChange={open=>{if(!open)setPrompt(null)}}>
-      <DialogContent className="sc-dialog">
-        <span className="sc-kicker"><Crown size={16}/> Premium · ฿{membershipPlans.monthly.amountThb}{thai?'/เดือน':'/month'}</span>
-        <DialogTitle>{item
-          ? thai?`ปลดล็อกหุ้นอันดับ ${item.rank}`:`Reveal the stock at #${item.rank}`
-          : thai?'ปลดล็อกตัวกรองขนาดบริษัท':'Unlock company size filters'}</DialogTitle>
-        {item&&<p className="mw-highlight"><strong>{item.percent}</strong>{labels[props.language][item.kind]}</p>}
-        <DialogDescription>{thai
-          ?'ดูชื่อและราคาหุ้นครบทุกอันดับ เพิ่มหุ้นในรายการติดตาม และกรองหุ้นสหรัฐฯ ตามขนาดบริษัท'
-          :'See every ranked stock and its price, add it to your watchlist, and filter US rankings by company size.'}</DialogDescription>
-        <button className="sc-primary" onClick={()=>{
-          selectPlan(true);
-          if(prompt&&'apply' in prompt)prompt.apply();
-          setPrompt(null);
-        }}>{thai?'ทดลอง Premium':'Preview Premium'}<ArrowRight size={16}/></button>
-        <small>{thai?'ทดสอบในเครื่องเท่านั้น ไม่มีการเรียกเก็บเงิน':'Local preview only. No payment or subscription change.'}</small>
-        <button className="sc-dismiss" onClick={()=>setPrompt(null)}>{thai?'ใช้แบบฟรีต่อ':'Continue with Free'}</button>
-      </DialogContent>
-    </Dialog>
-  </>;
+  }}/>;
 }

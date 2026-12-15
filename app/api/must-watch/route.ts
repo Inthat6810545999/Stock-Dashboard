@@ -1,4 +1,5 @@
-import {lockedGainers} from '@/lib/must-watch-preview';
+import {freeRankings} from '@/lib/must-watch-preview';
+import type {WatchResult} from '@/lib/must-watch';
 import us from '@/data/must-watch-us.json';
 import th from '@/data/must-watch-th.json';
 import {getSignedInUser,hasPremiumAccess,json,premiumRequired} from '@/lib/billing/server';
@@ -18,9 +19,6 @@ export async function GET(request:Request){
  }
 
  const result=market==='th'?await liveMarketSnapshot('must-watch-th.json',th,60):await liveMarketSnapshot('must-watch-us.json',us,60);
- if(preview)return json({
-  items:lockedGainers(result.todayGainers??[]),
-  updatedAt:result.todayGainersUpdatedAt??null,
- });
- return json({...result,stale:!result.updatedAt||Date.now()-result.updatedAt>36*3600000});
+ const snapshot=preview?freeRankings(result as WatchResult):result;
+ return json({...snapshot,stale:!result.updatedAt||Date.now()-result.updatedAt>36*3600000});
 }

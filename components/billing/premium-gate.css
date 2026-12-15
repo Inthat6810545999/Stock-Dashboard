@@ -49,17 +49,3 @@ html[data-journal-motion='off'] .premium-gate-pulse:before{animation:none}
  flex:1 0 auto;
  margin-bottom:clamp(8px,1.2vh,16px);
 }
-
-.locked-rankings {
-  flex: 1;
-  min-height: 0;
-  overflow: auto;
-  padding: clamp(16px, 3vw, 36px);
-}
-.locked-rankings-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr));
-  gap: 12px;
-  margin-block: 18px;
-}
-.locked-rankings .must-watch-actions { margin-block: 12px; }

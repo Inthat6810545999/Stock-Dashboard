@@ -5,7 +5,6 @@ import {useEffect,useState,type ReactNode} from 'react';
 import Link from 'next/link';
 import {ArrowRight,ChartNoAxesCombined,Compass,LockKeyhole,Sparkles} from 'lucide-react';
 import {getSupabaseBrowserClient} from '@/lib/supabase-browser';
-import {LockedRankings} from './locked-rankings';
 import './premium-gate.css';
 
 type GateState='loading'|'allowed'|'sign-in'|'upgrade'|'error';
@@ -17,7 +16,7 @@ const featureDetails={
  'AI Ecosystem':{th:'มองภาพธุรกิจให้ครบวงจร',en:'Explore the full business ecosystem',Icon:Compass},
 } as const;
 
-export function PremiumGate({children,feature,language='en'}:{children:ReactNode;feature:Feature;language?:'en'|'th'}){
+export function PremiumGate({children,feature,freeView,language='en'}:{children:ReactNode;freeView?:ReactNode;feature:Feature;language?:'en'|'th'}){
  const [state,setState]=useState<GateState>('loading');
  useEffect(()=>{
   let active=true;
@@ -36,7 +35,7 @@ export function PremiumGate({children,feature,language='en'}:{children:ReactNode
  },[]);
  if(state==='allowed')return <>{children}</>;
 
- if(state==='upgrade'&&feature==='Must Watch')return <LockedRankings language={language}/>;
+ if(state==='upgrade'&&freeView)return <>{freeView}</>;
  const isThai=language==='th';
  const detail=featureDetails[feature];
  const {Icon}=detail;
@@ -62,7 +61,6 @@ export function PremiumGate({children,feature,language='en'}:{children:ReactNode
    <div className="premium-gate-heading"><span className="premium-gate-icon" aria-hidden="true"><Icon size={27} strokeWidth={1.8}/></span><div><p className="premium-gate-feature">{feature}</p><h1 id="premium-gate-title">{isThai?detail.th:detail.en}</h1></div></div>
    <div className="premium-gate-status" role="status">{state==='loading'?<LoadingMark/>:<span className="premium-gate-status-icon" aria-hidden="true"><LockKeyhole size={16}/></span>}<div><strong>{message}</strong><p>{description}</p></div></div>
    {action?<Link className="premium-gate-action" href={action.href}>{action.label}<ArrowRight size={18} aria-hidden="true"/></Link>:null}
-   {state==='upgrade'&&feature==='AI Ecosystem'&&<p><a href={`/${language}/supply-chain/nvda`}>{isThai?'ดูตัวอย่าง NVIDIA และ TSMC ฟรี':'Explore the free NVIDIA and TSMC example'}</a></p>}
   </div>
   <div className="premium-gate-art" aria-hidden="true"><div className="premium-gate-orbit premium-gate-orbit-one"/><div className="premium-gate-orbit premium-gate-orbit-two"/><div className="premium-gate-art-core"><Icon size={72} strokeWidth={1.15}/></div><span className="premium-gate-art-star premium-gate-art-star-one">✦</span><span className="premium-gate-art-star premium-gate-art-star-two">✦</span><span className="premium-gate-art-star premium-gate-art-star-three">✦</span></div>
  </section>;

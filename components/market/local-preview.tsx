@@ -5,14 +5,20 @@ import {Crown} from 'lucide-react';
 import {monthKey,restorePreview,type Preview} from '@/lib/supply-preview';
 import './supply-preview.css';
 
-export function useLocalPlan(account:string) {
-  const key = 'supply-preview-v1:'+account;
+export function useLocalPlan(account:string, freeOnly=false) {
+  const key = (freeOnly?'supply-free-v1:':'supply-preview-v1:')+account;
   const [state,setState] = useState<Preview|null>(null);
   useEffect(()=>{
     function read() {
       let raw = null;
       try { raw = localStorage.getItem(key); } catch {}
-      setState(restorePreview(raw,monthKey()));
+      const saved=restorePreview(raw,monthKey());
+      if(freeOnly){
+        saved.premium=false;
+        saved.premiumBoard=[];
+        if(!saved.freeBoard.includes(saved.selected))saved.selected=saved.freeBoard[0]||'';
+      }
+      setState(saved);
     }
     const sync = (e:StorageEvent)=>{if(e.key===key) read()};
     queueMicrotask(read);
@@ -22,7 +28,7 @@ export function useLocalPlan(account:string) {
       setState(p=>p && p.month!==month ? restorePreview(JSON.stringify(p),month) : p);
     },30000);
     return ()=>{window.removeEventListener('storage',sync);clearInterval(timer)};
-  },[key]);
+  },[key,freeOnly]);
   useEffect(()=>{
     if(state) try { localStorage.setItem(key,JSON.stringify(state)); } catch {}
   },[state,key]);

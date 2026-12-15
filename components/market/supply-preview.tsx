@@ -14,11 +14,11 @@ import {StockLogo} from './stock-logo';
 import {SupplyChain, type SupplyProps} from './supply-chain';
 import {PlanSwitch,useLocalPlan} from './local-preview';
 
-type Props = Omit<SupplyProps,'symbol'|'name'|'preview'> & {account:string; language:'en'|'th'};
+type Props = Omit<SupplyProps,'symbol'|'name'|'preview'> & {account:string; demo?:boolean; language:'en'|'th'};
 type Prompt = 'pick'|'reset'|'quota'|'top'|'relationship'|'history'|'industry';
 
-export default function SupplyPreview({account,language,...props}:Props) {
-  const [state,setState]=useLocalPlan(account);
+export default function SupplyPreview({account,language,demo=false,...props}:Props) {
+  const [state,setState]=useLocalPlan(account,!demo);
   const [prompt,setPrompt] = useState<Prompt|null>(null);
   const [query,setQuery] = useState('');
   const rail = useRef<HTMLDivElement>(null);
@@ -78,10 +78,10 @@ export default function SupplyPreview({account,language,...props}:Props) {
             th?`${used.length}/3 บริษัทเดือนนี้`:`${used.length}/3 this month`}</span>
           {!premium&&<span className="sc-top" title={th?'เลือกหุ้น Top 20 ได้ 1 บริษัทต่อเดือน':'One Top 20 company per month'}>Top 20 · {Number(topUsed)}/1</span>}
         </div>
-        <div className="sc-controls">
+        {demo&&<div className="sc-controls">
           <PlanSwitch premium={premium} th={th} onChange={value=>setState(changePlan(p,value))}/>
           <button className="sc-reset" title={resetLabel} aria-label={resetLabel} onClick={()=>setPrompt('reset')}><RotateCcw size={15}/></button>
-        </div>
+        </div>}
       </div>
       <div className="sc-row">
         <div className="sc-rail" data-free={!premium} ref={rail}>
@@ -137,8 +137,8 @@ export default function SupplyPreview({account,language,...props}:Props) {
           <span className="sc-kicker"><Crown size={16}/> Premium · ฿{membershipPlans.monthly.amountThb}{th?'/เดือน':'/month'}</span>
           <DialogTitle>{messages[prompt]}</DialogTitle>
           <DialogDescription>{th?'เพิ่มบริษัทได้ไม่จำกัด ดูทุกความสัมพันธ์ ประวัติ และแผนที่อุตสาหกรรม AI ฉบับเต็ม':'Add unlimited companies, including every Top 20 stock. See all linked companies, historical disclosures and the full AI industry map.'}</DialogDescription>
-          <button className="sc-primary" onClick={upgrade}>{th?'ทดลอง Premium':'Preview Premium'}<ArrowRight size={16}/></button>
-          <small>{th?'ทดสอบในเครื่องเท่านั้น ไม่มีการเรียกเก็บเงิน':'Local preview only. No payment or subscription change.'}</small>
+          {demo?<><button className="sc-primary" onClick={upgrade}>{th?'ทดลอง Premium':'Preview Premium'}<ArrowRight size={16}/></button>
+          <small>{th?'ทดสอบในเครื่องเท่านั้น ไม่มีการเรียกเก็บเงิน':'Local preview only. No payment or subscription change.'}</small></>:<a href="/pricing" className="sc-primary">{th?'ดูแพ็กเกจ Premium':'Explore plans'}<ArrowRight size={16}/></a>}
           <button className="sc-dismiss" onClick={()=>{setPrompt(null)}}>{th?'ใช้แบบฟรีต่อ':'Continue with Free'}</button>
         </>}
       </DialogContent>
