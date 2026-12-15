@@ -14,6 +14,13 @@ export function shouldSkipSnapshotBuild(paths){
 
 if(process.argv[1]===new URL(import.meta.url).pathname){
  try{
+  // A merge can introduce app changes relative to the deployed branch even
+  // when the first-parent diff contains only market snapshots.
+  const parents=execFileSync('git',['log','-1','--format=%P'],{encoding:'utf8'}).trim().split(/\s+/);
+  if(parents.length>1){
+   console.log('Building: merge commit.');
+   process.exit(1);
+  }
   const files=execFileSync('git',['diff','--name-only','HEAD^','HEAD'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
   const skip=shouldSkipSnapshotBuild(files);
   console.log(skip?'Skipping build: snapshot files only.':'Building: application files changed.');
