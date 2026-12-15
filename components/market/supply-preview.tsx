@@ -9,6 +9,7 @@ import {
   removePick, restorePreview, restriction, top20, type Preview,
 } from '@/lib/supply-preview';
 import {membershipPlans} from '@/lib/billing/plans';
+import {LockedBlock} from './locked-block';
 import {StockLogo} from './stock-logo';
 import {SupplyChain, type SupplyProps} from './supply-chain';
 import './supply-preview.css';
@@ -21,7 +22,6 @@ export default function SupplyPreview({account,language,...props}:Props) {
   const [state,setState] = useState<Preview|null>(null);
   const [prompt,setPrompt] = useState<Prompt|null>(null);
   const [query,setQuery] = useState('');
-  const [pending,setPending] = useState('');
   const rail = useRef<HTMLDivElement>(null);
   const th = language==='th';
   useEffect(()=>{
@@ -65,19 +65,19 @@ export default function SupplyPreview({account,language,...props}:Props) {
   const first=network.incoming[0]||network.outgoing[0];
   const peer=first && (first.from===selected?first.to:first.from);
   const watch=props.watchlist.map(w=>w.symbol==='GOOG'?'GOOGL':w.symbol);
-  const rank=(t:string)=>picks.includes(t)?0:restriction(p,t)?4:used.includes(t)?1:watch.includes(t)?2:3;
-  const choices=mapped.filter(t=>(t+' '+businesses[t].name).toLowerCase().includes(query.toLowerCase().trim()))
+  const rank=(t:string)=>picks.includes(t)?0:used.includes(t)?1:watch.includes(t)?2:3;
+  const choices=mapped.filter(t=>!restriction(p,t)&&(t+' '+businesses[t].name).toLowerCase().includes(query.toLowerCase().trim()))
     .sort((a,b)=>rank(a)-rank(b)||a.localeCompare(b));
-  function openPick(){setPending('');setQuery('');setPrompt('pick')}
+  function openPick(){setQuery('');setPrompt('pick')}
   function choose(t:string){
     const reason=restriction(p,t);
-    if(reason){setPending(t);setPrompt(reason);return}
+    if(reason){setPrompt(reason);return}
     setState(addPick(p,t));setPrompt(null);
   }
   function upgrade(){
     const next=changePlan(p,true);
-    setState(pending?addPick(next,pending):next);
-    setPending('');setPrompt(null);
+    setState(next);
+    setPrompt(null);
   }
   const messages={
     quota:th?'ใช้สิทธิ์ครบ 3 บริษัทในเดือนนี้แล้ว':'You’ve used all 3 picks this month',
@@ -129,9 +129,9 @@ export default function SupplyPreview({account,language,...props}:Props) {
         'Explore three companies a month, including one Top 20 stock. Restore previous picks at no extra cost.'}</p>
       <button className="sc-primary" onClick={openPick}>{th?'ดูบริษัททั้งหมด':'Browse companies'} <ArrowRight size={15}/></button>
     </section>}
-    {selected&&<SupplyChain {...props} key={selected} symbol={selected} name={businesses[selected].name}
+    {selected&&<SupplyChain {...props} symbol={selected} name={businesses[selected].name}
       preview={premium?undefined:{link:first.id,peer,request:setPrompt,th}}/>}
-    <Dialog open={!!prompt} onOpenChange={open=>{if(!open){setPrompt(null);setPending('')}}}>
+    <Dialog open={!!prompt} onOpenChange={open=>{if(!open){setPrompt(null)}}}>
       <DialogContent className="sc-dialog">
         {prompt==='pick'?<>
           <DialogTitle>{addLabel}</DialogTitle>
@@ -141,14 +141,16 @@ export default function SupplyPreview({account,language,...props}:Props) {
           <label className="sc-search"><Search size={16}/><input aria-label="Search mapped companies" placeholder={th?'ค้นหาชื่อหรือสัญลักษณ์':'Search by company or ticker'} value={query} onChange={e=>setQuery(e.target.value)}/></label>
           <div className="sc-results">
             {choices.map(t=>{
-              const locked=restriction(p,t);
               return <button key={t} onClick={()=>choose(t)}>
                 <StockLogo symbol={t}/><span><strong>{t}</strong><small>{businesses[t].name}{watch.includes(t)&&(th?' · รายการติดตาม':' · Watchlist')}</small></span>
                 {top20.has(t)&&<em>Top 20</em>}
-                {picks.includes(t)?<Check size={16}/>:locked?<LockKeyhole aria-label="Premium" size={15}/>:!premium&&used.includes(t)?<RotateCcw size={15}/>:<Plus size={16}/>}
+                {picks.includes(t)?<Check size={16}/>:!premium&&used.includes(t)?<RotateCcw size={15}/>:<Plus size={16}/>}
               </button>
             })}
-            {!choices.length&&<p role="status">{th?'ไม่พบแผนที่สำหรับบริษัทนี้':'No mapped companies match this search.'}</p>}
+            {!premium&&(full||topUsed)&&<button className="sc-locked-row" aria-label={full?'Unlock more companies':'Unlock Top 20 companies'} onClick={()=>setPrompt(full?'quota':'top')}>
+              <LockedBlock/>
+            </button>}
+            {!choices.length&&<p role="status">{th?'ไม่พบแผนที่สำหรับบริษัทนี้':'No available picks match this search.'}</p>}
           </div>
           <small>{th?'Top 20 ตามมูลค่าตลาดของหุ้นจดทะเบียนในสหรัฐฯ ที่มีแผนที่ ณ 14 ธ.ค. 2026':'Top 20 by market cap among mapped US listings · Dec 14, 2026'}</small>
         </>:prompt==='reset'?<>
@@ -159,9 +161,9 @@ export default function SupplyPreview({account,language,...props}:Props) {
           <span className="sc-kicker"><Crown size={16}/> Premium · ฿{membershipPlans.monthly.amountThb}{th?'/เดือน':'/month'}</span>
           <DialogTitle>{messages[prompt]}</DialogTitle>
           <DialogDescription>{th?'เพิ่มบริษัทได้ไม่จำกัด ดูทุกความสัมพันธ์ ประวัติ และแผนที่อุตสาหกรรม AI ฉบับเต็ม':'Add unlimited companies, including every Top 20 stock. See all linked companies, historical disclosures and the full AI industry map.'}</DialogDescription>
-          <button className="sc-primary" onClick={upgrade}>{th?'ทดลอง Premium':'Preview Premium'}{pending&&` · ${pending}`}<ArrowRight size={16}/></button>
+          <button className="sc-primary" onClick={upgrade}>{th?'ทดลอง Premium':'Preview Premium'}<ArrowRight size={16}/></button>
           <small>{th?'ทดสอบในเครื่องเท่านั้น ไม่มีการเรียกเก็บเงิน':'Local preview only. No payment or subscription change.'}</small>
-          <button className="sc-dismiss" onClick={()=>{setPending('');setPrompt(null)}}>{th?'ใช้แบบฟรีต่อ':'Continue with Free'}</button>
+          <button className="sc-dismiss" onClick={()=>{setPrompt(null)}}>{th?'ใช้แบบฟรีต่อ':'Continue with Free'}</button>
         </>}
       </DialogContent>
     </Dialog>

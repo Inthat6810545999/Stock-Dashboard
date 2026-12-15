@@ -18,3 +18,9 @@ These checks used simulated viewports, with separate visual inspection in deskto
 - Confirmed the Top 20 prompt, three-pick limit, removal and restoration, fourth Premium pick, switching back and resetting to zero.
 - Checked the Company links lock and full industry map prompt. The Premium full map showed 29 layers and 99 companies.
 - TypeScript, targeted ESLint and all 58 automated tests passed. No checkout or live subscription change was performed.
+
+## AI industry map update, 15 December 2026
+
+Supply Chain now opens the compact industry map. Repeated the 23-size matrix above on TSM with Free compact in ascending width and Premium full in descending width. The in-app browser reported a nonzero connector SVG and no horizontal document overflow at every size. The 17 compact cards included 12 fully locked blocks with no rendered text or company image. The other five showed TSM or its first connection, NVIDIA. All 29 full-map cards appeared in Premium. No stage exceeded its content bounds by more than three pixels.
+
+Checked the Foundries panel while switching plans, Company links, the Ecosystem detail panel and tour, the picker, the full-map prompt and the shortcut to Company links for GFS. The new tests cover all mapped company selections and check references to other issuers inside visible relationship text and attribution. All 60 tests passed along with TypeScript and targeted ESLint. The limitations of browser-local preview and simulated viewports still apply.

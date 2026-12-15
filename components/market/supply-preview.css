@@ -59,11 +59,31 @@ html[data-moonstar-theme='light'] :is(.sc-preview,.sc-dialog) {
 .sc-primary,.sc-offer button {justify-content:center;font-weight:600;border-radius:9px;background:#424dbc;color:white;padding:12px 15px}
 .sc-primary:hover,.sc-offer button:hover {background:#323ba3}
 .sc-dismiss {font-size:12px;color:var(--sc-muted);padding:4px}
-.sc-lock-icon {color:#916107;background:#fff0c7;border-radius:5px;padding:2px}
-.sc-locked-node .chain-node-copy small {display:flex;gap:4px;align-items:center}
-.ai-company-list .sc-locked-row {display:flex;align-items:center;gap:7px}
-.ai-company-list .sc-locked-row>strong {flex:1;min-width:0;font-size:12px;overflow-wrap:anywhere}
-.ai-company-list .sc-locked-row button {display:flex;width:auto;gap:4px;padding:5px 7px;background:#fff3d9;color:#775116;border:1px solid #e7d4ad;font-size:11px}
+/* Anonymous shapes keep the original card geometry without sending a logo request. */
+.sc-locked-node,.sc-locked-row,.sc-hidden-tickers {overflow:hidden;isolation:isolate}
+.sc-mask {position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;border-radius:inherit}
+.sc-ghost {position:absolute;inset:6% 9%;filter:blur(4px);opacity:.42;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7%}
+.sc-ghost i {width:72%;height:9%;border-radius:5px;background:#7287a9}
+.sc-ghost i:first-child {width:23%;height:28%;background:var(--phase-color,#769ddd);border-radius:40%}
+.sc-ghost i:nth-child(3) {height:6%;width:86%;opacity:.75}
+.sc-ghost i:last-child {width:54%;height:18%;background:linear-gradient(90deg,#74b293 17%,transparent 17% 28%,#6589d1 28% 45%,transparent 45% 56%,#b68f86 56% 73%,transparent 73% 84%,#7087aa 84%)}
+.sc-mask .sc-badge {position:relative;display:inline-flex;align-items:center;justify-content:center;gap:3px;padding:6px;border-radius:20px;color:#80581a;background:#fff7e3;border:1px solid #dabe85;box-shadow:0 2px 6px #3f32101a;font-size:11px;font-weight:600;line-height:1}
+.sc-mask .sc-badge svg {height:14px;width:14px}
+button:hover>.sc-mask .sc-badge,button:focus-visible>.sc-mask .sc-badge {background:#ffe3a1;border-color:#b38a43}
+.chain-node.sc-locked-node {min-height:54px}
+button.sc-locked-row,.ai-related button.sc-locked-row {position:relative;display:block;width:100%;min-height:48px;background:#8aa5cf10;border:1px solid #8298b738;border-radius:9px;margin:6px 0}
+:is(.chain-node,.sc-locked-row) .sc-ghost {align-items:flex-start;padding-left:18%;filter:blur(3px)}
+:is(.chain-node,.sc-locked-row) .sc-ghost i:first-child {position:absolute;left:2%;width:12%;height:60%}
+:is(.chain-node,.sc-locked-row) .sc-ghost i:last-child {background:#769ddd;height:10%}
+.ai-stage-tickers .sc-hidden-tickers {position:relative;width:49px;height:27px;border-radius:8px}
+.sc-hidden-tickers .sc-badge {padding:3px 5px;font-size:9px}
+.sc-hidden-tickers .sc-badge svg {width:11px;height:11px}
+.sc-unmapped {font-size:12px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.sc-unmapped button {display:inline-flex;gap:4px;align-items:center;text-decoration:underline}
+@media(max-width:600px){
+ .ai-stage-tickers .sc-hidden-tickers {width:34px;height:22px}
+ .sc-hidden-tickers .sc-badge {padding:2px;gap:1px}
+}
 .sc-offer {margin:14px 0;padding:14px;border-radius:12px;background:#172941;color:#f7ebd4;font-size:14px}
 .ai-detail-content .sc-offer p {font-size:12px;line-height:1.45;color:#dce7ff;margin:7px 0 12px}
 .sc-offer button {font-size:12px;width:100%;background:#efd39a;color:#172941;padding:10px}

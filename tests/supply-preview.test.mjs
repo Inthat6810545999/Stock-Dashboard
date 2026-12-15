@@ -1,6 +1,8 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {addPick, board, changePlan, initialPreview, mapped, monthKey, removePick, restorePreview, restriction, top20} from '../lib/supply-preview.ts';
+import {summaryAiStages} from '../lib/ai-supply-chain.ts';
+import {visibleStage} from '../lib/supply-visibility.ts';
 import {networkFor} from '../lib/supply-chain.ts';
 
 test('only mapped companies, one Top 20 within three monthly picks',()=>{
@@ -48,4 +50,37 @@ test('all mapped picks have at least one connection, with NVIDIA first for TSM',
     assert.ok(first);
     if(t==='TSM') assert.equal(first.to,'NVDA');
   }
+});
+
+test('Free compact map shares the selected company and first peer across all layers',()=>{
+  for(const symbol of mapped) {
+    const {incoming,outgoing}=networkFor(symbol);
+    const link=incoming[0]||outgoing[0];
+    const peer=link.from===symbol?link.to:link.from;
+    for(const stage of summaryAiStages) {
+      const view=visibleStage(stage,true,symbol,peer);
+      assert.deepEqual(view.companies,stage.companies.filter(t=>t===symbol||t===peer));
+      assert.equal(view.hiddenCount+view.companies.length,stage.companies.length);
+      assert.deepEqual(view.source,[]);
+      assert.equal(view.processes,undefined);
+      if(!view.companies.length) {
+        assert.equal(view.name+view.description+view.subtitle+view.output+view.watch,'');
+      }
+      assert.deepEqual(visibleStage(stage,true,symbol),{...stage,hiddenCount:0});
+    }
+  }
+});
+
+test('locked companies stay out of layer descriptions and attribution',()=>{
+  const foundry=summaryAiStages.find(s=>s.id==='foundry');
+  const mixed=visibleStage(foundry,true,'TSM','NVDA');
+  assert.deepEqual(mixed.companies,['TSM']);
+  assert.doesNotMatch(JSON.stringify(mixed),/Intel|INTC|Samsung|005930/);
+  const apple=networkFor('AAPL').incoming[0];
+  assert.match(apple.detail,/Amkor/);
+  assert.doesNotMatch(networkFor('AAPL',apple.id).incoming[0].detail,/Amkor/);
+  const cirrus=networkFor('CRUS').incoming[0];
+  const safe=networkFor('CRUS',cirrus.id).incoming[0];
+  assert.doesNotMatch(safe.detail+safe.source+safe.publisher,/apple/i);
+  assert.equal(safe.source,'');
 });
