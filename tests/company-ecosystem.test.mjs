@@ -21,3 +21,16 @@ assert.equal(evidenceDatesFor('RIVN').lastReviewed,'2026-10-10');
 assert.equal(evidenceDatesFor('ZZZZ').latestPublication,null);
 
 assert.equal(ecosystemFor('ZZZZ','Unknown',true).kind,'industry');
+
+const preview=ecosystemFor('TSM','TSMC',false,false,'TSM-NVDA');
+const customers=preview.stages.find(s=>s.companies.includes('NVDA'));
+assert.ok(customers.companies.includes('AAPL'));
+assert.match(customers.description,/NVIDIA/);
+assert.doesNotMatch(customers.description,/Apple/);
+assert.equal(customers.source.length,1);
+assert.equal(preview.stages[0].source.length,1);
+const partners=preview.stages.find(s=>s.companies.includes('BOSCH_PRIVATE'));
+assert.equal(partners.output,'');
+assert.equal(partners.description,'');
+assert.deepEqual(partners.source,[]);
+assert.equal(ecosystemFor('TSM','TSMC',false,false).stages[0].source.length,3);
