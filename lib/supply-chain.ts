@@ -71,4 +71,21 @@ const recentLinks:Omit<Link,'id'>[]=[
 ];
 for(const link of links){if(link.to==='AAPL'&&['GLW','AVGO','AMKR','COHR'].includes(link.from)){link.source=apple2026;link.date='2026-03-26';link.detail='Apple’s March 2026 update confirms this company remains a manufacturing program partner. Current shipment volumes are not disclosed.';link.reviewedAt=checked;link.evidenceStatus='recent-disclosure';}}
 export const supplyLinks:Link[]=[...links,...recentLinks].map(link=>({...link,id:`${link.from}-${link.to}`}));
-export function networkFor(symbol:string){const ticker=symbol==='GOOG'?'GOOGL':symbol==='PSTG'?'P':symbol;return {company:businesses[ticker],incoming:supplyLinks.filter(l=>l.to===ticker),outgoing:supplyLinks.filter(l=>l.from===ticker)}};
+export function networkFor(symbol:string, previewLink?:string) {
+ const ticker=symbol==='GOOG'?'GOOGL':symbol==='PSTG'?'P':symbol;
+ const incoming=supplyLinks.filter(l=>l.to===ticker), outgoing=supplyLinks.filter(l=>l.from===ticker);
+ const network={company:businesses[ticker],incoming,outgoing};
+ if (!previewLink) return network;
+
+ // A public connection can mention a second, restricted company in its prose or attribution.
+ const hidden=[...incoming,...outgoing].filter(l=>l.id!==previewLink).map(l=>businesses[l.from===ticker?l.to:l.from]);
+ const mentionsHidden=(text:string)=>hidden.some(b=>text.toLowerCase().includes(b.name.toLowerCase()));
+ function preview(l:Link) {
+   if(l.id!==previewLink)return l;
+   const hideSource=mentionsHidden(l.publisher)||mentionsHidden(l.source);
+   return {...l,
+     detail:mentionsHidden(l.detail)?[businesses[l.from].name,businesses[l.to].name].join(' → ')+' · '+l.label:l.detail,
+     publisher:hideSource?'':l.publisher,source:hideSource?'':l.source};
+ }
+ return {...network,incoming:incoming.map(preview),outgoing:outgoing.map(preview)};
+}
