@@ -6,42 +6,23 @@ import {Dialog, DialogContent, DialogDescription, DialogTitle} from '@/component
 import {businesses, networkFor} from '@/lib/supply-chain';
 import {
   addPick, board, changePlan, initialPreview, mapped, maxPicks, monthKey,
-  removePick, restorePreview, restriction, top20, type Preview,
+  removePick, restriction, top20,
 } from '@/lib/supply-preview';
 import {membershipPlans} from '@/lib/billing/plans';
 import {LockedBlock} from './locked-block';
 import {StockLogo} from './stock-logo';
 import {SupplyChain, type SupplyProps} from './supply-chain';
-import './supply-preview.css';
+import {PlanSwitch,useLocalPlan} from './local-preview';
 
 type Props = Omit<SupplyProps,'symbol'|'name'|'preview'> & {account:string; language:'en'|'th'};
 type Prompt = 'pick'|'reset'|'quota'|'top'|'relationship'|'history'|'industry';
 
 export default function SupplyPreview({account,language,...props}:Props) {
-  const key = 'supply-preview-v1:'+account;
-  const [state,setState] = useState<Preview|null>(null);
+  const [state,setState]=useLocalPlan(account);
   const [prompt,setPrompt] = useState<Prompt|null>(null);
   const [query,setQuery] = useState('');
   const rail = useRef<HTMLDivElement>(null);
   const th = language==='th';
-  useEffect(()=>{
-    function read() {
-      let raw = null;
-      try { raw = localStorage.getItem(key); } catch {}
-      setState(restorePreview(raw,monthKey()));
-    }
-    const sync = (e:StorageEvent)=>{if(e.key===key) read()};
-    queueMicrotask(read);
-    window.addEventListener('storage',sync);
-    const timer = window.setInterval(()=>{
-      const month = monthKey();
-      setState(p=>p && p.month!==month ? restorePreview(JSON.stringify(p),month) : p);
-    },30000);
-    return ()=>{window.removeEventListener('storage',sync);clearInterval(timer)};
-  },[key]);
-  useEffect(()=>{
-    if(state) try { localStorage.setItem(key,JSON.stringify(state)); } catch {}
-  },[state,key]);
   useEffect(()=>{
     const row=rail.current, card=row?.querySelector<HTMLElement>('[aria-pressed=true]');
     if (!row || !card) return;
@@ -88,7 +69,6 @@ export default function SupplyPreview({account,language,...props}:Props) {
   };
   const resetLabel=th?'รีเซ็ตตัวอย่าง':'Reset preview';
   const addLabel=th?'เพิ่มบริษัท':'Add company';
-  const planNames=['Free','Premium'];
   return <>
     <section className="sc-preview" aria-label="Supply chain board">
       <div className="sc-toolbar">
@@ -99,11 +79,7 @@ export default function SupplyPreview({account,language,...props}:Props) {
           {!premium&&<span className="sc-top" title={th?'เลือกหุ้น Top 20 ได้ 1 บริษัทต่อเดือน':'One Top 20 company per month'}>Top 20 · {Number(topUsed)}/1</span>}
         </div>
         <div className="sc-controls">
-          <span>{th?'ทดสอบในเครื่อง':'Local preview'}</span>
-          <div className="sc-plans" role="group" aria-label="Local preview">
-            {planNames.map((plan,i)=><button key={plan} aria-pressed={premium===Boolean(i)}
-              onClick={()=>setState(changePlan(p,Boolean(i)))}>{i===1&&<Crown size={13}/>}{plan}</button>)}
-          </div>
+          <PlanSwitch premium={premium} th={th} onChange={value=>setState(changePlan(p,value))}/>
           <button className="sc-reset" title={resetLabel} aria-label={resetLabel} onClick={()=>setPrompt('reset')}><RotateCcw size={15}/></button>
         </div>
       </div>
