@@ -124,9 +124,9 @@
   "priceScan": {
     "total": 862,
     "processed": 862,
-    "eligible": 849,
+    "eligible": 848,
     "excluded": 1,
-    "missing": 12,
+    "missing": 13,
     "failed": 0,
     "status": "complete"
   },
@@ -542,9 +542,9 @@
     "failed": 0,
     "status": "complete",
     "source": "Yahoo Finance · full US exchange-listed universe",
-    "updatedAt": 1797351881493
+    "updatedAt": 1797415865981
   },
-  "todayGainersUpdatedAt": 1797351881493,
+  "todayGainersUpdatedAt": 1797415865981,
   "items": [
     {
       "symbol": "INSET.BK",
@@ -587,7 +587,7 @@
       "name": "Thai Oil Public Company Limited",
       "currency": "THB",
       "price": 52.5,
-      "pe": 2.4316814,
+      "pe": 2.4671052,
       "forwardPe": 5.759996,
       "salesGrowth": 0.788,
       "marketCap": 117276360704,
@@ -611,7 +611,7 @@
       "name": "Bangchak Corporation Public Company Limited",
       "currency": "THB",
       "price": 39,
-      "pe": 1.874099,
+      "pe": 1.8941233,
       "forwardPe": 3.6100247,
       "salesGrowth": 0.478,
       "marketCap": 57055920128,
@@ -709,7 +709,7 @@
       "name": "Thai Oil Public Company Limited",
       "currency": "THB",
       "price": 52.5,
-      "pe": 2.4316814,
+      "pe": 2.4671052,
       "forwardPe": 5.759996,
       "salesGrowth": 0.788,
       "marketCap": 117276360704,
@@ -733,7 +733,7 @@
       "name": "Bangchak Corporation Public Company Limited",
       "currency": "THB",
       "price": 39,
-      "pe": 1.874099,
+      "pe": 1.8941233,
       "forwardPe": 3.6100247,
       "salesGrowth": 0.478,
       "marketCap": 57055920128,
@@ -791,7 +791,7 @@
   ],
   "checked": 862,
   "failed": 4,
-  "updatedAt": 1797351881494,
+  "updatedAt": 1797415865982,
   "market": "th",
   "universe": "SET/mai company directory from Thailand SEC; excludes entries without a SET/mai classification.",
   "scan": {
@@ -801,7 +801,7 @@
     "excluded": 225,
     "missing": 530,
     "failed": 4,
-    "startedAt": 1797351754700,
+    "startedAt": 1797415745504,
     "directoryAt": 1795182779934,
     "sources": [
       "https://market.sec.or.th/public/idisc/th/company/listed/"
