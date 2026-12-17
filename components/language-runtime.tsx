@@ -31,9 +31,9 @@ Object.assign(enToTh,{
 
 Object.assign(enToTh,{
  'Loading security check…':'กำลังโหลดการตรวจสอบความปลอดภัย…',
- 'Complete the security check to continue with Google.':'กรุณายืนยันความปลอดภัยก่อนเข้าสู่ระบบด้วย Google',
- 'Security check complete.':'ตรวจสอบความปลอดภัยแล้ว',
- 'Security check could not load. Check your connection or content blocker, then retry or use email sign-in.':'โหลดการตรวจสอบความปลอดภัยไม่ได้ โปรดตรวจสอบการเชื่อมต่อหรือ content blocker แล้วลองใหม่ หรือเข้าสู่ระบบด้วยอีเมล',
+ 'Complete the security check to continue signing in.':'กรุณายืนยันความปลอดภัยก่อนดำเนินการเข้าสู่ระบบต่อ',
+ 'Security check complete. You can continue.':'ตรวจสอบความปลอดภัยแล้ว คุณดำเนินการต่อได้',
+ 'Security check could not load. Check your connection or content blocker, then retry.':'โหลดการตรวจสอบความปลอดภัยไม่ได้ โปรดตรวจสอบการเชื่อมต่อหรือ content blocker แล้วลองใหม่',
  'Retry security check':'ลองตรวจสอบความปลอดภัยอีกครั้ง'
 });
 
