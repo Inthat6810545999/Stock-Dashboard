@@ -150,15 +150,6 @@
       "percent": 50
     },
     {
-      "symbol": "TVDH.BK",
-      "name": "TVD Holdings Public Company Limited",
-      "currency": "THB",
-      "price": 0.04,
-      "previousClose": 0.03,
-      "timestamp": 1797481647000,
-      "percent": 33.33333333333335
-    },
-    {
       "symbol": "PTC.BK",
       "name": "Premier Tank Corporation Public Company Limited",
       "currency": "THB",
@@ -220,6 +211,15 @@
       "previousClose": 0.11,
       "timestamp": 1797494237000,
       "percent": 9.090909090909083
+    },
+    {
+      "symbol": "SUPER.BK",
+      "name": "Super Energy Corporation Public Company Limited",
+      "currency": "THB",
+      "price": 0.12,
+      "previousClose": 0.11,
+      "timestamp": 1797495550000,
+      "percent": 9.090909090909083
     }
   ],
   "todayCandidates": [
@@ -240,15 +240,6 @@
       "previousClose": 0.02,
       "timestamp": 1797493911000,
       "percent": 50
-    },
-    {
-      "symbol": "TVDH.BK",
-      "name": "TVD Holdings Public Company Limited",
-      "currency": "THB",
-      "price": 0.04,
-      "previousClose": 0.03,
-      "timestamp": 1797481647000,
-      "percent": 33.33333333333335
     },
     {
       "symbol": "PTC.BK",
@@ -337,7 +328,7 @@
       "currency": "THB",
       "price": 0.13,
       "previousClose": 0.12,
-      "timestamp": 1797495698000,
+      "timestamp": 1797496034000,
       "percent": 8.333333333333348
     },
     {
@@ -382,7 +373,7 @@
       "currency": "THB",
       "price": 0.29,
       "previousClose": 0.27,
-      "timestamp": 1797495892000,
+      "timestamp": 1797496133000,
       "percent": 7.407407407407396
     },
     {
@@ -395,6 +386,15 @@
       "percent": 7.14285714285714
     },
     {
+      "symbol": "VPO.BK",
+      "name": "Vichitbhan Palmoil Public Company Limited",
+      "currency": "THB",
+      "price": 0.33,
+      "previousClose": 0.31,
+      "timestamp": 1797496157000,
+      "percent": 6.451612903225823
+    },
+    {
       "symbol": "RP.BK",
       "name": "Raja Ferry Port Public Company Limited",
       "currency": "THB",
@@ -402,6 +402,15 @@
       "previousClose": 0.5,
       "timestamp": 1797494531000,
       "percent": 6.000000000000005
+    },
+    {
+      "symbol": "PROEN.BK",
+      "name": "PROEN Corp Public Company Limited",
+      "currency": "THB",
+      "price": 0.71,
+      "previousClose": 0.67,
+      "timestamp": 1797495977000,
+      "percent": 5.970149253731338
     },
     {
       "symbol": "BTC.BK",
@@ -449,21 +458,12 @@
       "percent": 4.918032786885251
     },
     {
-      "symbol": "PROEN.BK",
-      "name": "PROEN Corp Public Company Limited",
-      "currency": "THB",
-      "price": 0.7,
-      "previousClose": 0.67,
-      "timestamp": 1797495712000,
-      "percent": 4.477611940298498
-    },
-    {
       "symbol": "DELTA.BK",
       "name": "Delta Electronics (Thailand) Public Company Limited",
       "currency": "THB",
       "price": 176.5,
       "previousClose": 169,
-      "timestamp": 1797495944000,
+      "timestamp": 1797496236000,
       "percent": 4.4378698224851965
     },
     {
@@ -497,17 +497,17 @@
   "todayScan": {
     "total": 862,
     "processed": 862,
-    "eligible": 786,
-    "missing": 76,
+    "eligible": 787,
+    "missing": 75,
     "failed": 0,
     "status": "complete",
     "source": "Yahoo Finance · full SET/mai universe",
     "priceBasis": "regular-session price vs previous regular-session close",
     "sessionDate": "2026-12-17",
-    "scheduledSlot": "2026-12-17T15:55[Asia/Bangkok]",
-    "updatedAt": 1797497750398
+    "scheduledSlot": "2026-12-17T16:00[Asia/Bangkok]",
+    "updatedAt": 1797498053111
   },
-  "todayGainersUpdatedAt": 1797497750398,
+  "todayGainersUpdatedAt": 1797498053111,
   "items": [
     {
       "symbol": "INSET.BK",
