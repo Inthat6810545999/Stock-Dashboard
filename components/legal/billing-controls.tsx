@@ -4,7 +4,8 @@ import {JournalLoading} from '@/components/ui/journal-loading';
 import {useCallback,useEffect,useState} from 'react';
 import Link from 'next/link';
 import {getSupabaseBrowserClient} from '@/lib/supabase-browser';
-import {membershipPlans} from '@/lib/billing/plans';
+import {formatPrice,priceMinor,type MembershipPlan} from '@/lib/billing/plans';
+import {useBillingCurrency} from '@/components/billing/currency';
 
 type Subscription={plan_key:'monthly'|'yearly';status:string;current_period_start:string|null;current_period_end:string|null;cancel_at_period_end:boolean;canceled_at:string|null;trial_end:string|null;billing_attention_required:boolean;updated_at:string};
 type BillingState={subscription:Subscription|null;hasPaidAccess:boolean;hasPremiumAccess:boolean;complimentaryAccess:boolean;complimentaryUntil:string|null;plans:{monthly:{available:boolean};yearly:{available:boolean}};portalAvailable:boolean;testMode:boolean;premiumRequired:boolean};
@@ -20,9 +21,11 @@ function statusLabel(status:string){
  const labels:Record<string,string>={active:'Active',trialing:'Trial',past_due:'Payment needs attention',unpaid:'Unpaid',canceled:'Canceled',incomplete:'Awaiting payment',incomplete_expired:'Checkout expired',paused:'Paused'};
  return labels[status]??'Status unavailable';
 }
-const priceLabel=(plan:'monthly'|'yearly')=>`฿${membershipPlans[plan].amountThb.toLocaleString('en-US')} / ${plan==='monthly'?'month':'year'}`;
+
 
 export function BillingControls({checkoutResult=null}:BillingControlsProps){
+ const currency=useBillingCurrency();
+ const priceLabel=(plan:MembershipPlan)=>`${formatPrice(priceMinor(plan,currency),currency)} / ${plan==='monthly'?'month':'year'}`;
  const [state,setState]=useState<BillingState|null>(null),[loading,setLoading]=useState(true),[busy,setBusy]=useState(''),[error,setError]=useState(''),[notice,setNotice]=useState('');
  const load=useCallback(async()=>{
   setError('');
@@ -76,7 +79,7 @@ export function BillingControls({checkoutResult=null}:BillingControlsProps){
   {state.complimentaryAccess&&<div className="settings-block"><h3>Complimentary membership status</h3><p>This status is recorded through {dateLabel(state.complimentaryUntil)??'the stated end date'} (Bangkok time). Premium access ends after that date unless you have an active paid membership. No card or automatic renewal is linked to this status.</p></div>}
   {sub?<div className="settings-block">
    <h3>Current membership</h3>
-   <p><strong>{sub.plan_key==='yearly'?'Annual':'Monthly'} membership · {priceLabel(sub.plan_key)}</strong> · {statusLabel(sub.status)}</p>
+   <p><strong>{sub.plan_key==='yearly'?'Annual':'Monthly'} membership</strong> · {statusLabel(sub.status)}</p>
    {periodEnd&&<p>{sub.cancel_at_period_end?'Membership ends':'Current period ends'} {periodEnd} (Bangkok time)</p>}
    {sub.trial_end&&<p>Trial ends {dateLabel(sub.trial_end)||'date unavailable'}.</p>}
    {sub.billing_attention_required&&<p className="billing-error">Payment needs attention. Update your payment method in billing management.</p>}
@@ -87,7 +90,7 @@ export function BillingControls({checkoutResult=null}:BillingControlsProps){
    <h3>Membership status</h3><p>{state.complimentaryAccess?'No paid subscription is linked to this account. Your complimentary status is shown above.':'No active membership is linked to this account.'}</p>
    <p>{state.premiumRequired?'ToppickAI, Must Watch and the full AI Ecosystem require Premium access.':state.plans.monthly.available||state.plans.yearly.available?'Must Watch, ToppickAI and AI Ecosystem are currently included with every signed-in account. A membership checkout is available for this account.':'Must Watch, ToppickAI and AI Ecosystem are included with every signed-in account while public memberships are paused.'}</p>
   </div>}
-  {!state.hasPremiumAccess&&(!sub||canStartPlan)&&<div className="billing-plan-actions"><button onClick={()=>void launch('/api/subscription/checkout',{plan:'monthly'})} disabled={!state.plans.monthly.available||Boolean(busy)}>Subscribe · {priceLabel('monthly')}</button><button onClick={()=>void launch('/api/subscription/checkout',{plan:'yearly'})} disabled={!state.plans.yearly.available||Boolean(busy)}>Subscribe · {priceLabel('yearly')}</button></div>}
+  {!state.hasPremiumAccess&&(!sub||canStartPlan)&&<div className="billing-plan-actions"><button onClick={()=>void launch('/api/subscription/checkout',{plan:'monthly',currency})} disabled={!state.plans.monthly.available||Boolean(busy)}>Subscribe · {priceLabel('monthly')}</button><button onClick={()=>void launch('/api/subscription/checkout',{plan:'yearly',currency})} disabled={!state.plans.yearly.available||Boolean(busy)}>Subscribe · {priceLabel('yearly')}</button></div>}
   <div className="billing-footer-actions"><button onClick={()=>{setNotice('Membership status refreshed.');void load()}} disabled={Boolean(busy)}>Refresh status</button></div>
   {notice&&<p role="status">{notice}</p>}{error&&<p role="alert" className="billing-error">{error}</p>}
   <p><Link href="/terms">Read payment and cancellation terms</Link></p>

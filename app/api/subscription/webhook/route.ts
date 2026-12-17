@@ -1,6 +1,6 @@
 import type Stripe from 'stripe';
 import {epochToIso,getAdmin,getStripe,json} from '@/lib/billing/server';
-import {scheduledForPeriodEnd,stripeEventMatchesDeployment} from '@/lib/billing/plans';
+import {matchesUsdSubscription,scheduledForPeriodEnd,stripeEventMatchesDeployment} from '@/lib/billing/plans';
 
 export const runtime='nodejs';
 
@@ -12,7 +12,7 @@ async function syncSubscription(subscriptionId:string){
  const {data:mapping,error:mappingError}=await admin.from('billing_customers').select('user_id').eq('stripe_customer_id',customerId).eq('stripe_livemode',subscription.livemode).maybeSingle();
  if(mappingError)throw new Error('Billing customer mapping unavailable.');
  if(!mapping)return;
- const plan=subscriptionPlanFromStripe(subscription);
+ const plan=await subscriptionPlanFromStripe(subscription,stripe,mapping.user_id);
  if(!plan)return;
  const item=subscription.items.data[0];
  const currentStart=item?.current_period_start??null;
@@ -28,11 +28,18 @@ async function syncSubscription(subscriptionId:string){
  if(error)throw new Error('Subscription status could not be saved.');
 }
 
-function subscriptionPlanFromStripe(subscription:Stripe.Subscription){
+async function subscriptionPlanFromStripe(subscription:Stripe.Subscription,stripe:Stripe,userId:string){
  const ids=subscription.items.data.map(item=>item.price.id);
  if(ids.length!==1)return null;
  if(ids[0]===process.env.STRIPE_PRICE_MONTHLY)return 'monthly';
  if(ids[0]===process.env.STRIPE_PRICE_YEARLY)return 'yearly';
+ const {moonstar_plan:plan,moonstar_currency:currency,moonstar_user_id:owner}=subscription.metadata;
+ if(currency!=='usd'||owner!==userId||(plan!=='monthly'&&plan!=='yearly'))return null;
+ const baseId=plan==='monthly'?process.env.STRIPE_PRICE_MONTHLY:process.env.STRIPE_PRICE_YEARLY;
+ if(!baseId)throw new Error('Membership product is not configured.');
+ const base=await stripe.prices.retrieve(baseId);
+ const product=typeof base.product==='string'?base.product:base.product.id;
+ if(subscription.items.data[0].quantity===1&&matchesUsdSubscription(plan,product,subscription.items.data[0].price))return plan;
  return null;
 }
 

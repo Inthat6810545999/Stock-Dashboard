@@ -9,7 +9,8 @@ import {
   addPick, board, changePlan, initialPreview, mapped, maxPicks, monthKey,
   removePick, restriction, top20,
 } from '@/lib/supply-preview';
-import {membershipPlans} from '@/lib/billing/plans';
+import {formatPrice,priceMinor} from '@/lib/billing/plans';
+import {useBillingCurrency} from '@/components/billing/currency';
 import {LockedBlock} from './locked-block';
 import {StockLogo} from './stock-logo';
 import {SupplyChain, type SupplyProps} from './supply-chain';
@@ -19,6 +20,7 @@ type Props = Omit<SupplyProps,'symbol'|'name'|'preview'> & {account:string; demo
 type Prompt = 'pick'|'reset'|'quota'|'top'|'relationship'|'history'|'industry';
 
 export default function SupplyPreview({account,language,demo=false,...props}:Props) {
+  const currency=useBillingCurrency();
   const [state,setState]=useLocalPlan(account,!demo);
   const [prompt,setPrompt] = useState<Prompt|null>(null);
   const [query,setQuery] = useState('');
@@ -135,7 +137,7 @@ export default function SupplyPreview({account,language,demo=false,...props}:Pro
           <DialogDescription>{th?'ล้างทั้งสองกระดานและเริ่มทดสอบใหม่ด้วยสิทธิ์ฟรีทั้งหมด รายการติดตามจะไม่เปลี่ยนแปลง':'Clear both demo boards and start Free with all three picks available. Your dashboard watchlist stays unchanged.'}</DialogDescription>
           <button className="sc-primary" onClick={()=>{setState(initialPreview(monthKey(),false));setPrompt(null)}}>{resetLabel}</button>
         </>:prompt&&<>
-          <span className="sc-kicker"><Crown size={16}/> Premium · ฿{membershipPlans.monthly.amountThb}{th?'/เดือน':'/month'}</span>
+          <span className="sc-kicker"><Crown size={16}/> Premium · {formatPrice(priceMinor('monthly',currency),currency)}{th?'/เดือน':'/month'}</span>
           <DialogTitle>{messages[prompt]}</DialogTitle>
           <DialogDescription>{th?'เพิ่มบริษัทได้ไม่จำกัด ดูทุกความสัมพันธ์ ประวัติ และแผนที่อุตสาหกรรม AI ฉบับเต็ม':'Add unlimited companies, including every Top 20 stock. See all linked companies, historical disclosures and the full AI industry map.'}</DialogDescription>
           {demo?<><button className="sc-primary" onClick={upgrade}>{th?'ทดลอง Premium':'Preview Premium'}<ArrowRight size={16}/></button>

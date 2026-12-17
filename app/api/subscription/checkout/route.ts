@@ -1,14 +1,16 @@
-import {randomUUID} from 'node:crypto';
+import {randomInt,randomUUID} from 'node:crypto';
 import {checkoutReady,getAdmin,getSignedInUser,getStripe,json,sameOriginJsonRequest} from '@/lib/billing/server';
-import {matchesMembershipPrice} from '@/lib/billing/plans';
+import {billingCurrency,checkoutItem,matchesMembershipPrice} from '@/lib/billing/plans';
 
 export async function POST(request:Request){
  if(!sameOriginJsonRequest(request))return json({error:'This request is not allowed.'},403);
  const auth=await getSignedInUser(request);
  if('response' in auth)return auth.response;
  let body:unknown;try{body=await request.json()}catch{return json({error:'Choose a valid membership plan.'},400)}
- if(!body||typeof body!=='object'||!('plan' in body)||!['monthly','yearly'].includes(String(body.plan)))return json({error:'Choose a valid membership plan.'},400);
- const plan=body.plan as 'monthly'|'yearly';
+ if(!body||typeof body!=='object'||!('plan' in body)||(body.plan!=='monthly'&&body.plan!=='yearly'))return json({error:'Choose a valid membership plan.'},400);
+ const plan=body.plan;
+ const currency=billingCurrency(request.headers);
+ if(!('currency' in body)||body.currency!==currency)return json({error:'Your pricing region changed. Reload to review the price before checkout.'},409);
  if(!checkoutReady(plan,auth.user.email))return json({error:'Online membership checkout is not available yet. No payment has been taken.'},503);
  const admin=getAdmin(auth.url),stripe=getStripe();
  if(!admin||!stripe)return json({error:'Membership checkout is not configured.'},503);
@@ -38,9 +40,11 @@ export async function POST(request:Request){
   const nonce=randomUUID();
   const session=await stripe.checkout.sessions.create({
    mode:'subscription',customer:customerId,
-   line_items:[{price:price.id,quantity:1}],
+   adaptive_pricing:{enabled:false},
+   integration_identifier:'toppickstock_'+Array.from({length:8},()=>String.fromCharCode(97+randomInt(26))).join(''),
+   line_items:[checkoutItem(plan,currency,price.id,typeof price.product==='string'?price.product:price.product.id)],
    client_reference_id:auth.user.id,
-   subscription_data:{metadata:{moonstar_user_id:auth.user.id,moonstar_plan:plan}},
+   subscription_data:{metadata:{moonstar_user_id:auth.user.id,moonstar_plan:plan,moonstar_currency:currency}},
    success_url:`${origin}/settings?section=billing&billing=return`,cancel_url:`${origin}/settings?section=billing&billing=canceled`,
    allow_promotion_codes:false,
   },{idempotencyKey:`moonstar-checkout-${auth.user.id}-${nonce}`});

@@ -3,7 +3,8 @@
 import {useState} from 'react';
 import {ArrowRight,Crown} from 'lucide-react';
 import {Dialog,DialogContent,DialogDescription,DialogTitle} from '@/components/ui/dialog';
-import {membershipPlans} from '@/lib/billing/plans';
+import {formatPrice,priceMinor} from '@/lib/billing/plans';
+import {useBillingCurrency} from '@/components/billing/currency';
 import {rankPreview,type RankPreview} from '@/lib/must-watch-preview';
 import {RankingsMustWatch,type WatchProps,type WatchPreview} from './must-watch';
 import {LockedPick,labels} from './locked-pick';
@@ -15,6 +16,7 @@ type Prompt={item:RankPreview}|{apply:()=>void};
 type Demo = Pick<WatchPreview,'controls'|'snapshot'> & {premium:boolean;upgrade:()=>void};
 
 export function FreeMustWatch({demo,...props}:WatchProps & {demo?:Demo}){
+  const currency=useBillingCurrency();
   const [prompt,setPrompt]=useState<Prompt|null>(null);
   const thai=props.language==='th';
   const preview:WatchPreview={
@@ -32,7 +34,7 @@ export function FreeMustWatch({demo,...props}:WatchProps & {demo?:Demo}){
     <RankingsMustWatch {...props} preview={preview}/>
     <Dialog open={!!prompt} onOpenChange={open=>{if(!open)setPrompt(null)}}>
       <DialogContent className="sc-dialog">
-        <span className="sc-kicker"><Crown size={16}/> Premium · ฿{membershipPlans.monthly.amountThb}{thai?'/เดือน':'/month'}</span>
+        <span className="sc-kicker"><Crown size={16}/> Premium · {formatPrice(priceMinor('monthly',currency),currency)}{thai?'/เดือน':'/month'}</span>
         <DialogTitle>{item
           ? thai?`ปลดล็อกหุ้นอันดับ ${item.rank}`:`Reveal the stock at #${item.rank}`
           : thai?'ปลดล็อกตัวกรองขนาดบริษัท':'Unlock company size filters'}</DialogTitle>
