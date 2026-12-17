@@ -30,6 +30,14 @@ Object.assign(enToTh,{
 });
 
 Object.assign(enToTh,{
+ 'Loading security check…':'กำลังโหลดการตรวจสอบความปลอดภัย…',
+ 'Complete the security check to continue with Google.':'กรุณายืนยันความปลอดภัยก่อนเข้าสู่ระบบด้วย Google',
+ 'Security check complete.':'ตรวจสอบความปลอดภัยแล้ว',
+ 'Security check could not load. Check your connection or content blocker, then retry or use email sign-in.':'โหลดการตรวจสอบความปลอดภัยไม่ได้ โปรดตรวจสอบการเชื่อมต่อหรือ content blocker แล้วลองใหม่ หรือเข้าสู่ระบบด้วยอีเมล',
+ 'Retry security check':'ลองตรวจสอบความปลอดภัยอีกครั้ง'
+});
+
+Object.assign(enToTh,{
  'Thai stocks':'หุ้นไทย','Thailand':'ประเทศไทย','All markets':'ทุกตลาด','US & THAILAND MARKETS':'ตลาดหุ้นสหรัฐฯ และไทย','Search US or Thai stocks by symbol or company. Thai tickers use .BK, for example PTT.BK.':'ค้นหาหุ้นสหรัฐฯ หรือไทยด้วยชื่อบริษัทหรือสัญลักษณ์ หุ้นไทยใช้ .BK เช่น PTT.BK','This market snapshot is over 36 hours old. The rankings below are historical until a new full scan completes.':'ข้อมูลตลาดชุดนี้เก่ากว่า 36 ชั่วโมง อันดับด้านล่างเป็นข้อมูลย้อนหลังจนกว่าการสแกนใหม่จะเสร็จ',
  'Account email, user ID, account creation and sign-in dates, and identity information supplied by your chosen Google or email authentication provider. Saved stock symbols, company names and watchlist update times are linked to your account. Authentication services and hosting providers may process IP addresses, device information and operational/security logs.':'อีเมลบัญชี รหัสผู้ใช้ วันที่สร้างบัญชีและเข้าสู่ระบบ รวมถึงข้อมูลระบุตัวตนที่ผู้ให้บริการยืนยันตัวตนผ่าน Google หรืออีเมลส่งมา ชื่อย่อหุ้น ชื่อบริษัท และเวลาอัปเดตรายการติดตามที่บันทึกไว้จะเชื่อมโยงกับบัญชีของคุณ ผู้ให้บริการยืนยันตัวตนและโฮสต์อาจประมวลผลที่อยู่ IP ข้อมูลอุปกรณ์ และบันทึกการทำงานหรือความปลอดภัย',
  'Account authentication and watchlist sync are needed to provide the service you request (contractual necessity). Proportionate operational and security processing supports legitimate interests in keeping the service reliable and preventing abuse. Optional usage analytics is enabled only when you choose to allow it; you can withdraw that choice through Privacy settings. No marketing subscription is created by signing up.':'การยืนยันตัวตนและซิงก์รายการติดตามจำเป็นต่อการให้บริการที่คุณร้องขอ (ความจำเป็นตามสัญญา) การประมวลผลข้อมูลด้านการทำงานและความปลอดภัยอย่างเหมาะสมสนับสนุนประโยชน์โดยชอบในการรักษาความน่าเชื่อถือและป้องกันการใช้งานในทางที่ผิด ระบบวิเคราะห์การใช้งานที่เป็นทางเลือกจะเปิดเมื่อคุณอนุญาตเท่านั้น และเปลี่ยนใจได้ในเมนูความเป็นส่วนตัว การสมัครไม่ได้สร้างการสมัครรับข่าวการตลาด',

@@ -10,3 +10,5 @@
 .login-card form .login-error--password{margin:0}
 .login-card input[aria-invalid="true"]{border-color:#b35b50;box-shadow:0 1px #b35b50}
 .google-login-container{width:100%;min-height:58px;display:flex;align-items:center;justify-content:center;overflow:hidden}.google-login-container>span{color:#63748a;font-size:14px}
+.google-login:disabled{cursor:not-allowed}.google-login.is-busy:disabled{cursor:progress}
+.auth-security-check{display:grid;justify-items:center;gap:8px;margin:0 0 8px}.auth-security-status{max-width:360px;margin:0;color:#63748a;font-size:13px;line-height:1.45;text-align:center}.auth-security-status.is-error{color:#a83d35}.auth-security-retry{border:0;background:transparent;color:#244b7a;font:650 13px/1.4 Inter,Arial,sans-serif;text-decoration:underline;cursor:pointer}.auth-security-retry:focus-visible{outline:2px solid #244b7a;outline-offset:3px;border-radius:4px}
