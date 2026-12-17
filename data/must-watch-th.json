@@ -168,15 +168,6 @@
       "percent": 31.578947368421062
     },
     {
-      "symbol": "TFI.BK",
-      "name": "Thai Future Incorporation Public Company Limited",
-      "currency": "THB",
-      "price": 0.05,
-      "previousClose": 0.04,
-      "timestamp": 1797481532000,
-      "percent": 25
-    },
-    {
       "symbol": "EVER.BK",
       "name": "Everland Public Company Limited",
       "currency": "THB",
@@ -184,6 +175,15 @@
       "previousClose": 0.05,
       "timestamp": 1797485396000,
       "percent": 19.999999999999996
+    },
+    {
+      "symbol": "TTI.BK",
+      "name": "Thai Textile Industry Public Company Limited",
+      "currency": "THB",
+      "price": 28.9,
+      "previousClose": 24.75,
+      "timestamp": 1797491676000,
+      "percent": 16.767676767676765
     },
     {
       "symbol": "FANCY.BK",
@@ -195,15 +195,6 @@
       "percent": 15.999999999999993
     },
     {
-      "symbol": "AJA.BK",
-      "name": "AJ Advance Technology Public Company Limited",
-      "currency": "THB",
-      "price": 0.11,
-      "previousClose": 0.1,
-      "timestamp": 1797491037000,
-      "percent": 9.999999999999986
-    },
-    {
       "symbol": "TRV.BK",
       "name": "T.R.V. Rubber Products Public Company Limited",
       "currency": "THB",
@@ -213,13 +204,22 @@
       "percent": 9.146341463414643
     },
     {
-      "symbol": "DPAINT.BK",
-      "name": "Delta Paint Public Company Limited",
+      "symbol": "SUPER.BK",
+      "name": "Super Energy Corporation Public Company Limited",
       "currency": "THB",
       "price": 0.12,
       "previousClose": 0.11,
-      "timestamp": 1797484973000,
+      "timestamp": 1797491558000,
       "percent": 9.090909090909083
+    },
+    {
+      "symbol": "RS.BK",
+      "name": "RS Public Company Limited",
+      "currency": "THB",
+      "price": 0.13,
+      "previousClose": 0.12,
+      "timestamp": 1797490680000,
+      "percent": 8.333333333333348
     }
   ],
   "todayCandidates": [
@@ -260,15 +260,6 @@
       "percent": 31.578947368421062
     },
     {
-      "symbol": "TFI.BK",
-      "name": "Thai Future Incorporation Public Company Limited",
-      "currency": "THB",
-      "price": 0.05,
-      "previousClose": 0.04,
-      "timestamp": 1797481532000,
-      "percent": 25
-    },
-    {
       "symbol": "EVER.BK",
       "name": "Everland Public Company Limited",
       "currency": "THB",
@@ -276,6 +267,15 @@
       "previousClose": 0.05,
       "timestamp": 1797485396000,
       "percent": 19.999999999999996
+    },
+    {
+      "symbol": "TTI.BK",
+      "name": "Thai Textile Industry Public Company Limited",
+      "currency": "THB",
+      "price": 28.9,
+      "previousClose": 24.75,
+      "timestamp": 1797491676000,
+      "percent": 16.767676767676765
     },
     {
       "symbol": "FANCY.BK",
@@ -287,15 +287,6 @@
       "percent": 15.999999999999993
     },
     {
-      "symbol": "AJA.BK",
-      "name": "AJ Advance Technology Public Company Limited",
-      "currency": "THB",
-      "price": 0.11,
-      "previousClose": 0.1,
-      "timestamp": 1797491037000,
-      "percent": 9.999999999999986
-    },
-    {
       "symbol": "TRV.BK",
       "name": "T.R.V. Rubber Products Public Company Limited",
       "currency": "THB",
@@ -305,30 +296,12 @@
       "percent": 9.146341463414643
     },
     {
-      "symbol": "DPAINT.BK",
-      "name": "Delta Paint Public Company Limited",
-      "currency": "THB",
-      "price": 0.12,
-      "previousClose": 0.11,
-      "timestamp": 1797484973000,
-      "percent": 9.090909090909083
-    },
-    {
-      "symbol": "EFORL.BK",
-      "name": "E for L Aim Public Company Limited",
-      "currency": "THB",
-      "price": 0.12,
-      "previousClose": 0.11,
-      "timestamp": 1797485292000,
-      "percent": 9.090909090909083
-    },
-    {
       "symbol": "SUPER.BK",
       "name": "Super Energy Corporation Public Company Limited",
       "currency": "THB",
       "price": 0.12,
       "previousClose": 0.11,
-      "timestamp": 1797490705000,
+      "timestamp": 1797491558000,
       "percent": 9.090909090909083
     },
     {
@@ -355,7 +328,7 @@
       "currency": "THB",
       "price": 0.14,
       "previousClose": 0.13,
-      "timestamp": 1797491002000,
+      "timestamp": 1797491445000,
       "percent": 7.692307692307709
     },
     {
@@ -368,12 +341,30 @@
       "percent": 7.14285714285714
     },
     {
+      "symbol": "SQ.BK",
+      "name": "Sahakol Equipment Public Company Limited",
+      "currency": "THB",
+      "price": 0.15,
+      "previousClose": 0.14,
+      "timestamp": 1797491486000,
+      "percent": 7.14285714285714
+    },
+    {
+      "symbol": "J.BK",
+      "name": "JAS Asset Public Company Limited",
+      "currency": "THB",
+      "price": 0.65,
+      "previousClose": 0.61,
+      "timestamp": 1797491313000,
+      "percent": 6.557377049180335
+    },
+    {
       "symbol": "KCM.BK",
       "name": "K.C. Metalsheet Public Company Limited",
       "currency": "THB",
       "price": 0.34,
       "previousClose": 0.32,
-      "timestamp": 1797485397000,
+      "timestamp": 1797491474000,
       "percent": 6.25
     },
     {
@@ -382,44 +373,17 @@
       "currency": "THB",
       "price": 0.71,
       "previousClose": 0.67,
-      "timestamp": 1797491111000,
+      "timestamp": 1797491738000,
       "percent": 5.970149253731338
     },
     {
-      "symbol": "RWI.BK",
-      "name": "Rayong Wire Industries Public Company Limited",
+      "symbol": "BWG.BK",
+      "name": "Better World Green Public Company Limited",
       "currency": "THB",
-      "price": 0.54,
-      "previousClose": 0.51,
-      "timestamp": 1797490989000,
-      "percent": 5.882352941176472
-    },
-    {
-      "symbol": "ARIN.BK",
-      "name": "Arinsiri Land Public Company Limited",
-      "currency": "THB",
-      "price": 0.36,
-      "previousClose": 0.34,
-      "timestamp": 1797491021000,
+      "price": 0.18,
+      "previousClose": 0.17,
+      "timestamp": 1797491699000,
       "percent": 5.88235294117645
-    },
-    {
-      "symbol": "PLANET.BK",
-      "name": "Planet Communications Asia Public Company Limited",
-      "currency": "THB",
-      "price": 0.37,
-      "previousClose": 0.35,
-      "timestamp": 1797485387000,
-      "percent": 5.714285714285716
-    },
-    {
-      "symbol": "SKE.BK",
-      "name": "Sakol Energy Public Company Limited",
-      "currency": "THB",
-      "price": 0.19,
-      "previousClose": 0.18,
-      "timestamp": 1797479651000,
-      "percent": 5.555555555555558
     },
     {
       "symbol": "SR.BK",
@@ -449,22 +413,13 @@
       "percent": 4.918032786885251
     },
     {
-      "symbol": "J.BK",
-      "name": "JAS Asset Public Company Limited",
+      "symbol": "AMARC.BK",
+      "name": "Asia Medical and Agricultural Laboratory and Research Center Public Company Limited",
       "currency": "THB",
-      "price": 0.64,
-      "previousClose": 0.61,
-      "timestamp": 1797491111000,
-      "percent": 4.918032786885251
-    },
-    {
-      "symbol": "SENX.BK",
-      "name": "SEN X Public Company Limited",
-      "currency": "THB",
-      "price": 0.22,
-      "previousClose": 0.21,
-      "timestamp": 1797485136000,
-      "percent": 4.761904761904767
+      "price": 2.9,
+      "previousClose": 2.78,
+      "timestamp": 1797491618000,
+      "percent": 4.316546762589923
     },
     {
       "symbol": "DELTA.BK",
@@ -472,17 +427,17 @@
       "currency": "THB",
       "price": 176,
       "previousClose": 169,
-      "timestamp": 1797491140000,
+      "timestamp": 1797491732000,
       "percent": 4.142011834319526
     },
     {
-      "symbol": "S.BK",
-      "name": "Singha Estate Public Company Limited",
+      "symbol": "RWI.BK",
+      "name": "Rayong Wire Industries Public Company Limited",
       "currency": "THB",
-      "price": 0.52,
-      "previousClose": 0.5,
-      "timestamp": 1797490680000,
-      "percent": 4.0000000000000036
+      "price": 0.53,
+      "previousClose": 0.51,
+      "timestamp": 1797491718000,
+      "percent": 3.9215686274509887
     },
     {
       "symbol": "BGT.BK",
@@ -492,22 +447,67 @@
       "previousClose": 0.27,
       "timestamp": 1797481090000,
       "percent": 3.703703703703698
+    },
+    {
+      "symbol": "BKA.BK",
+      "name": "Buakaew",
+      "currency": "THB",
+      "price": 0.28,
+      "previousClose": 0.27,
+      "timestamp": 1797490860000,
+      "percent": 3.703703703703698
+    },
+    {
+      "symbol": "CRANE.BK",
+      "name": "Chukai Public Company Limited",
+      "currency": "THB",
+      "price": 0.29,
+      "previousClose": 0.28,
+      "timestamp": 1797479756000,
+      "percent": 3.5714285714285587
+    },
+    {
+      "symbol": "THMUI.BK",
+      "name": "Thai Mui Corporation Public Company Limited",
+      "currency": "THB",
+      "price": 0.29,
+      "previousClose": 0.28,
+      "timestamp": 1797491704000,
+      "percent": 3.5714285714285587
+    },
+    {
+      "symbol": "CPANEL.BK",
+      "name": "CPanel Public Company Limited",
+      "currency": "THB",
+      "price": 1.18,
+      "previousClose": 1.14,
+      "timestamp": 1797491533000,
+      "percent": 3.5087719298245723
+    },
+    {
+      "symbol": "GENCO.BK",
+      "name": "General Environmental Conservation Public Company Limited",
+      "currency": "THB",
+      "price": 0.31,
+      "previousClose": 0.3,
+      "timestamp": 1797490696000,
+      "percent": 3.3333333333333437
     }
   ],
   "todayScan": {
     "total": 862,
     "processed": 862,
-    "eligible": 766,
-    "missing": 96,
+    "eligible": 771,
+    "missing": 91,
     "failed": 0,
     "status": "complete",
     "source": "Yahoo Finance · full SET/mai universe",
     "priceBasis": "regular-session price vs previous regular-session close",
     "sessionDate": "2026-12-17",
-    "scheduledSlot": "2026-12-17T14:35[Asia/Bangkok]",
-    "updatedAt": 1797492944687
+    "scheduledSlot": "2026-12-17T14:45[Asia/Bangkok]",
+    "updatedAt": 1797493547091
   },
-  "todayGainersUpdatedAt": 1797492944687,
+  "todayGainersUpdatedAt": 1797493547091,
   "items": [
     {
       "symbol": "INSET.BK",
