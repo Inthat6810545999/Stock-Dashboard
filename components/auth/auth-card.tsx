@@ -93,6 +93,12 @@ export function AuthCard({mode}:{mode:'login'|'signup'}){
     };
   },[siteKey,useGoogleIdentity,markCaptchaLoaded,markCaptchaPassed,markCaptchaExpired,markCaptchaFailed]);
   const googleError=useCallback(()=>setError('Google sign-in could not be completed. Please continue with email.'),[]);
+  function resetCaptcha(){
+    if(!siteKey)return;
+    setCaptchaToken('');
+    setCaptchaStatus('ready');
+    if(turnstileId.current)window.turnstile?.reset(turnstileId.current);
+  }
   const continueWithGoogle=useCallback(async(token:string,nonce:string)=>{
     const shouldRemember=signup||rememberMe;setRememberMePreference(shouldRemember);
     const supabase=getSupabaseBrowserClient(shouldRemember);if(!supabase){setError('Sign-in is temporarily unavailable. Please try again later.');return}
@@ -127,28 +133,32 @@ export function AuthCard({mode}:{mode:'login'|'signup'}){
     setCaptchaToken('');setCaptchaStatus('ready');if(turnstileId.current)window.turnstile?.reset(turnstileId.current);
   }
   async function continueWithEmail(){
+    if(siteKey&&!captchaToken){setError('Complete the security check to continue signing in.');return}
     const shouldRemember=signup||rememberMe;setRememberMePreference(shouldRemember);
     const supabase=getSupabaseBrowserClient(shouldRemember);if(!supabase){setError('Sign-in is temporarily unavailable. Please try again later.');return}
     setBusy(true);setError('');setPasswordError('');setMessage('');
     try{
-      const {error}=await supabase.auth.signInWithOtp({email:email.trim(),options:{shouldCreateUser:signup,...(signup?{data:{terms_version:policyVersion,terms_acknowledged_at:new Date().toISOString()}}:{}),emailRedirectTo:`${window.location.origin}/auth/callback`}});
+      const {error}=await supabase.auth.signInWithOtp({email:email.trim(),options:{shouldCreateUser:signup,...(signup?{data:{terms_version:policyVersion,terms_acknowledged_at:new Date().toISOString()}}:{}),emailRedirectTo:`${window.location.origin}/auth/callback`,...(siteKey?{captchaToken}:{})}});
       if(error)setError(error.status===429?'Too many attempts. Please wait before trying again.':'Could not complete sign-in. Please check your email address and try again.');
       else setMessage(signup?'Check your email for a secure link to verify and finish creating your account.':'If this email has an account, check your inbox for a secure sign-in link.');
-    }catch{setError('Could not complete sign-in. Please try again.')}finally{setBusy(false)}
+    }catch{setError('Could not complete sign-in. Please try again.')}finally{if(siteKey&&captchaToken)resetCaptcha();setBusy(false)}
   }
   async function continueWithPassword(){
+    if(siteKey&&!captchaToken){setPasswordError('Complete the security check to continue signing in.');return}
     setRememberMePreference(rememberMe);
     const supabase=getSupabaseBrowserClient(rememberMe);if(!supabase){setPasswordError('Sign-in is temporarily unavailable. Please try again later.');return}
     setBusy(true);setError('');setPasswordError('');setMessage('');
     try{
-      const {error}=await supabase.auth.signInWithPassword({email:email.trim(),password});
-      if(error){setPasswordError(error.status===429?'Too many attempts. Please wait before trying again.':'Incorrect email or password. Please check your details and try again.');passwordInput.current?.focus();return}
+      const {error}=await supabase.auth.signInWithPassword({email:email.trim(),password,...(siteKey?{captchaToken}:{})});
+      if(error){resetCaptcha();setPasswordError(error.status===429?'Too many attempts. Please wait before trying again.':'Incorrect email or password. Please check your details and try again.');passwordInput.current?.focus();return}
+      resetCaptcha();
       router.replace(afterLogin());
-    }catch{setPasswordError('Sign-in could not be completed. Please try again.');passwordInput.current?.focus()}
+    }catch{resetCaptcha();setPasswordError('Sign-in could not be completed. Please try again.');passwordInput.current?.focus()}
     finally{setBusy(false)}
   }
   function handleEmailSubmit(e:React.FormEvent<HTMLFormElement>){
     e.preventDefault();
+    if(siteKey&&!captchaToken){setError('Complete the security check to continue signing in.');return}
     if(signup){void continueWithEmail();return}
     if(!passwordStep){setEmail(email.trim());setPasswordStep(true);setError('');setMessage('');return}
     void continueWithPassword();
@@ -157,13 +167,6 @@ export function AuthCard({mode}:{mode:'login'|'signup'}){
     <Link className="login-brand" href="/">✦ <span>TOPPICKSTOCK</span></Link>
     <h1>{signup?'Create your TOPPICKSTOCK account':'Log in to TOPPICKSTOCK'}</h1>
     <p className="login-subtitle">{signup?'Create an account to save your watchlist and access it anywhere.':'Save your watchlist and access it anywhere.'}</p>
-    {siteKey&&!useGoogleIdentity&&<div className="auth-security-check">
-      <div ref={captchaContainer} className="auth-turnstile-widget" aria-label="Cloudflare security check"/>
-      <p id="auth-captcha-status" className={`auth-security-status${captchaStatus==='failed'?' is-error':''}`} role={captchaStatus==='failed'?'alert':'status'}>
-        {captchaStatus==='loading'?'Loading security check…':captchaStatus==='failed'?'Security check could not load. Check your connection or content blocker, then retry or use email sign-in.':captchaToken?'Security check complete.':'Complete the security check to continue with Google.'}
-      </p>
-      {captchaStatus==='failed'&&<button type="button" className="auth-security-retry" onClick={retrySecurityCheck}>Retry security check</button>}
-    </div>}
     {useGoogleIdentity
       ? <GoogleIdentityButton onCredential={continueWithGoogle} onError={googleError}/>
       : <button type="button" className={`google-login${busy?' is-busy':''}`} onClick={startGoogleSignIn} disabled={busy||Boolean(siteKey&&!captchaToken)} aria-busy={busy} aria-describedby={siteKey&&!useGoogleIdentity?'auth-captcha-status':undefined}>{busy?<><LoadingMark inline/> Please wait…</>:<><GoogleMark/>Continue with Google</>}</button>}
@@ -173,7 +176,14 @@ export function AuthCard({mode}:{mode:'login'|'signup'}){
       <input id="auth-email" type="email" autoComplete="email" placeholder="Enter your email" required value={email} readOnly={passwordStep} onChange={e=>setEmail(e.target.value)}/>
       {passwordStep&&<><button type="button" className="auth-method-toggle auth-change-email" disabled={busy} onClick={()=>{setPasswordStep(false);setPassword('');setPasswordError('');setError('');setMessage('')}}>Change email</button><label className="sr-only" htmlFor="auth-password">Password</label><input ref={passwordInput} id="auth-password" type="password" autoComplete="current-password" placeholder="Enter your password" autoFocus required value={password} aria-invalid={Boolean(passwordError)} aria-describedby={passwordError?'auth-password-error':undefined} onChange={e=>{setPassword(e.target.value);setPasswordError('')}}/>{passwordError&&<div id="auth-password-error" className="login-error login-error--password" role="alert"><CircleAlert size={19} aria-hidden="true"/><span>{passwordError}</span></div>}</>}
       {!signup&&<label className="remember-me"><input className="remember-me-input" type="checkbox" checked={rememberMe} onChange={e=>{setRememberMe(e.target.checked);setRememberMePreference(e.target.checked)}}/>Remember me</label>}
-      <button className="email-login" disabled={busy||!email.trim()||(passwordStep&&!password)}>{busy?<><LoadingMark inline/> Please wait…</>:signup?'Create account with email':passwordStep?'Log in':'Continue'}</button>
+      {siteKey&&!useGoogleIdentity&&<div className="auth-security-check">
+        <div ref={captchaContainer} className="auth-turnstile-widget" role="group" aria-label="Cloudflare security check"/>
+        <p id="auth-captcha-status" className={`auth-security-status${captchaStatus==='failed'?' is-error':''}`} role={captchaStatus==='failed'?'alert':'status'}>
+          {captchaStatus==='loading'?'Loading security check…':captchaStatus==='failed'?'Security check could not load. Check your connection or content blocker, then retry.':captchaToken?'Security check complete. You can continue.':'Complete the security check to continue signing in.'}
+        </p>
+        {captchaStatus==='failed'&&<button type="button" className="auth-security-retry" onClick={retrySecurityCheck}>Retry security check</button>}
+      </div>}
+      <button className="email-login" disabled={busy||!email.trim()||(passwordStep&&!password)||Boolean(siteKey&&!captchaToken)} aria-describedby={siteKey&&!useGoogleIdentity?'auth-captcha-status':undefined}>{busy?<><LoadingMark inline/> Please wait…</>:signup?'Create account with email':passwordStep?'Log in':'Continue'}</button>
     </form>
     {passwordStep&&<button type="button" className="auth-method-toggle" disabled={busy} onClick={()=>void continueWithEmail()}>Email me a sign-in link instead</button>}
     <p className="auth-policy">By continuing, you agree to the <Link href="/terms">Terms</Link> and acknowledge the <Link href="/privacy">Privacy notice</Link>. Optional analytics is your choice.</p>
