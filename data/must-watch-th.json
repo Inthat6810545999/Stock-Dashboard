@@ -218,7 +218,7 @@
       "currency": "THB",
       "price": 0.6,
       "previousClose": 0.5,
-      "timestamp": 1797577478000,
+      "timestamp": 1797578095000,
       "percent": 19.999999999999996
     }
   ],
@@ -310,7 +310,7 @@
       "currency": "THB",
       "price": 0.6,
       "previousClose": 0.5,
-      "timestamp": 1797577478000,
+      "timestamp": 1797578095000,
       "percent": 19.999999999999996
     },
     {
@@ -332,22 +332,13 @@
       "percent": 9.090909090909083
     },
     {
-      "symbol": "SCM.BK",
-      "name": "Successmore Being Public Company Limited",
-      "currency": "THB",
-      "price": 0.13,
-      "previousClose": 0.12,
-      "timestamp": 1797571607000,
-      "percent": 8.333333333333348
-    },
-    {
       "symbol": "KGEN.BK",
       "name": "King Gen Public Company Limited",
       "currency": "THB",
-      "price": 1.83,
+      "price": 1.84,
       "previousClose": 1.69,
-      "timestamp": 1797577523000,
-      "percent": 8.284023668639051
+      "timestamp": 1797578072000,
+      "percent": 8.875739644970416
     },
     {
       "symbol": "EMPIRE.BK",
@@ -355,17 +346,8 @@
       "currency": "THB",
       "price": 0.14,
       "previousClose": 0.13,
-      "timestamp": 1797577469000,
+      "timestamp": 1797577869000,
       "percent": 7.692307692307709
-    },
-    {
-      "symbol": "TIGER.BK",
-      "name": "Thai Enger Holding Public Company Limited",
-      "currency": "THB",
-      "price": 0.43,
-      "previousClose": 0.4,
-      "timestamp": 1797577389000,
-      "percent": 7.499999999999996
     },
     {
       "symbol": "CHIC.BK",
@@ -391,8 +373,17 @@
       "currency": "THB",
       "price": 0.15,
       "previousClose": 0.14,
-      "timestamp": 1797571134000,
+      "timestamp": 1797577925000,
       "percent": 7.14285714285714
+    },
+    {
+      "symbol": "UMS.BK",
+      "name": "Unique Mining Services Public Company Limited",
+      "currency": "THB",
+      "price": 0.62,
+      "previousClose": 0.58,
+      "timestamp": 1797578164000,
+      "percent": 6.896551724137945
     },
     {
       "symbol": "ALPHAX.BK",
@@ -404,13 +395,13 @@
       "percent": 6.666666666666665
     },
     {
-      "symbol": "NAT.BK",
-      "name": "NAT Absolute Technologies Public Company Limited",
+      "symbol": "ANAN.BK",
+      "name": "Ananda Development Public Company Limited",
       "currency": "THB",
-      "price": 2.26,
-      "previousClose": 2.12,
-      "timestamp": 1797577484000,
-      "percent": 6.603773584905648
+      "price": 0.32,
+      "previousClose": 0.3,
+      "timestamp": 1797577927000,
+      "percent": 6.666666666666665
     },
     {
       "symbol": "BLESS.BK",
@@ -427,7 +418,7 @@
       "currency": "THB",
       "price": 0.18,
       "previousClose": 0.17,
-      "timestamp": 1797577338000,
+      "timestamp": 1797577883000,
       "percent": 5.88235294117645
     },
     {
@@ -445,7 +436,7 @@
       "currency": "THB",
       "price": 0.56,
       "previousClose": 0.53,
-      "timestamp": 1797577487000,
+      "timestamp": 1797577944000,
       "percent": 5.660377358490565
     },
     {
@@ -454,7 +445,7 @@
       "currency": "THB",
       "price": 0.57,
       "previousClose": 0.54,
-      "timestamp": 1797577092000,
+      "timestamp": 1797577929000,
       "percent": 5.555555555555536
     },
     {
@@ -467,13 +458,31 @@
       "percent": 5.263157894736836
     },
     {
-      "symbol": "TPL.BK",
-      "name": "Thai Parcels Public Company Limited",
+      "symbol": "SENX.BK",
+      "name": "SEN X Public Company Limited",
       "currency": "THB",
-      "price": 0.41,
-      "previousClose": 0.39,
-      "timestamp": 1797570885000,
-      "percent": 5.12820512820511
+      "price": 0.21,
+      "previousClose": 0.2,
+      "timestamp": 1797577746000,
+      "percent": 4.999999999999982
+    },
+    {
+      "symbol": "TIGER.BK",
+      "name": "Thai Enger Holding Public Company Limited",
+      "currency": "THB",
+      "price": 0.42,
+      "previousClose": 0.4,
+      "timestamp": 1797577828000,
+      "percent": 4.999999999999982
+    },
+    {
+      "symbol": "NAT.BK",
+      "name": "NAT Absolute Technologies Public Company Limited",
+      "currency": "THB",
+      "price": 2.22,
+      "previousClose": 2.12,
+      "timestamp": 1797578118000,
+      "percent": 4.716981132075482
     },
     {
       "symbol": "GST.BK",
@@ -481,33 +490,24 @@
       "currency": "THB",
       "price": 8.44,
       "previousClose": 8.06,
-      "timestamp": 1797577487000,
+      "timestamp": 1797578097000,
       "percent": 4.714640198511155
-    },
-    {
-      "symbol": "CEN.BK",
-      "name": "Capital Engineering Network Public Company Limited",
-      "currency": "THB",
-      "price": 0.47,
-      "previousClose": 0.45,
-      "timestamp": 1797576911000,
-      "percent": 4.444444444444429
     }
   ],
   "todayScan": {
     "total": 862,
     "processed": 862,
-    "eligible": 774,
-    "missing": 88,
+    "eligible": 777,
+    "missing": 85,
     "failed": 0,
     "status": "complete",
     "source": "Yahoo Finance · full SET/mai universe",
     "priceBasis": "regular-session price vs previous regular-session close",
     "sessionDate": "2026-12-18",
-    "scheduledSlot": "2026-12-18T14:35[Asia/Bangkok]",
-    "updatedAt": 1797579353099
+    "scheduledSlot": "2026-12-18T14:45[Asia/Bangkok]",
+    "updatedAt": 1797579968966
   },
-  "todayGainersUpdatedAt": 1797579353099,
+  "todayGainersUpdatedAt": 1797579968966,
   "items": [
     {
       "symbol": "INSET.BK",
