@@ -314,31 +314,22 @@
       "percent": 12.5
     },
     {
-      "symbol": "PEER.BK",
-      "name": "Peer For You Public Company Limited",
+      "symbol": "SUPER.BK",
+      "name": "Super Energy Corporation Public Company Limited",
       "currency": "THB",
       "price": 0.12,
       "previousClose": 0.11,
-      "timestamp": 1797571679000,
+      "timestamp": 1797579046000,
       "percent": 9.090909090909083
     },
     {
       "symbol": "KGEN.BK",
       "name": "King Gen Public Company Limited",
       "currency": "THB",
-      "price": 1.84,
+      "price": 1.83,
       "previousClose": 1.69,
-      "timestamp": 1797578719000,
-      "percent": 8.875739644970416
-    },
-    {
-      "symbol": "YGG.BK",
-      "name": "Yggdrazil Group Public Company Limited",
-      "currency": "THB",
-      "price": 0.13,
-      "previousClose": 0.12,
-      "timestamp": 1797578369000,
-      "percent": 8.333333333333348
+      "timestamp": 1797579280000,
+      "percent": 8.284023668639051
     },
     {
       "symbol": "EMPIRE.BK",
@@ -346,17 +337,8 @@
       "currency": "THB",
       "price": 0.14,
       "previousClose": 0.13,
-      "timestamp": 1797578709000,
+      "timestamp": 1797579109000,
       "percent": 7.692307692307709
-    },
-    {
-      "symbol": "TIGER.BK",
-      "name": "Thai Enger Holding Public Company Limited",
-      "currency": "THB",
-      "price": 0.43,
-      "previousClose": 0.4,
-      "timestamp": 1797578464000,
-      "percent": 7.499999999999996
     },
     {
       "symbol": "CHIC.BK",
@@ -366,15 +348,6 @@
       "previousClose": 0.27,
       "timestamp": 1797564618000,
       "percent": 7.407407407407396
-    },
-    {
-      "symbol": "DCON.BK",
-      "name": "Dcon Products Public Company Limited",
-      "currency": "THB",
-      "price": 0.15,
-      "previousClose": 0.14,
-      "timestamp": 1797571795000,
-      "percent": 7.14285714285714
     },
     {
       "symbol": "RICHY.BK",
@@ -391,7 +364,7 @@
       "currency": "THB",
       "price": 0.16,
       "previousClose": 0.15,
-      "timestamp": 1797571146000,
+      "timestamp": 1797579099000,
       "percent": 6.666666666666665
     },
     {
@@ -409,7 +382,7 @@
       "currency": "THB",
       "price": 2.26,
       "previousClose": 2.12,
-      "timestamp": 1797578653000,
+      "timestamp": 1797578830000,
       "percent": 6.603773584905648
     },
     {
@@ -427,7 +400,7 @@
       "currency": "THB",
       "price": 0.18,
       "previousClose": 0.17,
-      "timestamp": 1797578741000,
+      "timestamp": 1797579171000,
       "percent": 5.88235294117645
     },
     {
@@ -445,7 +418,7 @@
       "currency": "THB",
       "price": 0.56,
       "previousClose": 0.53,
-      "timestamp": 1797578741000,
+      "timestamp": 1797579176000,
       "percent": 5.660377358490565
     },
     {
@@ -476,12 +449,21 @@
       "percent": 4.999999999999982
     },
     {
+      "symbol": "TIGER.BK",
+      "name": "Thai Enger Holding Public Company Limited",
+      "currency": "THB",
+      "price": 0.42,
+      "previousClose": 0.4,
+      "timestamp": 1797579215000,
+      "percent": 4.999999999999982
+    },
+    {
       "symbol": "GST.BK",
       "name": "Gulf Space Technology Public Company Limited",
       "currency": "THB",
       "price": 8.44,
       "previousClose": 8.06,
-      "timestamp": 1797578450000,
+      "timestamp": 1797579309000,
       "percent": 4.714640198511155
     },
     {
@@ -492,22 +474,40 @@
       "previousClose": 0.45,
       "timestamp": 1797578232000,
       "percent": 4.444444444444429
+    },
+    {
+      "symbol": "SANKO.BK",
+      "name": "Sanko Diecasting (Thailand) Public Company Limited",
+      "currency": "THB",
+      "price": 1.03,
+      "previousClose": 0.99,
+      "timestamp": 1797577959000,
+      "percent": 4.040404040404044
+    },
+    {
+      "symbol": "PANEL.BK",
+      "name": "Panelesmatic Solutions Public Company Limited",
+      "currency": "THB",
+      "price": 1.3,
+      "previousClose": 1.25,
+      "timestamp": 1797579295000,
+      "percent": 4.0000000000000036
     }
   ],
   "todayScan": {
     "total": 862,
     "processed": 862,
-    "eligible": 778,
-    "missing": 84,
+    "eligible": 782,
+    "missing": 80,
     "failed": 0,
     "status": "complete",
     "source": "Yahoo Finance · full SET/mai universe",
     "priceBasis": "regular-session price vs previous regular-session close",
     "sessionDate": "2026-12-18",
-    "scheduledSlot": "2026-12-18T14:55[Asia/Bangkok]",
-    "updatedAt": 1797580546097
+    "scheduledSlot": "2026-12-18T15:05[Asia/Bangkok]",
+    "updatedAt": 1797581144549
   },
-  "todayGainersUpdatedAt": 1797580546097,
+  "todayGainersUpdatedAt": 1797581144549,
   "items": [
     {
       "symbol": "INSET.BK",
