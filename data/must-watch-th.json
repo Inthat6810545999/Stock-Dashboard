@@ -218,7 +218,7 @@
       "currency": "THB",
       "price": 0.6,
       "previousClose": 0.5,
-      "timestamp": 1797580569000,
+      "timestamp": 1797581643000,
       "percent": 19.999999999999996
     }
   ],
@@ -310,7 +310,7 @@
       "currency": "THB",
       "price": 0.6,
       "previousClose": 0.5,
-      "timestamp": 1797580569000,
+      "timestamp": 1797581643000,
       "percent": 19.999999999999996
     },
     {
@@ -332,6 +332,15 @@
       "percent": 12.5
     },
     {
+      "symbol": "KGEN.BK",
+      "name": "King Gen Public Company Limited",
+      "currency": "THB",
+      "price": 1.82,
+      "previousClose": 1.69,
+      "timestamp": 1797581435000,
+      "percent": 7.692307692307709
+    },
+    {
       "symbol": "CHIC.BK",
       "name": "Chic Republic Public Company Limited",
       "currency": "THB",
@@ -348,15 +357,6 @@
       "previousClose": 0.14,
       "timestamp": 1797577925000,
       "percent": 7.14285714285714
-    },
-    {
-      "symbol": "KGEN.BK",
-      "name": "King Gen Public Company Limited",
-      "currency": "THB",
-      "price": 1.81,
-      "previousClose": 1.69,
-      "timestamp": 1797581103000,
-      "percent": 7.100591715976345
     },
     {
       "symbol": "ALPHAX.BK",
@@ -382,7 +382,7 @@
       "currency": "THB",
       "price": 0.18,
       "previousClose": 0.17,
-      "timestamp": 1797580966000,
+      "timestamp": 1797581753000,
       "percent": 5.88235294117645
     },
     {
@@ -409,7 +409,7 @@
       "currency": "THB",
       "price": 0.57,
       "previousClose": 0.54,
-      "timestamp": 1797580090000,
+      "timestamp": 1797581208000,
       "percent": 5.555555555555536
     },
     {
@@ -420,6 +420,15 @@
       "previousClose": 85.5,
       "timestamp": 1797569547000,
       "percent": 5.263157894736836
+    },
+    {
+      "symbol": "GST.BK",
+      "name": "Gulf Space Technology Public Company Limited",
+      "currency": "THB",
+      "price": 8.48,
+      "previousClose": 8.06,
+      "timestamp": 1797581675000,
+      "percent": 5.210918114143914
     },
     {
       "symbol": "UMS.BK",
@@ -445,17 +454,8 @@
       "currency": "THB",
       "price": 0.42,
       "previousClose": 0.4,
-      "timestamp": 1797580881000,
+      "timestamp": 1797581722000,
       "percent": 4.999999999999982
-    },
-    {
-      "symbol": "GST.BK",
-      "name": "Gulf Space Technology Public Company Limited",
-      "currency": "THB",
-      "price": 8.44,
-      "previousClose": 8.06,
-      "timestamp": 1797581158000,
-      "percent": 4.714640198511155
     },
     {
       "symbol": "CEN.BK",
@@ -467,12 +467,21 @@
       "percent": 4.444444444444429
     },
     {
+      "symbol": "SANKO.BK",
+      "name": "Sanko Diecasting (Thailand) Public Company Limited",
+      "currency": "THB",
+      "price": 1.03,
+      "previousClose": 0.99,
+      "timestamp": 1797581401000,
+      "percent": 4.040404040404044
+    },
+    {
       "symbol": "PMTA.BK",
       "name": "PM Thoresen Asia Holdings Public Company Limited",
       "currency": "THB",
       "price": 8.5,
       "previousClose": 8.18,
-      "timestamp": 1797565095000,
+      "timestamp": 1797581239000,
       "percent": 3.9119804400977953
     },
     {
@@ -481,33 +490,24 @@
       "currency": "THB",
       "price": 15.4,
       "previousClose": 14.85,
-      "timestamp": 1797581115000,
+      "timestamp": 1797581734000,
       "percent": 3.703703703703698
-    },
-    {
-      "symbol": "IVL.BK",
-      "name": "Indorama Ventures Public Company Limited",
-      "currency": "THB",
-      "price": 23.85,
-      "previousClose": 23,
-      "timestamp": 1797581159000,
-      "percent": 3.6956521739130554
     }
   ],
   "todayScan": {
     "total": 862,
     "processed": 862,
-    "eligible": 786,
-    "missing": 76,
+    "eligible": 787,
+    "missing": 75,
     "failed": 0,
     "status": "complete",
     "source": "Yahoo Finance · full SET/mai universe",
     "priceBasis": "regular-session price vs previous regular-session close",
     "sessionDate": "2026-12-18",
-    "scheduledSlot": "2026-12-18T15:35[Asia/Bangkok]",
-    "updatedAt": 1797582969560
+    "scheduledSlot": "2026-12-18T15:45[Asia/Bangkok]",
+    "updatedAt": 1797583559357
   },
-  "todayGainersUpdatedAt": 1797582969560,
+  "todayGainersUpdatedAt": 1797583559357,
   "items": [
     {
       "symbol": "INSET.BK",
