@@ -10,7 +10,7 @@ import {AccountControls} from '@/components/legal/account-controls';
 import {BillingControls} from '@/components/legal/billing-controls';
 import {ThemePicker} from '@/components/theme-picker';
 import {SettingsLanguage} from '@/components/settings-language';
-const contactEmail='first260549@gmail.com';
+const contactEmail='toppickstock.com@gmail.com';
 export default function SettingsPage(){
  const router=useRouter();
  const [part,setPart]=useState('general'),[query,setQuery]=useState('');
