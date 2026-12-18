@@ -216,10 +216,10 @@
       "symbol": "PTC.BK",
       "name": "Premier Tank Corporation Public Company Limited",
       "currency": "THB",
-      "price": 0.59,
+      "price": 0.6,
       "previousClose": 0.5,
-      "timestamp": 1797579673000,
-      "percent": 17.999999999999993
+      "timestamp": 1797580495000,
+      "percent": 19.999999999999996
     }
   ],
   "todayCandidates": [
@@ -308,10 +308,10 @@
       "symbol": "PTC.BK",
       "name": "Premier Tank Corporation Public Company Limited",
       "currency": "THB",
-      "price": 0.59,
+      "price": 0.6,
       "previousClose": 0.5,
-      "timestamp": 1797579673000,
-      "percent": 17.999999999999993
+      "timestamp": 1797580495000,
+      "percent": 19.999999999999996
     },
     {
       "symbol": "EMPIRE.BK",
@@ -319,7 +319,7 @@
       "currency": "THB",
       "price": 0.15,
       "previousClose": 0.13,
-      "timestamp": 1797579652000,
+      "timestamp": 1797580280000,
       "percent": 15.384615384615374
     },
     {
@@ -341,12 +341,21 @@
       "percent": 9.090909090909083
     },
     {
+      "symbol": "YGG.BK",
+      "name": "Yggdrazil Group Public Company Limited",
+      "currency": "THB",
+      "price": 0.13,
+      "previousClose": 0.12,
+      "timestamp": 1797580367000,
+      "percent": 8.333333333333348
+    },
+    {
       "symbol": "KGEN.BK",
       "name": "King Gen Public Company Limited",
       "currency": "THB",
       "price": 1.83,
       "previousClose": 1.69,
-      "timestamp": 1797579921000,
+      "timestamp": 1797580461000,
       "percent": 8.284023668639051
     },
     {
@@ -386,15 +395,6 @@
       "percent": 6.666666666666665
     },
     {
-      "symbol": "NAT.BK",
-      "name": "NAT Absolute Technologies Public Company Limited",
-      "currency": "THB",
-      "price": 2.26,
-      "previousClose": 2.12,
-      "timestamp": 1797578830000,
-      "percent": 6.603773584905648
-    },
-    {
       "symbol": "BLESS.BK",
       "name": "Bless Asset Group Public Company Limited",
       "currency": "THB",
@@ -409,7 +409,7 @@
       "currency": "THB",
       "price": 0.18,
       "previousClose": 0.17,
-      "timestamp": 1797579826000,
+      "timestamp": 1797580346000,
       "percent": 5.88235294117645
     },
     {
@@ -420,6 +420,15 @@
       "previousClose": 0.35,
       "timestamp": 1797576911000,
       "percent": 5.714285714285716
+    },
+    {
+      "symbol": "NAT.BK",
+      "name": "NAT Absolute Technologies Public Company Limited",
+      "currency": "THB",
+      "price": 2.24,
+      "previousClose": 2.12,
+      "timestamp": 1797580515000,
+      "percent": 5.660377358490565
     },
     {
       "symbol": "RWI.BK",
@@ -436,7 +445,7 @@
       "currency": "THB",
       "price": 0.57,
       "previousClose": 0.54,
-      "timestamp": 1797578224000,
+      "timestamp": 1797580090000,
       "percent": 5.555555555555536
     },
     {
@@ -454,7 +463,7 @@
       "currency": "THB",
       "price": 0.21,
       "previousClose": 0.2,
-      "timestamp": 1797577746000,
+      "timestamp": 1797579966000,
       "percent": 4.999999999999982
     },
     {
@@ -463,7 +472,7 @@
       "currency": "THB",
       "price": 8.44,
       "previousClose": 8.06,
-      "timestamp": 1797579812000,
+      "timestamp": 1797580291000,
       "percent": 4.714640198511155
     },
     {
@@ -472,7 +481,7 @@
       "currency": "THB",
       "price": 0.91,
       "previousClose": 0.87,
-      "timestamp": 1797579475000,
+      "timestamp": 1797580076000,
       "percent": 4.597701149425282
     },
     {
@@ -481,33 +490,24 @@
       "currency": "THB",
       "price": 0.47,
       "previousClose": 0.45,
-      "timestamp": 1797579568000,
+      "timestamp": 1797580119000,
       "percent": 4.444444444444429
-    },
-    {
-      "symbol": "SANKO.BK",
-      "name": "Sanko Diecasting (Thailand) Public Company Limited",
-      "currency": "THB",
-      "price": 1.03,
-      "previousClose": 0.99,
-      "timestamp": 1797579509000,
-      "percent": 4.040404040404044
     }
   ],
   "todayScan": {
     "total": 862,
     "processed": 862,
-    "eligible": 783,
-    "missing": 79,
+    "eligible": 785,
+    "missing": 77,
     "failed": 0,
     "status": "complete",
     "source": "Yahoo Finance · full SET/mai universe",
     "priceBasis": "regular-session price vs previous regular-session close",
     "sessionDate": "2026-12-18",
-    "scheduledSlot": "2026-12-18T15:15[Asia/Bangkok]",
-    "updatedAt": 1797581745545
+    "scheduledSlot": "2026-12-18T15:25[Asia/Bangkok]",
+    "updatedAt": 1797582351634
   },
-  "todayGainersUpdatedAt": 1797581745545,
+  "todayGainersUpdatedAt": 1797582351634,
   "items": [
     {
       "symbol": "INSET.BK",
