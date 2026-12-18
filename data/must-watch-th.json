@@ -200,7 +200,7 @@
       "currency": "THB",
       "price": 0.61,
       "previousClose": 0.5,
-      "timestamp": 1797583557000,
+      "timestamp": 1797584153000,
       "percent": 21.999999999999996
     },
     {
@@ -292,7 +292,7 @@
       "currency": "THB",
       "price": 0.61,
       "previousClose": 0.5,
-      "timestamp": 1797583557000,
+      "timestamp": 1797584153000,
       "percent": 21.999999999999996
     },
     {
@@ -346,7 +346,7 @@
       "currency": "THB",
       "price": 1.82,
       "previousClose": 1.69,
-      "timestamp": 1797583416000,
+      "timestamp": 1797583962000,
       "percent": 7.692307692307709
     },
     {
@@ -356,15 +356,6 @@
       "price": 0.29,
       "previousClose": 0.27,
       "timestamp": 1797564618000,
-      "percent": 7.407407407407396
-    },
-    {
-      "symbol": "KASET.BK",
-      "name": "Thai Ha Public Company Limited",
-      "currency": "THB",
-      "price": 0.58,
-      "previousClose": 0.54,
-      "timestamp": 1797582230000,
       "percent": 7.407407407407396
     },
     {
@@ -386,15 +377,6 @@
       "percent": 6.666666666666665
     },
     {
-      "symbol": "NAT.BK",
-      "name": "NAT Absolute Technologies Public Company Limited",
-      "currency": "THB",
-      "price": 2.26,
-      "previousClose": 2.12,
-      "timestamp": 1797583553000,
-      "percent": 6.603773584905648
-    },
-    {
       "symbol": "BLESS.BK",
       "name": "Bless Asset Group Public Company Limited",
       "currency": "THB",
@@ -409,8 +391,26 @@
       "currency": "THB",
       "price": 0.18,
       "previousClose": 0.17,
-      "timestamp": 1797583383000,
+      "timestamp": 1797584092000,
       "percent": 5.88235294117645
+    },
+    {
+      "symbol": "GST.BK",
+      "name": "Gulf Space Technology Public Company Limited",
+      "currency": "THB",
+      "price": 8.52,
+      "previousClose": 8.06,
+      "timestamp": 1797584137000,
+      "percent": 5.707196029776673
+    },
+    {
+      "symbol": "NAT.BK",
+      "name": "NAT Absolute Technologies Public Company Limited",
+      "currency": "THB",
+      "price": 2.24,
+      "previousClose": 2.12,
+      "timestamp": 1797584156000,
+      "percent": 5.660377358490565
     },
     {
       "symbol": "RWI.BK",
@@ -418,17 +418,17 @@
       "currency": "THB",
       "price": 0.56,
       "previousClose": 0.53,
-      "timestamp": 1797582810000,
+      "timestamp": 1797583980000,
       "percent": 5.660377358490565
     },
     {
-      "symbol": "GST.BK",
-      "name": "Gulf Space Technology Public Company Limited",
+      "symbol": "KASET.BK",
+      "name": "Thai Ha Public Company Limited",
       "currency": "THB",
-      "price": 8.48,
-      "previousClose": 8.06,
-      "timestamp": 1797583556000,
-      "percent": 5.210918114143914
+      "price": 0.57,
+      "previousClose": 0.54,
+      "timestamp": 1797583811000,
+      "percent": 5.555555555555536
     },
     {
       "symbol": "SENX.BK",
@@ -436,17 +436,17 @@
       "currency": "THB",
       "price": 0.21,
       "previousClose": 0.2,
-      "timestamp": 1797579966000,
+      "timestamp": 1797584008000,
       "percent": 4.999999999999982
     },
     {
-      "symbol": "TIGER.BK",
-      "name": "Thai Enger Holding Public Company Limited",
+      "symbol": "KSL.BK",
+      "name": "Khon Kaen Sugar Industry Public Company Limited",
       "currency": "THB",
-      "price": 0.42,
-      "previousClose": 0.4,
-      "timestamp": 1797583536000,
-      "percent": 4.999999999999982
+      "price": 1.55,
+      "previousClose": 1.48,
+      "timestamp": 1797584134000,
+      "percent": 4.729729729729737
     },
     {
       "symbol": "ADB.BK",
@@ -470,19 +470,10 @@
       "symbol": "IVL.BK",
       "name": "Indorama Ventures Public Company Limited",
       "currency": "THB",
-      "price": 24,
+      "price": 23.95,
       "previousClose": 23,
-      "timestamp": 1797583535000,
-      "percent": 4.347826086956519
-    },
-    {
-      "symbol": "KSL.BK",
-      "name": "Khon Kaen Sugar Industry Public Company Limited",
-      "currency": "THB",
-      "price": 1.54,
-      "previousClose": 1.48,
-      "timestamp": 1797583535000,
-      "percent": 4.054054054054057
+      "timestamp": 1797584167000,
+      "percent": 4.130434782608683
     },
     {
       "symbol": "SANKO.BK",
@@ -492,22 +483,31 @@
       "previousClose": 0.99,
       "timestamp": 1797581876000,
       "percent": 4.040404040404044
+    },
+    {
+      "symbol": "ADD.BK",
+      "name": "AddTech Hub Public Company Limited",
+      "currency": "THB",
+      "price": 3.34,
+      "previousClose": 3.22,
+      "timestamp": 1797583367000,
+      "percent": 3.7267080745341463
     }
   ],
   "todayScan": {
     "total": 862,
     "processed": 862,
-    "eligible": 794,
-    "missing": 68,
+    "eligible": 795,
+    "missing": 67,
     "failed": 0,
     "status": "complete",
     "source": "Yahoo Finance · full SET/mai universe",
     "priceBasis": "regular-session price vs previous regular-session close",
     "sessionDate": "2026-12-18",
-    "scheduledSlot": "2026-12-18T16:15[Asia/Bangkok]",
-    "updatedAt": 1797585362375
+    "scheduledSlot": "2026-12-18T16:25[Asia/Bangkok]",
+    "updatedAt": 1797585975747
   },
-  "todayGainersUpdatedAt": 1797585362375,
+  "todayGainersUpdatedAt": 1797585975747,
   "items": [
     {
       "symbol": "INSET.BK",
