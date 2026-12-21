@@ -492,9 +492,9 @@
   "priceScan": {
     "total": 5422,
     "processed": 5422,
-    "eligible": 4982,
+    "eligible": 4973,
     "excluded": 1,
-    "missing": 439,
+    "missing": 448,
     "failed": 0,
     "status": "complete"
   },
@@ -1818,9 +1818,9 @@
     "failed": 0,
     "status": "complete",
     "source": "Yahoo Finance · full US exchange-listed universe",
-    "updatedAt": 1797730164033
+    "updatedAt": 1797817334724
   },
-  "todayGainersUpdatedAt": 1797730164033,
+  "todayGainersUpdatedAt": 1797817334724,
   "items": [
     {
       "symbol": "SNDK",
@@ -2168,7 +2168,7 @@
         "name": "Imperial Petroleum Inc.",
         "currency": "USD",
         "price": 3.95,
-        "pe": 2.015306,
+        "pe": 1.4416058,
         "forwardPe": 2.123656,
         "salesGrowth": 0.639,
         "marketCap": 180204752,
@@ -2262,18 +2262,6 @@
         "score": 21.848367349618705
       },
       {
-        "symbol": "CVI",
-        "name": "CVR Energy, Inc.",
-        "currency": "USD",
-        "price": 25.79,
-        "pe": 9.806084,
-        "forwardPe": 3.2154064,
-        "salesGrowth": 0.688,
-        "marketCap": 3164499968,
-        "timestamp": 1797627603000,
-        "score": 21.396984219475335
-      },
-      {
         "symbol": "SBSW",
         "name": "Sibanye Stillwater Limited",
         "currency": "USD",
@@ -2308,6 +2296,18 @@
         "marketCap": 2107065856,
         "timestamp": 1797627601000,
         "score": 18.646777438626557
+      },
+      {
+        "symbol": "CVI",
+        "name": "CVR Energy, Inc.",
+        "currency": "USD",
+        "price": 25.79,
+        "pe": 9.412409,
+        "forwardPe": 3.7946002,
+        "salesGrowth": 0.688,
+        "marketCap": 3164499968,
+        "timestamp": 1797627603000,
+        "score": 18.131027347755897
       }
     ],
     "large": [
@@ -2364,12 +2364,12 @@
         "name": "Pinnacle Financial Partners, Inc.",
         "currency": "USD",
         "price": 84.4,
-        "pe": 11.298528,
-        "forwardPe": 7.2859936,
+        "pe": 11.238349,
+        "forwardPe": 7.294211,
         "salesGrowth": 1.395,
         "marketCap": 12754658304,
         "timestamp": 1797627603000,
-        "score": 19.146324805994887
+        "score": 19.124755233979386
       },
       {
         "symbol": "FRO",
@@ -2488,7 +2488,7 @@
         "name": "Ladder Capital Corp",
         "currency": "USD",
         "price": 8.88,
-        "pe": 11.240506,
+        "pe": 11.384616,
         "forwardPe": 8.4227295,
         "salesGrowth": 0.964,
         "marketCap": 1118808960,
@@ -2508,6 +2508,18 @@
         "score": 11.17013344169289
       },
       {
+        "symbol": "BKV",
+        "name": "BKV Corporation",
+        "currency": "USD",
+        "price": 10.66,
+        "pe": 4.935185,
+        "forwardPe": 3.5497835,
+        "salesGrowth": 0.375,
+        "marketCap": 1130080640,
+        "timestamp": 1797627602000,
+        "score": 10.564024538397904
+      },
+      {
         "symbol": "AGRO",
         "name": "Adecoagro S.A.",
         "currency": "USD",
@@ -2518,18 +2530,6 @@
         "marketCap": 1209087104,
         "timestamp": 1797627603000,
         "score": 10.257585256232783
-      },
-      {
-        "symbol": "BKV",
-        "name": "BKV Corporation",
-        "currency": "USD",
-        "price": 10.66,
-        "pe": 4.9581394,
-        "forwardPe": 3.754182,
-        "salesGrowth": 0.375,
-        "marketCap": 1130080640,
-        "timestamp": 1797627602000,
-        "score": 9.98886042285643
       },
       {
         "symbol": "EFC",
@@ -2630,18 +2630,6 @@
         "score": 21.848367349618705
       },
       {
-        "symbol": "CVI",
-        "name": "CVR Energy, Inc.",
-        "currency": "USD",
-        "price": 25.79,
-        "pe": 9.806084,
-        "forwardPe": 3.2154064,
-        "salesGrowth": 0.688,
-        "marketCap": 3164499968,
-        "timestamp": 1797627603000,
-        "score": 21.396984219475335
-      },
-      {
         "symbol": "SBSW",
         "name": "Sibanye Stillwater Limited",
         "currency": "USD",
@@ -2676,6 +2664,18 @@
         "marketCap": 2107065856,
         "timestamp": 1797627601000,
         "score": 18.646777438626557
+      },
+      {
+        "symbol": "CVI",
+        "name": "CVR Energy, Inc.",
+        "currency": "USD",
+        "price": 25.79,
+        "pe": 9.412409,
+        "forwardPe": 3.7946002,
+        "salesGrowth": 0.688,
+        "marketCap": 3164499968,
+        "timestamp": 1797627603000,
+        "score": 18.131027347755897
       }
     ],
     "large": [
@@ -2732,12 +2732,12 @@
         "name": "Pinnacle Financial Partners, Inc.",
         "currency": "USD",
         "price": 84.4,
-        "pe": 11.298528,
-        "forwardPe": 7.2859936,
+        "pe": 11.238349,
+        "forwardPe": 7.294211,
         "salesGrowth": 1.395,
         "marketCap": 12754658304,
         "timestamp": 1797627603000,
-        "score": 19.146324805994887
+        "score": 19.124755233979386
       },
       {
         "symbol": "FRO",
@@ -2803,7 +2803,7 @@
   },
   "checked": 5422,
   "failed": 0,
-  "updatedAt": 1797730164041,
+  "updatedAt": 1797817334734,
   "market": "us",
   "universe": "US exchange-listed equities from Nasdaq Trader; excludes OTC, funds, preferred shares, warrants, rights and units.",
   "scan": {
@@ -2813,8 +2813,8 @@
     "excluded": 3177,
     "missing": 1626,
     "failed": 0,
-    "startedAt": 1797729710599,
-    "directoryAt": 1797729710599,
+    "startedAt": 1797816776971,
+    "directoryAt": 1797816776971,
     "sources": [
       "https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt",
       "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt"
