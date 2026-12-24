@@ -71,7 +71,7 @@ export function BillingControls({checkoutResult=null}:BillingControlsProps){
  }
 
  if(loading)return <JournalLoading>Loading membership status…</JournalLoading>;
- if(!state)return <>{checkoutResult&&notice&&<p role="status">{notice}</p>}<p>View your plan, renewal and cancellation details here. Signing in is required to load private billing information.</p><p><Link href="/login">Sign in</Link></p>{error&&<p role="alert" className="billing-error">{error}</p>}</>;
+ if(!state)return <>{checkoutResult&&notice&&<p role="status">{notice}</p>}<p>View your plan, renewal and cancellation details here. Signing in is required to load private billing information.</p><p><a href="/login">Sign in</a></p>{error&&<p role="alert" className="billing-error">{error}</p>}</>;
  const sub=state.subscription;
  const periodEnd=dateLabel(sub?.current_period_end??null);
  const canStartPlan=Boolean(sub&&['canceled','incomplete_expired'].includes(sub.status));

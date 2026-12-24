@@ -1,7 +1,6 @@
 'use client';
 import {JournalLoading} from '@/components/ui/journal-loading';
 import {useEffect,useState,type ReactNode} from 'react';
-import Link from 'next/link';
 import {ArrowUpRight,RefreshCw,Plus,Check,Info,LockKeyhole} from 'lucide-react';
 import {Dialog,DialogTrigger,DialogContent,DialogTitle,DialogDescription} from '@/components/ui/dialog';
 import {StockLogo} from './stock-logo';
@@ -50,7 +49,7 @@ function TodayGainerPick({stock:s,index,quote,live,source,watchlist,onExplore,on
 }
 
 export function MustWatch(props:Props){
- if(!props.signedIn)return <section className="must-watch panel" id="must-watch" aria-labelledby="must-watch-title"><div className="screen-state"><h1 id="must-watch-title">Must Watch</h1><p>{props.language==='th'?'เข้าสู่ระบบเพื่อดูอันดับหุ้นและข้อมูลเชิงลึก':'Sign in to view stock rankings and research screens.'}</p><Link className="must-watch-signin" href="/login">{props.language==='th'?'เข้าสู่ระบบ':'Sign in'}</Link></div></section>;
+ if(!props.signedIn)return <section className="must-watch panel" id="must-watch" aria-labelledby="must-watch-title"><div className="screen-state"><h1 id="must-watch-title">Must Watch</h1><p>{props.language==='th'?'เข้าสู่ระบบเพื่อดูอันดับหุ้นและข้อมูลเชิงลึก':'Sign in to view stock rankings and research screens.'}</p><a className="must-watch-signin" href="/login">{props.language==='th'?'เข้าสู่ระบบ':'Sign in'}</a></div></section>;
  return <RankingsMustWatch {...props}/>;
 }
 

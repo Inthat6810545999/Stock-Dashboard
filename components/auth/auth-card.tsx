@@ -189,6 +189,6 @@ export function AuthCard({mode}:{mode:'login'|'signup'}){
     <p className="auth-policy">By continuing, you agree to the <Link href="/terms">Terms</Link> and acknowledge the <Link href="/privacy">Privacy notice</Link>. Optional analytics is your choice.</p>
     {message&&<p className="login-success" role="status"><CheckCircle2 size={17}/>{message}</p>}
     {error&&<div className="login-error" role="alert"><CircleAlert size={19} aria-hidden="true"/><span>{error}</span></div>}
-    <p className="login-signup">{signup?'Already have an account? ':'Don’t have an account? '}{signup?<Link href="/login">Log in</Link>:<Link href="/signup">Sign up</Link>}</p>
+    <p className="login-signup">{signup?'Already have an account? ':'Don’t have an account? '}{signup?<a href="/login">Log in</a>:<a href="/signup">Sign up</a>}</p>
   </section><Link href="/" className="login-back"><ArrowLeft size={15}/> Back to dashboard</Link></main>
 }

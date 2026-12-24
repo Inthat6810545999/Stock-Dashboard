@@ -55,7 +55,7 @@ export function PricingPage({premiumRequired}:{premiumRequired:boolean}){
  async function choosePlan(){
    if(!signedIn){
      rememberPlan();
-     router.push('/login');
+     window.location.assign('/login');
      return;
    }
    if(manage){
@@ -83,11 +83,11 @@ export function PricingPage({premiumRequired}:{premiumRequired:boolean}){
  }
  const monthly=priceMinor('monthly',currency),yearly=priceMinor('yearly',currency);
  const money=(minor:number)=>formatPrice(minor,currency);
- return <main className="pricing-page"><header className="pricing-topbar"><Link href="/" className="pricing-brand"><CompassMark className="pricing-brand-mark"/><span>TOPPICKSTOCK</span></Link><nav><Link href="/data-methodology">How it works</Link><a href="#plans">Plans</a>{signedIn?<Link href="/settings">Account</Link>:<Link href="/login" onClick={rememberPlan}>Log in</Link>}</nav></header>
+ return <main className="pricing-page"><header className="pricing-topbar"><Link href="/" className="pricing-brand"><CompassMark className="pricing-brand-mark"/><span>TOPPICKSTOCK</span></Link><nav><Link href="/data-methodology">How it works</Link><a href="#plans">Plans</a>{signedIn?<Link href="/settings">Account</Link>:<a href="/login" onClick={rememberPlan}>Log in</a>}</nav></header>
   <section className="pricing-intro"><p className="pricing-kicker">US &amp; THAI MARKETS · YOUR INVESTING JOURNAL</p><h1>Choose the plan that fits you</h1><p>{premium?'Compare free stock tracking with Premium research for US and Thai markets.':'Must Watch, ToppickAI and AI Ecosystem are currently included for all signed-in accounts.'}</p><div className="pricing-cycle" role="group" aria-label="Billing period"><button disabled={busy} aria-pressed={cycle==='yearly'} onClick={()=>setCycle('yearly')}>Yearly <span>{'Save '+money(monthly*12-yearly)}</span></button><button disabled={busy} aria-pressed={cycle==='monthly'} onClick={()=>setCycle('monthly')}>Monthly</button></div></section>
   <section className="pricing-cards" id="plans" aria-label="Membership plans">
    <article className="pricing-card"><div className="pricing-card-heading"><div><p className="pricing-card-label">START HERE</p><h2>Free</h2><p>For exploring the market journal</p></div></div><div className="pricing-amount"><strong>{currency==='usd'?'$0':'฿0'}</strong><span>/ forever</span></div><p className="pricing-summary">Use the core TOPPICKSTOCK journal without a subscription.</p>
-    <Link className="pricing-secondary" onClick={()=>setPricingReturn(false)} href={signedIn?'/':'/signup'}>{signedIn?'Open the journal':'Create a free account'}</Link>
+    {signedIn?<Link className="pricing-secondary" onClick={()=>setPricingReturn(false)} href="/">Open the journal</Link>:<a className="pricing-secondary" onClick={()=>setPricingReturn(false)} href="/signup">Create a free account</a>}
     <ul><li><Check/>Market dashboard and charts</li><li><Check/>Watchlist and stock search</li><li><Check/>Company research and NVIDIA supply chain example</li><li><Check/>US and Thai stock coverage</li><li><Check/>{premium?'Must Watch top-five percentage preview':'Must Watch, ToppickAI and AI Ecosystem'}</li></ul>
    </article>
    <article className="pricing-card pricing-card--featured"><div className="pricing-recommended">TOPPICKSTOCK PREMIUM</div><div className="pricing-card-heading"><div><p className="pricing-card-label">SELECTED PLAN</p><h2>Premium</h2><p>Full stock research tools</p></div></div><div className="pricing-amount"><strong>{money(cycle==='monthly'?monthly:yearly/12)}</strong><span>/{cycle==='monthly'?'month':'month, billed yearly'}</span></div><p className="pricing-summary">{money(cycle==='yearly'?yearly:monthly)} {cycle==='yearly'?'charged once per year.':'charged each month.'}</p>

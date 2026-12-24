@@ -5,8 +5,9 @@ export function proxy(request:NextRequest){
  const nonce=btoa(crypto.randomUUID());
  const supabaseOrigin=process.env.NEXT_PUBLIC_SUPABASE_URL?new URL(process.env.NEXT_PUBLIC_SUPABASE_URL).origin:'';
  const googleSignInPage=request.nextUrl.pathname==='/login'||request.nextUrl.pathname==='/signup';
- const turnstile=googleSignInPage&&process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY?' https://challenges.cloudflare.com':'';
+ const turnstile=process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY?' https://challenges.cloudflare.com':'';
  const scriptSource=`'self' 'nonce-${nonce}' 'strict-dynamic'${googleSignInPage?' https://accounts.google.com/gsi/client':''}${turnstile}${process.env.NODE_ENV==='development'?" 'unsafe-eval'":''}`;
+ const frameSources=`${googleSignInPage?'https://accounts.google.com/gsi/':''}${turnstile}`.trim();
  const policy=[
   "default-src 'self'",
   `script-src ${scriptSource}`,
@@ -14,7 +15,7 @@ export function proxy(request:NextRequest){
   "img-src 'self' data: blob: https:",
   "font-src 'self' data:",
   `connect-src 'self' blob: ${supabaseOrigin} wss://streamer.finance.yahoo.com${googleSignInPage?' https://accounts.google.com/gsi/':''}`,
-  ...(googleSignInPage?[`frame-src https://accounts.google.com/gsi/${turnstile}`]:[]),
+  ...(frameSources?[`frame-src ${frameSources}`]:[]),
   "object-src 'none'",
   "base-uri 'self'",
   "form-action 'self'",
