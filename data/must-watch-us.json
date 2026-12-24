@@ -789,7 +789,7 @@
       "previousClose": 0.5634,
       "timestamp": 1798135201000,
       "percent": 29.16222932197372,
-      "marketCap": 48875824
+      "marketCap": 48870912
     },
     {
       "symbol": "SPWR",
@@ -1092,7 +1092,7 @@
         "previousClose": 0.5634,
         "timestamp": 1798135201000,
         "percent": 29.16222932197372,
-        "marketCap": 48875824
+        "marketCap": 48870912
       },
       {
         "symbol": "SPWR",
@@ -1700,7 +1700,7 @@
       },
       {
         "symbol": "ANT",
-        "name": "Anthropic, PBC",
+        "name": "Anthropic, PBC Class A Common Stock",
         "currency": "USD",
         "price": 157.05,
         "previousClose": 152.91,
@@ -1817,12 +1817,13 @@
     "missing": 0,
     "failed": 0,
     "status": "complete",
-    "source": "Yahoo Finance · full US exchange-listed universe",
+    "source": "Yahoo Finance · full US exchange-listed universe · regular-session close confirmed after market close",
     "priceBasis": "regular-session price vs previous regular-session close",
-    "scheduledSlot": "2026-12-24T16:05[America/New_York]",
-    "updatedAt": 1798146394263
+    "closingConfirmation": true,
+    "scheduledSlot": "2026-12-24T16:15[America/New_York]",
+    "updatedAt": 1798146974098
   },
-  "todayGainersUpdatedAt": 1798146394263,
+  "todayGainersUpdatedAt": 1798146974098,
   "items": [
     {
       "symbol": "SNDK",
@@ -2823,5 +2824,5 @@
     ],
     "status": "complete"
   },
-  "todayGainersSource": "Yahoo Finance · full US exchange-listed universe"
+  "todayGainersSource": "Yahoo Finance · full US exchange-listed universe · regular-session close confirmed after market close"
 }
