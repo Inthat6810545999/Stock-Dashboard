@@ -1818,9 +1818,9 @@
     "failed": 0,
     "status": "complete",
     "source": "Yahoo Finance · full US exchange-listed universe",
-    "updatedAt": 1798167409720
+    "updatedAt": 1798253023523
   },
-  "todayGainersUpdatedAt": 1798167409720,
+  "todayGainersUpdatedAt": 1798253023523,
   "items": [
     {
       "symbol": "SNDK",
@@ -1935,7 +1935,7 @@
       "name": "DHT Holdings, Inc.",
       "currency": "USD",
       "price": 23.87,
-      "pe": 5.2577095,
+      "pe": 5.5,
       "forwardPe": 7.1222057,
       "salesGrowth": 1.973,
       "marketCap": 4252699648,
@@ -2242,7 +2242,7 @@
         "name": "DHT Holdings, Inc.",
         "currency": "USD",
         "price": 23.87,
-        "pe": 5.2577095,
+        "pe": 5.5,
         "forwardPe": 7.1222057,
         "salesGrowth": 1.973,
         "marketCap": 4252699648,
@@ -2512,7 +2512,7 @@
         "name": "Adecoagro S.A.",
         "currency": "USD",
         "price": 8.64,
-        "pe": 15.157895,
+        "pe": 14.896553,
         "forwardPe": 9.71966,
         "salesGrowth": 0.967,
         "marketCap": 1246600576,
@@ -2610,7 +2610,7 @@
         "name": "DHT Holdings, Inc.",
         "currency": "USD",
         "price": 23.87,
-        "pe": 5.2577095,
+        "pe": 5.5,
         "forwardPe": 7.1222057,
         "salesGrowth": 1.973,
         "marketCap": 4252699648,
@@ -2803,7 +2803,7 @@
   },
   "checked": 5414,
   "failed": 0,
-  "updatedAt": 1798167409731,
+  "updatedAt": 1798253023529,
   "market": "us",
   "universe": "US exchange-listed equities from Nasdaq Trader; excludes OTC, funds, preferred shares, warrants, rights and units.",
   "scan": {
@@ -2813,8 +2813,8 @@
     "excluded": 3165,
     "missing": 1641,
     "failed": 0,
-    "startedAt": 1798166808028,
-    "directoryAt": 1798166808028,
+    "startedAt": 1798252520185,
+    "directoryAt": 1798252520185,
     "sources": [
       "https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt",
       "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt"
