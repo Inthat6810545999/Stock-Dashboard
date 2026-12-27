@@ -1818,9 +1818,9 @@
     "failed": 0,
     "status": "complete",
     "source": "Yahoo Finance · full US exchange-listed universe",
-    "updatedAt": 1798253023523
+    "updatedAt": 1798336766543
   },
-  "todayGainersUpdatedAt": 1798253023523,
+  "todayGainersUpdatedAt": 1798336766543,
   "items": [
     {
       "symbol": "SNDK",
@@ -2803,7 +2803,7 @@
   },
   "checked": 5414,
   "failed": 0,
-  "updatedAt": 1798253023529,
+  "updatedAt": 1798336766555,
   "market": "us",
   "universe": "US exchange-listed equities from Nasdaq Trader; excludes OTC, funds, preferred shares, warrants, rights and units.",
   "scan": {
@@ -2813,8 +2813,8 @@
     "excluded": 3165,
     "missing": 1641,
     "failed": 0,
-    "startedAt": 1798252520185,
-    "directoryAt": 1798252520185,
+    "startedAt": 1798336264257,
+    "directoryAt": 1798336264257,
     "sources": [
       "https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt",
       "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt"
