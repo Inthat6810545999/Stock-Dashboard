@@ -490,15 +490,55 @@
     ]
   },
   "priceScan": {
-    "total": 5414,
-    "processed": 5414,
-    "eligible": 4974,
+    "total": 5413,
+    "processed": 5413,
+    "eligible": 4965,
     "excluded": 1,
-    "missing": 439,
+    "missing": 447,
     "failed": 0,
     "status": "complete"
   },
   "todayGainers": [
+    {
+      "symbol": "SRTM",
+      "name": "Stratum Holdings Corp.",
+      "currency": "USD",
+      "price": 0.86,
+      "previousClose": 0.0478,
+      "timestamp": 1798135200000,
+      "percent": 1699.163179916318,
+      "marketCap": 9239144
+    },
+    {
+      "symbol": "TRAW",
+      "name": "Traws Pharma, Inc.",
+      "currency": "USD",
+      "price": 2.7,
+      "previousClose": 0.2,
+      "timestamp": 1798135200000,
+      "percent": 1250,
+      "marketCap": 2766287
+    },
+    {
+      "symbol": "ENLV",
+      "name": "Enlivex Ltd.",
+      "currency": "USD",
+      "price": 1.395,
+      "previousClose": 0.302,
+      "timestamp": 1798135201000,
+      "percent": 361.9205298013245,
+      "marketCap": 533533
+    },
+    {
+      "symbol": "SMX",
+      "name": "SMX (Security Matters) Public Limited Company",
+      "currency": "USD",
+      "price": 9.119173,
+      "previousClose": 2.49,
+      "timestamp": 1798135200000,
+      "percent": 266.2318473895582,
+      "marketCap": 8186436
+    },
     {
       "symbol": "SGLY",
       "name": "Compower Ltd.",
@@ -558,49 +598,49 @@
       "timestamp": 1798135200000,
       "percent": 64.47442383361441,
       "marketCap": 2809896
-    },
-    {
-      "symbol": "FBLG",
-      "name": "FibroBiologics, Inc.",
-      "currency": "USD",
-      "price": 0.0316,
-      "previousClose": 0.02,
-      "timestamp": 1798135201000,
-      "percent": 58.00000000000001,
-      "marketCap": 306506
-    },
-    {
-      "symbol": "NUCL",
-      "name": "Eagle Nuclear Energy Corp.",
-      "currency": "USD",
-      "price": 3.54,
-      "previousClose": 2.39,
-      "timestamp": 1798135200000,
-      "percent": 48.11715481171548,
-      "marketCap": 105081240
-    },
-    {
-      "symbol": "BQ",
-      "name": "Boqii Holding Limited",
-      "currency": "USD",
-      "price": 0.7568,
-      "previousClose": 0.52,
-      "timestamp": 1798135200000,
-      "percent": 45.53846153846155,
-      "marketCap": 10874924
-    },
-    {
-      "symbol": "RFL",
-      "name": "Rafael Holdings, Inc.",
-      "currency": "USD",
-      "price": 0.8832,
-      "previousClose": 0.6198,
-      "timestamp": 1798135202000,
-      "percent": 42.4975798644724,
-      "marketCap": 46082300
     }
   ],
   "todayCandidates": [
+    {
+      "symbol": "SRTM",
+      "name": "Stratum Holdings Corp.",
+      "currency": "USD",
+      "price": 0.86,
+      "previousClose": 0.0478,
+      "timestamp": 1798135200000,
+      "percent": 1699.163179916318,
+      "marketCap": 9239144
+    },
+    {
+      "symbol": "TRAW",
+      "name": "Traws Pharma, Inc.",
+      "currency": "USD",
+      "price": 2.7,
+      "previousClose": 0.2,
+      "timestamp": 1798135200000,
+      "percent": 1250,
+      "marketCap": 2766287
+    },
+    {
+      "symbol": "ENLV",
+      "name": "Enlivex Ltd.",
+      "currency": "USD",
+      "price": 1.395,
+      "previousClose": 0.302,
+      "timestamp": 1798135201000,
+      "percent": 361.9205298013245,
+      "marketCap": 533533
+    },
+    {
+      "symbol": "SMX",
+      "name": "SMX (Security Matters) Public Limited Company",
+      "currency": "USD",
+      "price": 9.119173,
+      "previousClose": 2.49,
+      "timestamp": 1798135200000,
+      "percent": 266.2318473895582,
+      "marketCap": 8186436
+    },
     {
       "symbol": "SGLY",
       "name": "Compower Ltd.",
@@ -860,50 +900,50 @@
       "timestamp": 1798135201000,
       "percent": 25.99999999999998,
       "marketCap": 24931036
-    },
-    {
-      "symbol": "KXIN",
-      "name": "Kaixin Holdings",
-      "currency": "USD",
-      "price": 5.8,
-      "previousClose": 4.62,
-      "timestamp": 1798135201000,
-      "percent": 25.54112554112553,
-      "marketCap": 262615616
-    },
-    {
-      "symbol": "LIS",
-      "name": "LIS Technologies Inc.",
-      "currency": "USD",
-      "price": 9.825,
-      "previousClose": 7.85,
-      "timestamp": 1798135201000,
-      "percent": 25.159235668789815,
-      "marketCap": 735022080
-    },
-    {
-      "symbol": "MRM",
-      "name": "MEDIROM Healthcare Technologies Inc.",
-      "currency": "USD",
-      "price": 0.317,
-      "previousClose": 0.255,
-      "timestamp": 1798135201000,
-      "percent": 24.31372549019608,
-      "marketCap": 2504918
-    },
-    {
-      "symbol": "HCWB",
-      "name": "HCW Biologics Inc.",
-      "currency": "USD",
-      "price": 1.88,
-      "previousClose": 1.52,
-      "timestamp": 1798135201000,
-      "percent": 23.684210526315773,
-      "marketCap": 5903083
     }
   ],
   "todayByMarketCap": {
     "small": [
+      {
+        "symbol": "SRTM",
+        "name": "Stratum Holdings Corp.",
+        "currency": "USD",
+        "price": 0.86,
+        "previousClose": 0.0478,
+        "timestamp": 1798135200000,
+        "percent": 1699.163179916318,
+        "marketCap": 9239144
+      },
+      {
+        "symbol": "TRAW",
+        "name": "Traws Pharma, Inc.",
+        "currency": "USD",
+        "price": 2.7,
+        "previousClose": 0.2,
+        "timestamp": 1798135200000,
+        "percent": 1250,
+        "marketCap": 2766287
+      },
+      {
+        "symbol": "ENLV",
+        "name": "Enlivex Ltd.",
+        "currency": "USD",
+        "price": 1.395,
+        "previousClose": 0.302,
+        "timestamp": 1798135201000,
+        "percent": 361.9205298013245,
+        "marketCap": 533533
+      },
+      {
+        "symbol": "SMX",
+        "name": "SMX (Security Matters) Public Limited Company",
+        "currency": "USD",
+        "price": 9.119173,
+        "previousClose": 2.49,
+        "timestamp": 1798135200000,
+        "percent": 266.2318473895582,
+        "marketCap": 8186436
+      },
       {
         "symbol": "SGLY",
         "name": "Compower Ltd.",
@@ -1163,46 +1203,6 @@
         "timestamp": 1798135201000,
         "percent": 25.99999999999998,
         "marketCap": 24931036
-      },
-      {
-        "symbol": "KXIN",
-        "name": "Kaixin Holdings",
-        "currency": "USD",
-        "price": 5.8,
-        "previousClose": 4.62,
-        "timestamp": 1798135201000,
-        "percent": 25.54112554112553,
-        "marketCap": 262615616
-      },
-      {
-        "symbol": "LIS",
-        "name": "LIS Technologies Inc.",
-        "currency": "USD",
-        "price": 9.825,
-        "previousClose": 7.85,
-        "timestamp": 1798135201000,
-        "percent": 25.159235668789815,
-        "marketCap": 735022080
-      },
-      {
-        "symbol": "MRM",
-        "name": "MEDIROM Healthcare Technologies Inc.",
-        "currency": "USD",
-        "price": 0.317,
-        "previousClose": 0.255,
-        "timestamp": 1798135201000,
-        "percent": 24.31372549019608,
-        "marketCap": 2504918
-      },
-      {
-        "symbol": "HCWB",
-        "name": "HCW Biologics Inc.",
-        "currency": "USD",
-        "price": 1.88,
-        "previousClose": 1.52,
-        "timestamp": 1798135201000,
-        "percent": 23.684210526315773,
-        "marketCap": 5903083
       }
     ],
     "mid": [
@@ -1811,16 +1811,16 @@
     ]
   },
   "todayScan": {
-    "total": 5414,
-    "processed": 5414,
-    "eligible": 5414,
-    "missing": 0,
+    "total": 5413,
+    "processed": 5413,
+    "eligible": 5412,
+    "missing": 1,
     "failed": 0,
     "status": "complete",
     "source": "Yahoo Finance · full US exchange-listed universe",
-    "updatedAt": 1798336766543
+    "updatedAt": 1798425113861
   },
-  "todayGainersUpdatedAt": 1798336766543,
+  "todayGainersUpdatedAt": 1798425113861,
   "items": [
     {
       "symbol": "SNDK",
@@ -1887,7 +1887,7 @@
       "name": "SM Energy Company",
       "currency": "USD",
       "price": 29.89,
-      "pe": 6.400428,
+      "pe": 6.483731,
       "forwardPe": 3.9393895,
       "salesGrowth": 1.611,
       "marketCap": 7024726528,
@@ -2218,7 +2218,7 @@
         "name": "SM Energy Company",
         "currency": "USD",
         "price": 29.89,
-        "pe": 6.400428,
+        "pe": 6.483731,
         "forwardPe": 3.9393895,
         "salesGrowth": 1.611,
         "marketCap": 7024726528,
@@ -2364,12 +2364,12 @@
         "name": "Pinnacle Financial Partners, Inc.",
         "currency": "USD",
         "price": 87.26,
-        "pe": 11.619174,
-        "forwardPe": 7.5413847,
+        "pe": 11.681393,
+        "forwardPe": 7.5415998,
         "salesGrowth": 1.395,
         "marketCap": 13186865152,
         "timestamp": 1798135202000,
-        "score": 18.497929166774902
+        "score": 18.497401572541676
       },
       {
         "symbol": "FRO",
@@ -2500,7 +2500,7 @@
         "name": "Ladder Capital Corp",
         "currency": "USD",
         "price": 9.31,
-        "pe": 11.637501,
+        "pe": 11.78481,
         "forwardPe": 8.830587,
         "salesGrowth": 0.964,
         "marketCap": 1172985600,
@@ -2586,7 +2586,7 @@
         "name": "SM Energy Company",
         "currency": "USD",
         "price": 29.89,
-        "pe": 6.400428,
+        "pe": 6.483731,
         "forwardPe": 3.9393895,
         "salesGrowth": 1.611,
         "marketCap": 7024726528,
@@ -2732,12 +2732,12 @@
         "name": "Pinnacle Financial Partners, Inc.",
         "currency": "USD",
         "price": 87.26,
-        "pe": 11.619174,
-        "forwardPe": 7.5413847,
+        "pe": 11.681393,
+        "forwardPe": 7.5415998,
         "salesGrowth": 1.395,
         "marketCap": 13186865152,
         "timestamp": 1798135202000,
-        "score": 18.497929166774902
+        "score": 18.497401572541676
       },
       {
         "symbol": "FRO",
@@ -2801,20 +2801,20 @@
       }
     ]
   },
-  "checked": 5414,
-  "failed": 0,
-  "updatedAt": 1798336766555,
+  "checked": 5413,
+  "failed": 1,
+  "updatedAt": 1798425113869,
   "market": "us",
   "universe": "US exchange-listed equities from Nasdaq Trader; excludes OTC, funds, preferred shares, warrants, rights and units.",
   "scan": {
-    "total": 5414,
-    "processed": 5414,
+    "total": 5413,
+    "processed": 5413,
     "eligible": 608,
-    "excluded": 3165,
-    "missing": 1641,
-    "failed": 0,
-    "startedAt": 1798336264257,
-    "directoryAt": 1798336264257,
+    "excluded": 3164,
+    "missing": 1640,
+    "failed": 1,
+    "startedAt": 1798424492809,
+    "directoryAt": 1798424492809,
     "sources": [
       "https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt",
       "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt"
