@@ -555,7 +555,7 @@
       "currency": "USD",
       "price": 1,
       "previousClose": 0.661,
-      "timestamp": 1798664399000,
+      "timestamp": 1798664400000,
       "percent": 51.285930408472005,
       "marketCap": 15350000
     },
@@ -657,7 +657,7 @@
       "currency": "USD",
       "price": 1,
       "previousClose": 0.661,
-      "timestamp": 1798664399000,
+      "timestamp": 1798664400000,
       "percent": 51.285930408472005,
       "marketCap": 15350000
     },
@@ -702,6 +702,16 @@
       "marketCap": 1375453
     },
     {
+      "symbol": "NOEMR",
+      "name": "CO2 Energy Transition Corp.",
+      "currency": "USD",
+      "price": 0.1097,
+      "previousClose": 0.0818,
+      "timestamp": 1798664400000,
+      "percent": 34.1075794621027,
+      "marketCap": null
+    },
+    {
       "symbol": "VRAX",
       "name": "Virax Biolabs Group Limited",
       "currency": "USD",
@@ -717,7 +727,7 @@
       "currency": "USD",
       "price": 0.04,
       "previousClose": 0.0301,
-      "timestamp": 1798660468000,
+      "timestamp": 1798664400000,
       "percent": 32.89036544850499,
       "marketCap": null
     },
@@ -730,6 +740,16 @@
       "timestamp": 1798664401000,
       "percent": 32.558139534883715,
       "marketCap": 13929475
+    },
+    {
+      "symbol": "MWG",
+      "name": "Multi Ways Holdings Limited",
+      "currency": "USD",
+      "price": 3.3,
+      "previousClose": 2.51,
+      "timestamp": 1798664400000,
+      "percent": 31.474103585657364,
+      "marketCap": 16968678
     },
     {
       "symbol": "SGLY",
@@ -752,18 +772,8 @@
       "marketCap": 29014986
     },
     {
-      "symbol": "MWG",
-      "name": "Multi Ways Holdings Limited",
-      "currency": "USD",
-      "price": 3.257,
-      "previousClose": 2.51,
-      "timestamp": 1798663997000,
-      "percent": 29.760956175298816,
-      "marketCap": null
-    },
-    {
       "symbol": "SVRN",
-      "name": "SVRN, Inc.",
+      "name": "OceanPal Inc.",
       "currency": "USD",
       "price": 20.09,
       "previousClose": 15.5513,
@@ -842,16 +852,6 @@
       "marketCap": 66163852
     },
     {
-      "symbol": "RMTX",
-      "name": "Remix Therapeutics, Inc.",
-      "currency": "USD",
-      "price": 36.43,
-      "previousClose": 30.21,
-      "timestamp": 1798662698000,
-      "percent": 20.589208871234675,
-      "marketCap": 112723456
-    },
-    {
       "symbol": "HTOO",
       "name": "Fusion Fuel Green PLC",
       "currency": "USD",
@@ -860,6 +860,16 @@
       "timestamp": 1798664400000,
       "percent": 20.12012012012012,
       "marketCap": 7967234
+    },
+    {
+      "symbol": "MMA",
+      "name": "Mixed Martial Arts Group Limited",
+      "currency": "USD",
+      "price": 0.3665,
+      "previousClose": 0.3056,
+      "timestamp": 1798664398000,
+      "percent": 19.928010471204182,
+      "marketCap": 13950145
     },
     {
       "symbol": "ZTG",
@@ -882,24 +892,14 @@
       "marketCap": 6249292
     },
     {
-      "symbol": "MMA",
-      "name": "Mixed Martial Arts Group Limited",
+      "symbol": "GCTS",
+      "name": "GCT Semiconductor Holding, Inc.",
       "currency": "USD",
-      "price": 0.365,
-      "previousClose": 0.3056,
-      "timestamp": 1798664390000,
-      "percent": 19.437172774869115,
-      "marketCap": 13893051
-    },
-    {
-      "symbol": "DFSC",
-      "name": "DEFSEC Technologies Inc.",
-      "currency": "USD",
-      "price": 14.88,
-      "previousClose": 12.56,
-      "timestamp": 1798664401000,
-      "percent": 18.47133757961783,
-      "marketCap": 7594737
+      "price": 1.55,
+      "previousClose": 1.3,
+      "timestamp": 1798664402000,
+      "percent": 19.23076923076923,
+      "marketCap": 142928128
     }
   ],
   "todayByMarketCap": {
@@ -960,7 +960,7 @@
         "currency": "USD",
         "price": 1,
         "previousClose": 0.661,
-        "timestamp": 1798664399000,
+        "timestamp": 1798664400000,
         "percent": 51.285930408472005,
         "marketCap": 15350000
       },
@@ -1025,6 +1025,16 @@
         "marketCap": 13929475
       },
       {
+        "symbol": "MWG",
+        "name": "Multi Ways Holdings Limited",
+        "currency": "USD",
+        "price": 3.3,
+        "previousClose": 2.51,
+        "timestamp": 1798664400000,
+        "percent": 31.474103585657364,
+        "marketCap": 16968678
+      },
+      {
         "symbol": "SGLY",
         "name": "Compower Ltd.",
         "currency": "USD",
@@ -1046,7 +1056,7 @@
       },
       {
         "symbol": "SVRN",
-        "name": "SVRN, Inc.",
+        "name": "OceanPal Inc.",
         "currency": "USD",
         "price": 20.09,
         "previousClose": 15.5513,
@@ -1115,16 +1125,6 @@
         "marketCap": 66163852
       },
       {
-        "symbol": "RMTX",
-        "name": "Remix Therapeutics, Inc.",
-        "currency": "USD",
-        "price": 36.43,
-        "previousClose": 30.21,
-        "timestamp": 1798662698000,
-        "percent": 20.589208871234675,
-        "marketCap": 112723456
-      },
-      {
         "symbol": "HTOO",
         "name": "Fusion Fuel Green PLC",
         "currency": "USD",
@@ -1133,6 +1133,16 @@
         "timestamp": 1798664400000,
         "percent": 20.12012012012012,
         "marketCap": 7967234
+      },
+      {
+        "symbol": "MMA",
+        "name": "Mixed Martial Arts Group Limited",
+        "currency": "USD",
+        "price": 0.3665,
+        "previousClose": 0.3056,
+        "timestamp": 1798664398000,
+        "percent": 19.928010471204182,
+        "marketCap": 13950145
       },
       {
         "symbol": "ZTG",
@@ -1155,14 +1165,14 @@
         "marketCap": 6249292
       },
       {
-        "symbol": "MMA",
-        "name": "Mixed Martial Arts Group Limited",
+        "symbol": "GCTS",
+        "name": "GCT Semiconductor Holding, Inc.",
         "currency": "USD",
-        "price": 0.365,
-        "previousClose": 0.3056,
-        "timestamp": 1798664390000,
-        "percent": 19.437172774869115,
-        "marketCap": 13893051
+        "price": 1.55,
+        "previousClose": 1.3,
+        "timestamp": 1798664402000,
+        "percent": 19.23076923076923,
+        "marketCap": 142928128
       },
       {
         "symbol": "DFSC",
@@ -1173,16 +1183,6 @@
         "timestamp": 1798664401000,
         "percent": 18.47133757961783,
         "marketCap": 7594737
-      },
-      {
-        "symbol": "GCTS",
-        "name": "GCT Semiconductor Holding, Inc.",
-        "currency": "USD",
-        "price": 1.5401,
-        "previousClose": 1.3,
-        "timestamp": 1798664397000,
-        "percent": 18.46923076923077,
-        "marketCap": 142015232
       },
       {
         "symbol": "NWCL",
@@ -1230,21 +1230,21 @@
         "symbol": "BB",
         "name": "BlackBerry Limited",
         "currency": "USD",
-        "price": 14.45,
+        "price": 14.46,
         "previousClose": 12.95,
-        "timestamp": 1798664400000,
-        "percent": 11.583011583011583,
-        "marketCap": 8439118848
+        "timestamp": 1798664402000,
+        "percent": 11.660231660231668,
+        "marketCap": 8444959232
       },
       {
         "symbol": "TAP-A",
         "name": "Molson Coors Beverage Company",
         "currency": "USD",
-        "price": 47,
+        "price": 47.01,
         "previousClose": 42.18,
-        "timestamp": 1798646317000,
-        "percent": 11.427216690374586,
-        "marketCap": 8711619584
+        "timestamp": 1798664306000,
+        "percent": 11.450924608819335,
+        "marketCap": 8713472000
       },
       {
         "symbol": "FSLY",
@@ -1282,7 +1282,7 @@
         "currency": "USD",
         "price": 82.87,
         "previousClose": 79.08,
-        "timestamp": 1798664398000,
+        "timestamp": 1798664402000,
         "percent": 4.792615073343454,
         "marketCap": 8759301120
       },
@@ -1302,7 +1302,7 @@
         "currency": "USD",
         "price": 22.35,
         "previousClose": 21.49,
-        "timestamp": 1798664399000,
+        "timestamp": 1798664402000,
         "percent": 4.001861330851564,
         "marketCap": 2219742208
       },
@@ -1310,11 +1310,11 @@
         "symbol": "ATEN",
         "name": "A10 Networks, Inc.",
         "currency": "USD",
-        "price": 49.15,
+        "price": 49.16,
         "previousClose": 47.29,
-        "timestamp": 1798664399000,
-        "percent": 3.933178261788961,
-        "marketCap": 3930679040
+        "timestamp": 1798664403000,
+        "percent": 3.9543243814760043,
+        "marketCap": 3931478528
       },
       {
         "symbol": "QLYS",
@@ -1407,24 +1407,34 @@
         "marketCap": 9033415680
       },
       {
-        "symbol": "BOX",
-        "name": "Box, Inc.",
-        "currency": "USD",
-        "price": 46.55,
-        "previousClose": 45.63,
-        "timestamp": 1798664397000,
-        "percent": 2.016217400832776,
-        "marketCap": 6433838592
-      },
-      {
         "symbol": "NCLH",
         "name": "Norwegian Cruise Line Holdings Ltd.",
         "currency": "USD",
-        "price": 17.96,
+        "price": 17.97,
         "previousClose": 17.61,
-        "timestamp": 1798664400000,
-        "percent": 1.9875070982396492,
-        "marketCap": 8248586752
+        "timestamp": 1798664402000,
+        "percent": 2.044293015332199,
+        "marketCap": 8253179392
+      },
+      {
+        "symbol": "BOX",
+        "name": "Box, Inc.",
+        "currency": "USD",
+        "price": 46.54,
+        "previousClose": 45.63,
+        "timestamp": 1798664402000,
+        "percent": 1.9943019943019946,
+        "marketCap": 6432456704
+      },
+      {
+        "symbol": "SPHR",
+        "name": "Sphere Entertainment Co.",
+        "currency": "USD",
+        "price": 141.64,
+        "previousClose": 138.9,
+        "timestamp": 1798664402000,
+        "percent": 1.9726421886248957,
+        "marketCap": 5139195392
       },
       {
         "symbol": "PRAX",
@@ -1437,24 +1447,14 @@
         "marketCap": 9254060032
       },
       {
-        "symbol": "SPHR",
-        "name": "Sphere Entertainment Co.",
-        "currency": "USD",
-        "price": 141.5,
-        "previousClose": 138.9,
-        "timestamp": 1798664398000,
-        "percent": 1.8718502519798452,
-        "marketCap": 5134115840
-      },
-      {
         "symbol": "EE",
         "name": "Excelerate Energy, Inc.",
         "currency": "USD",
-        "price": 44.065,
+        "price": 44.06,
         "previousClose": 43.31,
-        "timestamp": 1798664399000,
-        "percent": 1.7432463634264428,
-        "marketCap": 4971447808
+        "timestamp": 1798664402000,
+        "percent": 1.7317016855229683,
+        "marketCap": 4970884096
       },
       {
         "symbol": "HQY",
@@ -1467,14 +1467,14 @@
         "marketCap": 8432204288
       },
       {
-        "symbol": "ALK",
-        "name": "Alaska Air Group, Inc.",
+        "symbol": "MGRT",
+        "name": "Mega Fortune Company Limited",
         "currency": "USD",
-        "price": 36.7,
-        "previousClose": 36.1,
-        "timestamp": 1798664396000,
-        "percent": 1.6620498614958512,
-        "marketCap": 4138894080
+        "price": 172,
+        "previousClose": 169.1511,
+        "timestamp": 1798664400000,
+        "percent": 1.6842338004305013,
+        "marketCap": 2364999936
       },
       {
         "symbol": "AAL",
@@ -1487,24 +1487,24 @@
         "marketCap": 8196590080
       },
       {
-        "symbol": "AMPL",
-        "name": "Amplitude, Inc.",
-        "currency": "USD",
-        "price": 19.54,
-        "previousClose": 19.23,
-        "timestamp": 1798664400000,
-        "percent": 1.6120644825792896,
-        "marketCap": 2491310080
-      },
-      {
         "symbol": "KBR",
         "name": "KBR, Inc.",
         "currency": "USD",
-        "price": 37.29,
+        "price": 37.3,
         "previousClose": 36.7,
-        "timestamp": 1798664400000,
-        "percent": 1.6076294277929115,
-        "marketCap": 4702604288
+        "timestamp": 1798664402000,
+        "percent": 1.634877384196165,
+        "marketCap": 4703864832
+      },
+      {
+        "symbol": "ALK",
+        "name": "Alaska Air Group, Inc.",
+        "currency": "USD",
+        "price": 36.69,
+        "previousClose": 36.1,
+        "timestamp": 1798664402000,
+        "percent": 1.6343490304709052,
+        "marketCap": 4137765888
       }
     ],
     "large": [
@@ -1512,11 +1512,11 @@
         "symbol": "RBRK",
         "name": "Rubrik, Inc.",
         "currency": "USD",
-        "price": 164.595,
+        "price": 164.62,
         "previousClose": 149.42,
-        "timestamp": 1798664399000,
-        "percent": 10.155936286976308,
-        "marketCap": 34428956672
+        "timestamp": 1798664402000,
+        "percent": 10.172667648239875,
+        "marketCap": 34434183168
       },
       {
         "symbol": "NTSK",
@@ -1532,41 +1532,41 @@
         "symbol": "S",
         "name": "SentinelOne, Inc.",
         "currency": "USD",
-        "price": 39.43,
+        "price": 39.41,
         "previousClose": 36.58,
-        "timestamp": 1798664400000,
-        "percent": 7.791142700929465,
-        "marketCap": 13678921728
+        "timestamp": 1798664402000,
+        "percent": 7.736468015308917,
+        "marketCap": 13671983104
       },
       {
         "symbol": "IONQ",
         "name": "IonQ, Inc.",
         "currency": "USD",
-        "price": 33.93,
+        "price": 33.92,
         "previousClose": 32.05,
-        "timestamp": 1798664400000,
-        "percent": 5.865834633385347,
-        "marketCap": 15705582592
+        "timestamp": 1798664402000,
+        "percent": 5.83463338533543,
+        "marketCap": 15700953088
       },
       {
         "symbol": "SNAP",
         "name": "Snap Inc.",
         "currency": "USD",
-        "price": 5.8999,
+        "price": 5.9,
         "previousClose": 5.58,
-        "timestamp": 1798664399000,
-        "percent": 5.732974910394262,
-        "marketCap": 10186630144
+        "timestamp": 1798664449000,
+        "percent": 5.7347670250896154,
+        "marketCap": 10186803200
       },
       {
         "symbol": "NET",
         "name": "Cloudflare, Inc.",
         "currency": "USD",
-        "price": 417.02,
+        "price": 416.78,
         "previousClose": 397.54,
-        "timestamp": 1798664399000,
-        "percent": 4.90013583538762,
-        "marketCap": 149456732160
+        "timestamp": 1798664400000,
+        "percent": 4.839764551994752,
+        "marketCap": 149370716160
       },
       {
         "symbol": "OKTA",
@@ -1594,9 +1594,9 @@
         "currency": "USD",
         "price": 14.27,
         "previousClose": 13.65,
-        "timestamp": 1798664399000,
+        "timestamp": 1798664402000,
         "percent": 4.542124542124526,
-        "marketCap": 15281898496
+        "marketCap": 46939222016
       },
       {
         "symbol": "SAIL",
@@ -1624,7 +1624,7 @@
         "currency": "USD",
         "price": 111.42,
         "previousClose": 106.98,
-        "timestamp": 1798664399000,
+        "timestamp": 1798664400000,
         "percent": 4.150308468872677,
         "marketCap": 192972931072
       },
@@ -1632,11 +1632,11 @@
         "symbol": "DT",
         "name": "Dynatrace, Inc.",
         "currency": "USD",
-        "price": 55.465,
+        "price": 55.47,
         "previousClose": 53.26,
-        "timestamp": 1798664399000,
-        "percent": 4.1400675929403,
-        "marketCap": 15915356160
+        "timestamp": 1798664402000,
+        "percent": 4.149455501314314,
+        "marketCap": 15916790784
       },
       {
         "symbol": "FRHC",
@@ -1752,31 +1752,21 @@
         "symbol": "IOT",
         "name": "Samsara Inc.",
         "currency": "USD",
-        "price": 44.54,
+        "price": 44.55,
         "previousClose": 43.5,
-        "timestamp": 1798664399000,
-        "percent": 2.390804597701157,
-        "marketCap": 26167240704
+        "timestamp": 1798664402000,
+        "percent": 2.4137931034482696,
+        "marketCap": 26173114368
       },
       {
         "symbol": "BAH",
         "name": "Booz Allen Hamilton Holding Corporation",
         "currency": "USD",
-        "price": 111.2,
+        "price": 111.23,
         "previousClose": 108.64,
-        "timestamp": 1798664398000,
-        "percent": 2.356406480117812,
-        "marketCap": 13188613120
-      },
-      {
-        "symbol": "LUV",
-        "name": "Southwest Airlines Co.",
-        "currency": "USD",
-        "price": 43.77,
-        "previousClose": 42.81,
-        "timestamp": 1798664400000,
-        "percent": 2.2424667133847276,
-        "marketCap": 21429895168
+        "timestamp": 1798664402000,
+        "percent": 2.3840206185567148,
+        "marketCap": 13192172544
       },
       {
         "symbol": "CHYM",
@@ -1787,6 +1777,16 @@
         "timestamp": 1798664401000,
         "percent": 2.2325581395348904,
         "marketCap": 12653285376
+      },
+      {
+        "symbol": "LUV",
+        "name": "Southwest Airlines Co.",
+        "currency": "USD",
+        "price": 43.76,
+        "previousClose": 42.81,
+        "timestamp": 1798664402000,
+        "percent": 2.2191076851202807,
+        "marketCap": 21424998400
       },
       {
         "symbol": "NTAP",
@@ -1817,12 +1817,13 @@
     "missing": 2,
     "failed": 0,
     "status": "complete",
-    "source": "Yahoo Finance · full US exchange-listed universe",
+    "source": "Yahoo Finance · full US exchange-listed universe · regular-session close confirmed after market close",
     "priceBasis": "regular-session price vs previous regular-session close",
-    "scheduledSlot": "2026-12-30T16:05[America/New_York]",
-    "updatedAt": 1798664770059
+    "closingConfirmation": true,
+    "scheduledSlot": "2026-12-30T16:15[America/New_York]",
+    "updatedAt": 1798665380388
   },
-  "todayGainersUpdatedAt": 1798664770059,
+  "todayGainersUpdatedAt": 1798665380388,
   "items": [
     {
       "symbol": "SNDK",
@@ -2823,5 +2824,5 @@
     ],
     "status": "complete"
   },
-  "todayGainersSource": "Yahoo Finance · full US exchange-listed universe"
+  "todayGainersSource": "Yahoo Finance · full US exchange-listed universe · regular-session close confirmed after market close"
 }
