@@ -12,7 +12,8 @@ import {FreeMustWatch} from './free-must-watch';
 // Local demo uses the same checked-in scans as the local server.
 // The normal Must Watch API still requires a session and checks membership.
 function snapshot(market:'us'|'th'):WatchResult {
-  const result=market==='us'?us:th;
+  const file=(market==='us'?us:th) as unknown as Partial<WatchResult>;
+  const result={items:[],allSizes:[],...file};
   return {...result,stale:!result.updatedAt||Date.now()-result.updatedAt>36*3600000} as WatchResult;
 }
 

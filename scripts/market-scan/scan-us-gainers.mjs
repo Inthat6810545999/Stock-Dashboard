@@ -1,3 +1,4 @@
+import {openSnapshot,sealSnapshot} from '../../lib/snapshot-crypto.mjs';
 import YahooFinance from 'yahoo-finance2';
 import {readFile,writeFile,rename} from 'node:fs/promises';
 import {resolve} from 'node:path';
@@ -19,7 +20,7 @@ async function retry(fn){
 }
 
 const scanWindow=getUsScanWindow();
-const previous=JSON.parse(await readFile(output,'utf8'));
+const previous=openSnapshot(JSON.parse(await readFile(output,'utf8')));
 const scheduledSlot=getDueGainerSlot('us');
 if(process.env.GAINER_SCHEDULED==='true'&&(!scheduledSlot||previous.todayScan?.scheduledSlot===scheduledSlot)){
   console.log(`Scheduled US scan skipped: ${scheduledSlot?'this five-minute slot is already published':'no trading slot is due'}.`);
@@ -79,6 +80,6 @@ const closingConfirmation=scanWindow==='reconcile';
 const source=closingConfirmation?'Yahoo Finance · full US exchange-listed universe · regular-session close confirmed after market close':'Yahoo Finance · full US exchange-listed universe';
 const result={...previous,todayGainers,todayCandidates,todayByMarketCap,todayScan:{total:universe.rows.length,processed,eligible,missing,failed,status:'complete',source,priceBasis:'regular-session price vs previous regular-session close',...(closingConfirmation?{closingConfirmation:true}:{}),...(scheduledSlot?{scheduledSlot}:{}),updatedAt},todayGainersSource:source,todayGainersUpdatedAt:updatedAt};
 const temp=output+'.tmp';
-await writeFile(temp,JSON.stringify(result,null,2)+'\n');
+await writeFile(temp,JSON.stringify(sealSnapshot(result),null,2)+'\n');
 await rename(temp,output);
 console.log(`Published ${todayGainers.length} daily gainers from ${universe.rows.length} US-listed symbols at ${new Date(updatedAt).toISOString()}.`);

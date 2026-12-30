@@ -19,7 +19,7 @@ export async function POST(request:Request){
  const apiKey=process.env.GEMINI_API_KEY;
  if(!apiKey)return json({error:'AI translation is not configured.'},503);
  const limit=await consumeAiRateLimit(auth.user.id,'translation',3);
- if(!limit.allowed)return 'unavailable'in limit?json({error:'AI request protection is temporarily unavailable.'},503):json({error:`Please wait ${limit.retryAfter} seconds before translating again.`,retryAfter:limit.retryAfter},429);
+ if(!limit.allowed)return 'unavailable'in limit?json({error:'AI request protection is temporarily unavailable.'},503):json({error:limit.retryAfter>60?'Daily translation limit reached. It resets at midnight Bangkok time.':`Please wait ${limit.retryAfter} seconds before translating again.`,retryAfter:limit.retryAfter},429);
  const model=process.env.GEMINI_MODEL||'gemini-3.5-flash-lite';
  if(!/^[a-zA-Z0-9.-]+$/.test(model))return json({error:'Invalid AI model configuration.'},503);
  try{

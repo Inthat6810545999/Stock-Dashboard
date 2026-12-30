@@ -8,6 +8,8 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+env:
+  SNAPSHOT_KEY: ${{ secrets.SNAPSHOT_KEY }}
 concurrency:
   group: market-snapshot-publication
   cancel-in-progress: false

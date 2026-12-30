@@ -18,7 +18,7 @@ export async function GET(request:Request){
   if(!entitlement.access)return json({error:'Premium membership is required for Must Watch.',upgradeUrl:'/pricing'},403);
  }
 
- const result=market==='th'?await liveMarketSnapshot('must-watch-th.json',th,60):await liveMarketSnapshot('must-watch-us.json',us,60);
+ const result=market==='th'?await liveMarketSnapshot('must-watch-th.json',th as unknown as WatchResult,60):await liveMarketSnapshot('must-watch-us.json',us as unknown as WatchResult,60);
  const snapshot=preview?freeRankings(result as WatchResult):result;
  return json({...snapshot,stale:!result.updatedAt||Date.now()-result.updatedAt>36*3600000});
 }
