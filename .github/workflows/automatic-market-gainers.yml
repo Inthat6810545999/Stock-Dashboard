@@ -6,6 +6,8 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+env:
+  SNAPSHOT_KEY: ${{ secrets.SNAPSHOT_KEY }}
 jobs:
   due:
     runs-on: ubuntu-latest
@@ -28,9 +30,11 @@ jobs:
     uses: ./.github/workflows/five-minute-us-gainers.yml
     with:
       scheduled: true
+    secrets: inherit
   th:
     needs: due
     if: needs.due.outputs.th == 'true'
     uses: ./.github/workflows/five-minute-th-gainers.yml
     with:
       scheduled: true
+    secrets: inherit

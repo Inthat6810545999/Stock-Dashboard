@@ -1,7 +1,8 @@
+import {openSnapshot} from '../../lib/snapshot-crypto.mjs';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 for(const market of ['us','th']){
- const data=JSON.parse(await readFile(new URL(`../../data/must-watch-${market}.json`,import.meta.url),'utf8'));
+ const data=openSnapshot(JSON.parse(await readFile(new URL(`../../data/must-watch-${market}.json`,import.meta.url),'utf8')));
  const s=data.scan;
  assert.equal(s.status,'complete');assert.equal(s.processed,s.total);assert.equal(s.eligible+s.excluded+s.missing+s.failed,s.total);
  assert.ok(s.total>=(market==='us'?3000:600));

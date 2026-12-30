@@ -27,7 +27,7 @@ export async function POST(request:Request){
  if(!validSymbol(symbol))return json({error:'Invalid stock symbol.'},400);
  if(!process.env.GEMINI_API_KEY)return json({error:'ToppickAI is waiting for a Gemini API key.'},503);
  const limit=await consumeAiRateLimit(auth.user.id,'analysis',3);
- if(!limit.allowed)return 'unavailable'in limit?json({error:'AI request protection is temporarily unavailable.'},503):json({error:`Please wait ${limit.retryAfter} seconds before trying again.`,retryAfter:limit.retryAfter},429);
+ if(!limit.allowed)return 'unavailable'in limit?json({error:'AI request protection is temporarily unavailable.'},503):json({error:limit.retryAfter>60?'Daily AI analysis limit reached. It resets at midnight Bangkok time.':`Please wait ${limit.retryAfter} seconds before trying again.`,retryAfter:limit.retryAfter},429);
  try{
   const yahoo=new YahooFinance({suppressNotices:['yahooSurvey','ripHistorical']});
   const period1=new Date();period1.setUTCFullYear(period1.getUTCFullYear()-(mode==='deep'?5:3));

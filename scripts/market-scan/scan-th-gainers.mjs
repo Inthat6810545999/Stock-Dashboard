@@ -1,3 +1,4 @@
+import {openSnapshot,sealSnapshot} from '../../lib/snapshot-crypto.mjs';
 import YahooFinance from 'yahoo-finance2';
 import {readFile,writeFile,rename} from 'node:fs/promises';
 import {resolve} from 'node:path';
@@ -20,7 +21,7 @@ async function retry(fn){
 
 const force=process.env.FORCE_MARKET_SCAN==='true';
 const window=getThaiScanWindow();
-const previous=JSON.parse(await readFile(output,'utf8'));
+const previous=openSnapshot(JSON.parse(await readFile(output,'utf8')));
 const scheduledSlot=getDueGainerSlot('th');
 if(process.env.GAINER_SCHEDULED==='true'&&(!scheduledSlot||previous.todayScan?.scheduledSlot===scheduledSlot)){
  console.log(`Scheduled Thai scan skipped: ${scheduledSlot?'this five-minute slot is already published':'no trading slot is due'}.`);
@@ -76,5 +77,5 @@ const closingConfirmation=window==='closing'&&scheduledSlot?.includes('T17:15');
 const source=closingConfirmation?'Yahoo Finance · full SET/mai universe · regular-session close rechecked after market close':'Yahoo Finance · full SET/mai universe';
 const todayScan={total:universe.rows.length,processed,eligible,missing,failed,status:'complete',source,priceBasis:'regular-session price vs previous regular-session close',...(closingConfirmation?{closingConfirmation:true}:{}),sessionDate:targetTradingDay,...(scheduledSlot?{scheduledSlot}:{}),updatedAt};
 const result={...previous,todayGainers,todayCandidates,todayScan,todayGainersSource:source,todayGainersUpdatedAt:updatedAt};
-const temp=output+'.tmp';await writeFile(temp,JSON.stringify(result,null,2)+'\n');await rename(temp,output);
+const temp=output+'.tmp';await writeFile(temp,JSON.stringify(sealSnapshot(result),null,2)+'\n');await rename(temp,output);
 console.log(`Published ${todayGainers.length} Thai daily gainers from ${universe.rows.length} SET/mai symbols at ${new Date(updatedAt).toISOString()}.`);
