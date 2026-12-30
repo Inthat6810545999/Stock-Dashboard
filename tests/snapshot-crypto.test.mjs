@@ -16,3 +16,8 @@ test('plain snapshots pass through and a missing or wrong key fails',()=>{
  assert.throws(()=>openSnapshot(sealSnapshot(value,'k'),''));
  assert.throws(()=>openSnapshot(sealSnapshot(value,'k'),'other'));
 });
+
+test('sealing an already sealed snapshot still opens to the original',()=>{
+ const once=sealSnapshot({scan:{status:'complete'}},'k');
+ assert.deepEqual(openSnapshot(sealSnapshot(once,'k'),'k'),{scan:{status:'complete'}});
+});
